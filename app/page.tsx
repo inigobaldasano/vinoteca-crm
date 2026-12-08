@@ -1,69 +1,105 @@
-import Image from "next/image";
+import Link from "next/link";
+import { db } from "@/lib/db";
+import { Card, PageTitle, Stat, Badge, LIFECYCLE_TONE } from "@/components/ui";
+import { fmtInt, fmtPct, SOURCE_LABEL } from "@/lib/format";
 
-export default function Home() {
+export default async function Overview() {
+  const sql = await db();
+  const [rows, people, perSource, lifecycle, asOf] = await Promise.all([
+    sql`select count(*)::int as n from stg_source_row`,
+    sql`select count(*)::int as n from contact where merged_into is null`,
+    sql`select source_name, count(*)::int as rows,
+               count(distinct coalesce(email_norm, loyalty_card, phone_norm, name_norm))
+                 filter (where unresolvable_reason is null and duplicate_of is null)::int as customers
+        from stg_source_row group by source_name order by source_name`,
+    sql`select lifecycle_stage, count(*)::int as n from contact where merged_into is null group by 1`,
+    sql`select crm_as_of()::text as d`,
+  ]);
+  const systemsThink = perSource.reduce((a, r) => a + Number(r.customers), 0);
+  const lc = Object.fromEntries(lifecycle.map((r) => [r.lifecycle_stage, Number(r.n)]));
+  const total = Number(people[0].n);
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="space-y-6">
+      <PageTitle
+        title="One shop, three systems, one customer"
+        sub={<>A small CRM for an invented wine shop in Chamberí, Madrid. All figures are live queries on synthetic data, measured as of {asOf[0].d}.</>}
+      />
+
+      <Card title="Why this shop needs a single source of truth">
+        <p className="max-w-3xl leading-relaxed text-stone-700">
+          Vinoteca El Sarmiento sells wine three ways: over the counter, through a small online shop, and at a monthly
+          tasting. Each runs on its own system. The online shop knows people by email, the till knows them by loyalty card
+          and phone, and the tasting sheet often has only a name and a mobile. Added up, the three systems believe the shop
+          has <b>{fmtInt(systemsThink)}</b> customers; once the same person is recognised across them, there are{" "}
+          <b>{fmtInt(total)}</b>. Today the shop cannot see that the customer who orders Albariño online every summer is the
+          one who buys Rioja at the counter on Fridays, cannot tell which tasting guests ever came back to buy, and cannot
+          prove who agreed to receive marketing. Without one record per person it cannot send the right message to the right
+          person, notice who has gone quiet, or keep anyone who said no out of every list.
+        </p>
+      </Card>
+
+      <div className="grid gap-4 sm:grid-cols-3">
+        <Stat label="Source rows received" value={fmtInt(rows[0].n)} sub="orders, till tickets and tasting sign-ups, untouched" />
+        <Stat label="Customers the 3 systems count" value={fmtInt(systemsThink)} sub="each by its own identifier" />
+        <Stat label="People in the CRM" value={fmtInt(total)} sub={<>one minted ID each · <Link className="underline" href="/identity">how</Link></>} />
+      </div>
+
+      <div className="grid gap-6 md:grid-cols-2">
+        <Card title="Sources">
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="text-left text-xs uppercase text-stone-500">
+                <th className="py-1">Source</th><th className="py-1">Identifies people by</th>
+                <th className="py-1 text-right">Rows</th><th className="py-1 text-right">Its &ldquo;customers&rdquo;</th>
+              </tr>
+            </thead>
+            <tbody>
+              {perSource.map((s) => (
+                <tr key={s.source_name} className="border-t border-stone-100">
+                  <td className="py-1.5">{SOURCE_LABEL[s.source_name]}</td>
+                  <td className="py-1.5 text-stone-600">
+                    {s.source_name === "online_orders" ? "email" : s.source_name === "store_tickets" ? "loyalty card, phone (no email)" : "email if any, mobile, name"}
+                  </td>
+                  <td className="py-1.5 text-right tabular-nums">{fmtInt(s.rows)}</td>
+                  <td className="py-1.5 text-right tabular-nums">{fmtInt(s.customers)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </Card>
+
+        <Card title="Lifecycle (derived, never typed)">
+          <div className="space-y-2">
+            {(["prospect", "customer", "repeat", "lapsed"] as const).map((k) => (
+              <div key={k} className="flex items-center gap-3 text-sm">
+                <div className="w-20"><Badge tone={LIFECYCLE_TONE[k]}>{k}</Badge></div>
+                <div className="h-3 flex-1 rounded bg-stone-100">
+                  <div className="h-3 rounded bg-wine-600" style={{ width: `${((lc[k] ?? 0) / total) * 100}%` }} />
+                </div>
+                <div className="w-24 text-right tabular-nums">{fmtInt(lc[k] ?? 0)} <span className="text-stone-400">{fmtPct(lc[k] ?? 0, total)}</span></div>
+              </div>
+            ))}
+          </div>
+          <p className="mt-3 text-xs text-stone-500">
+            prospect = never bought · customer = one purchase · repeat = two or more · lapsed = no purchase in 12 months.
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+        </Card>
+      </div>
+
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {[
+          ["/contacts", "Contacts", "Search anyone; open a person to see all three sources joined."],
+          ["/segments", "Segments", "Rules with a live count. Consent is applied underneath, always."],
+          ["/quality", "Data quality", "Six numbers, each with its denominator and its SQL."],
+          ["/identity", "Identity rule", "The five passes, their counts and the review queue."],
+        ].map(([href, t, d]) => (
+          <Link key={href} href={href} className="rounded-lg border border-stone-200 bg-white p-4 hover:border-wine-600">
+            <div className="font-medium text-wine-700">{t} →</div>
+            <div className="mt-1 text-sm text-stone-600">{d}</div>
+          </Link>
+        ))}
+      </div>
     </div>
   );
 }
