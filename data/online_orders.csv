@@ -1,0 +1,549 @@
+order_id,ordered_at,email,first_name,last_name,phone,shipping_postcode,product,wine_style,bottles,amount_eur,newsletter_optin,optin_confirmed
+WEB-12446,2025-05-15,maria.ramos@example.net,María,  Ramos  Hernández ,641-725-043,28003,Bierzo Mencía 2022,tinto,6,162.74,yes,false
+WEB-12272,2024-07-16,oscar.serrano@example.com,Oscar,Serrano Gutiérrez,+34 637 44 35 11,28010,Albariño Rías Baixas 2024,blanco,3,28.52,yes,false
+WEB-12247,2024-10-21,adrian.gonzalez99@example.net,Adrián,González Díaz,626.787.007,28010,Rioja Reserva 2019,tinto,6,68.91,yes,false
+WEB-12744,2025-08-10,marta.pena51@example.org,Marta,Peña,,28045,Pedro Ximénez,dulce,6,125.97,yes,false
+WEB-12992,2025-10-02,teresa.pena9@example.org,Teresa,Peña Garrido,658.047.639,28004,Rioja Reserva 2019,tinto,6,316.62,no,false
+WEB-10711,2026-01-07,rocio.cruz62@example.org,Rocío,Cruz Romero,605 657 550,28014,Champagne Brut (importación),espumoso,6,76.78,yes,false
+WEB-11659,2026-01-11,Raul.ramirez27@example.net,  Raúl ,Ramírez Gallego,600328996,28028,Verdejo Rueda 2024,blanco,3,41.13,no,false
+WEB-10965,2026-07-03,lucia.torres@example.org,Lucía,Torres Hernández,+34 687 07 15 73,28008,Priorat 2020,tinto,6,116.88,yes,true
+WEB-11761,2026-11-04,Rodrigo.vazquez98@example.com,Rodrigo,Vázquez Morales,,28014,Priorat 2020,tinto,6,71.90,yes,true
+WEB-10462,2025-06-08,alvaro.jimenez16@example.com,Alvaro,Jiménez Cortés,698899497,28045,Godello Valdeorras 2023,blanco,3,32.85,yes,true
+WEB-11122,2026-06-26,paula.cabrera12@example.net,Paula,Cabrera Cano,,28028,Albariño Rías Baixas 2024,blanco,12,692.01,no,false
+WEB-12529,2026-06-03,Fernando.prieto55@example.org,Fernando,Prieto,687514568,28004,Verdejo Rueda 2024,blanco,6,77.61,no,false
+WEB-10981,2023-06-27,Ignacio.romero37@example.org,Ignacio,Romero León,671.021.778,28003,Rosado de Navarra 2024,rosado,6,295.44,no,false
+WEB-11937,2026-09-14,SILVIA.NUNEZ90@EXAMPLE.NET,Silvia,Núñez Gil,,28004,Ribera del Duero Crianza 2021,tinto,3,62.47,yes,true
+WEB-12803,2025-04-29,ALBERTO.GUTIERREZ35@EXAMPLE.ORG,  Alberto ,Gutiérrez Romero,667.546.440,28015,Godello Valdeorras 2023,blanco,3,62.56,yes,true
+WEB-11385,2026-05-19, sergio.gonzalez74@example.org  ,Sergio,Gonzalez Moreno,0034636954501,28020,Clarete Cigales 2024,rosado,6,332.61,yes,false
+WEB-12117,2026-04-15,sergio.santos@example.com,Sergio,SANTOS,,28008,Clarete Cigales 2024,rosado,12,135.97,no,false
+WEB-11362,2026-05-31,carmen.rubio@example.org,Carmen,Rubio Martín,606 757 774,28010,Bierzo Mencía 2022,tinto,3,69.07,no,false
+WEB-12406,2024-12-28,tomas.gallego@example.net,Tomás,Gallego,660161208,28008,Rosado de Navarra 2024,rosado,6,161.21,no,false
+WEB-11333,2025-05-19,daniel.garrido@example.net,Daniel,GARRIDO HERRERA,661 143 586,28005,Moscatel de Alejandría,dulce,6,446.03,yes,false
+WEB-12954,2024-08-12,silvia.ruiz@example.org,Silvia,Ruiz Martínez,,28015,Rosado de Navarra 2024,rosado,6,414.56,yes,false
+WEB-11877,2025-04-24,david.navarro42@example.org,DAVID,Navarro Vázquez,,28003,Txakoli 2024,blanco,6,250.98,yes,false
+WEB-11732,2026-07-04,clara.torres@example.net,Clara,Torres Sánchez,605.057.727,28003,Champagne Brut (importación),espumoso,12,164.76,yes,false
+WEB-11827,2025-01-25,adrian.rodriguez@example.com,Adrián,Rodríguez Medina,,28014,Toro Roble 2022,tinto,3,82.03,yes,false
+WEB-11773,2025-12-11,Gonzalo.blanco70@example.org,Gonzalo,Blanco,,28010,Txakoli 2024,blanco,3,42.10,no,false
+WEB-12695,2025-06-21, ainhoa.alonso28@example.com  ,AINHOA,Alonso Prieto,,28003,Champagne Brut (importación),espumoso,12,108.66,yes,true
+WEB-12508,2025-06-15,IVAN.MARIN@EXAMPLE.NET,Iván,Marín López,,28010,Toro Roble 2022,tinto,6,66.17,no,false
+WEB-12514,2026-09-15,jorge.cano88@example.com,  Jorge ,Cano Jiménez,0034658605573,28003,Cava Brut Nature Reserva,espumoso,6,69.79,yes,true
+WEB-12483,2024-10-28,marta.sanz75@example.net,MARTA,Sanz Molina,+34 638 65 20 65,28015,Toro Roble 2022,tinto,6,67.20,yes,true
+WEB-11265,2024-05-09, david.castro@example.com  ,David,Castro,,28010,Corpinnat Gran Reserva,espumoso,12,103.99,yes,true
+WEB-10594,2026-07-06,jaime.cruz@example.com,JAIME,Cruz Cortés,,28028,Champagne Brut (importación),espumoso,3,28.40,no,false
+WEB-13020,2026-10-15,Clara.gutierrez42@example.com,Clara,Gutiérrez Castillo,+34 680 50 84 83,28005,Garnacha de Madrid 2023,tinto,3,118.40,yes,true
+WEB-10773,2025-10-20,begona.rodriguez@example.org,Begoña,Rodríguez,613.283.703,28004,Txakoli 2024,blanco,6,304.97,no,false
+WEB-11089,2025-10-15,Pablo.marquez45@example.com,  Pablo ,  Márquez  Ortiz ,,28004,Godello Valdeorras 2023,blanco,3,71.18,yes,true
+WEB-12138,2026-04-15,sergio.santos@example.com,SERGIO,Santos,,28008,Clarete Cigales 2024,rosado,6,76.95,no,false
+WEB-12507,2025-02-11,ivan.marin@example.net,Ivan,Marín López,,28010,Toro Roble 2022,tinto,3,33.36,no,false
+WEB-10684,2025-11-11, laura.marquez15@example.com  ,Laura,Márquez Martínez,669204457,28003,Champagne Brut (importación),espumoso,12,121.46,yes,true
+WEB-12292,2024-03-17,javier.moreno@example.net,Javier,MORENO RAMÍREZ,+34 666 07 11 97,28003,Moscatel de Alejandría,dulce,3,34.80,no,false
+WEB-11852,2025-08-21,JULIA.CRUZ@EXAMPLE.ORG,Julia,Cruz Méndez,,28015,Priorat 2020,tinto,6,57.02,no,false
+WEB-11131,2026-07-07,paula.cabrera12@example.net,Paula,Cabrera Cano,,28028,Bierzo Mencía 2022,tinto,3,133.85,no,false
+WEB-12012,2025-05-24,Sergio.gil60@example.net,Sergio,Gil Prieto,0034694748851,28010,Toro Roble 2022,tinto,6,66.68,no,false
+WEB-11519,2025-07-06,TOMAS.MARTIN@EXAMPLE.NET,Tomás,Martín Sanz,617 310 699,28036,Toro Roble 2022,tinto,6,71.82,no,false
+WEB-10776,2025-10-23, begona.rodriguez@example.org  ,Begoña,RODRÍGUEZ,613 283 703,28004,Verdejo Rueda 2024,blanco,6,419.67,no,false
+WEB-12966,2025-08-03,silvia.gonzalez@example.com,Silvia,González Moreno,0034655443606,28010,Manzanilla de Sanlúcar,generoso,6,52.53,yes,false
+WEB-10667,2023-03-20,manuel.delgado@example.net,Manuel,Delgado Iglesias,,28004,Ribera del Duero Crianza 2021,tinto,12,130.45,yes,false
+WEB-12686,2024-08-11,ainhoa.alonso28@example.com,Ainhoa,Alonso Prieto,,28003,Garnacha de Madrid 2023,tinto,6,77.04,yes,true
+WEB-12458,2026-10-30,diego.diaz47@example.org,Diego,Díaz Gallego,697119629,28003,Ribera del Duero Crianza 2021,tinto,12,680.91,yes,true
+WEB-12200,2026-02-24,manuel.delgado@example.org,Manuel,DELGADO SERRANO,694 767 330,28015,Txakoli 2024,blanco,6,55.63,yes,true
+WEB-11643,2025-03-02,alberto.nunez48@example.org,Alberto,Núñez Hernández,678-307-534,28010,Amontillado VORS,generoso,6,164.94,yes,true
+WEB-12980,2025-08-22, silvia.gonzalez@example.com  ,Silvia,González Moreno,655443606,28010,Champagne Brut (importación),espumoso,6,50.30,yes,false
+WEB-11541,2025-08-13,irene.prieto@example.com,Irene,Prieto,680847002,28010,Ribera del Duero Crianza 2021,tinto,3,36.91,no,false
+WEB-10856,2026-01-18,javier.morales@example.net,Javier,MORALES GÓMEZ,671 790 449,28008,Cava Brut Nature Reserva,espumoso,6,56.87,unsubscribed,false
+WEB-12644,2026-04-04,marta.ramos@example.org,Marta,Ramos,661488393,28003,Garnacha de Madrid 2023,tinto,6,90.18,yes,true
+WEB-11616,2025-06-13,Adrian.nunez@example.org,Adrián,Núñez Muñoz,+34 675 36 02 66,28020,Albariño Rías Baixas 2024,blanco,12,138.66,yes,true
+WEB-13220,2026-04-03,carmen.rubio@example.org,Begoña,Rubio Martín,0034653878421,28010,Garnacha de Madrid 2023,tinto,6,106.93,no,false
+WEB-10761,2025-08-11, alberto.alonso@example.net  ,Alberto,Alonso,637 592 488,28008,Toro Roble 2022,tinto,6,139.15,no,false
+WEB-12955,2025-03-14,silvia.ruiz@example.org,Silvia,Ruiz Martínez,,28015,Clarete Cigales 2024,rosado,3,145.87,yes,false
+WEB-11649,2025-04-06,alberto.nunez48@example.org,Alberto,Núñez Hernández,0034678307534,28010,Rosado de Navarra 2024,rosado,6,168.73,yes,true
+WEB-12353,2025-04-28, pablo.fernandez63@example.net  ,Pablo,Fernández García,667-270-535,28012,Toro Roble 2022,tinto,12,172.73,no,false
+WEB-11999,2025-03-26,sergio.gil60@example.net,Sergio,Gil Prieto,694-748-851,28010,Toro Roble 2022,tinto,6,58.92,no,false
+WEB-12036,2025-11-29, jose.molina34@example.com  ,José,MOLINA,613943181,28004,Priorat 2020,tinto,6,57.13,yes,false
+WEB-11701,2025-12-16,javier.molina30@example.net,Javier,Molina Blanco,647-842-467,28008,Bierzo Mencía 2022,tinto,6,195.91,yes,false
+WEB-11523,2025-12-17,tomas.martin@example.net,TOMÁS,Martin Sanz,+34 617 31 06 99,28036,Garnacha de Madrid 2023,tinto,6,51.81,no,false
+WEB-11012,2025-07-26,diego.gutierrez19@example.org,Diego,Gutiérrez,641-126-352,28010,Txakoli 2024,blanco,6,104.58,yes,true
+WEB-12710,2024-09-09,hugo.marquez@example.com,Hugo,MÁRQUEZ CASTILLO,,28010,Txakoli 2024,blanco,6,69.09,yes,true
+WEB-11016,2024-10-27,rodrigo.munoz@example.com,RODRIGO,Muñoz Castillo,638-655-487,28005,Garnacha de Madrid 2023,tinto,12,290.15,no,false
+WEB-12503,2026-05-09,INES.ALONSO50@EXAMPLE.ORG,Inés,Alonso Fernández,,28010,Rioja Reserva 2019,tinto,3,58.61,yes,true
+WEB-12320,2023-07-02,silvia.gutierrez19@example.com,Silvia,Gutiérrez Martínez,654366197,28004,Ribera del Duero Crianza 2021,tinto,12,323.28,yes,true
+WEB-10662,2025-10-19,ignacio.blanco@example.net,Ignacio,Blanco,653463590,28010,Bierzo Mencía 2022,tinto,3,30.60,yes,true
+WEB-12960,2025-07-30,silvia.gonzalez@example.com,Silvia,González Moreno,+34 655 44 36 06,28010,Bierzo Mencía 2022,tinto,12,162.50,yes,false
+WEB-11496,2026-08-03, david.mendez5@example.com  ,David,Méndez Torres,,28004,Champagne Brut (importación),espumoso,6,140.22,yes,true
+WEB-12901,2026-01-25,manuel.gil@example.com,Manuel,Gil,627.515.134,28005,Rioja Reserva 2019,tinto,12,310.88,no,false
+WEB-12215,2026-07-10,alicia.iglesias44@example.org,Alicia,Iglesias Gil,632 113 294,28004,Ribera del Duero Crianza 2021,tinto,6,111.17,yes,true
+WEB-13035,2026-10-20,SERGIO.MEDINA54@EXAMPLE.COM,Sergio,Medina Pérez,+34 655 63 63 00,28036,Albariño Rías Baixas 2024,blanco,6,53.86,yes,true
+WEB-13169,2024-08-25,diego.perez20@example.org,Diego,Pérez Blanco,609-469-989,28014,Amontillado VORS,generoso,6,76.36,yes,false
+WEB-11589,2024-04-06,jose.romero99@example.net,José,Romero,602447983,28045,Priorat 2020,tinto,6,48.42,no,false
+WEB-11166,2026-01-06,jose.cortes@example.com,José,Cortes,+34 690 33 33 48,28015,Priorat 2020,tinto,3,73.72,yes,true
+WEB-12256,2026-05-25,raul.pena99@example.com,RAÚL,Peña,0034656181685,28008,Moscatel de Alejandría,dulce,3,63.61,no,false
+WEB-12181,2025-02-16,Inigo.gonzalez86@example.org,Inigo,González Iglesias,,28005,Godello Valdeorras 2023,blanco,6,164.44,no,false
+WEB-12953,2024-02-06,SILVIA.RUIZ@EXAMPLE.ORG,Silvia,Ruiz Martínez,,28015,Clarete Cigales 2024,rosado,12,875.09,yes,false
+WEB-11898,2026-04-02,silvia.nunez90@example.net,Silvia,Nunez Gil,,28004,Toro Roble 2022,tinto,6,133.96,yes,true
+WEB-12123,2026-04-15,Sergio.santos@example.com,Sergio,Santos,,28008,Clarete Cigales 2024,rosado,6,70.05,no,false
+WEB-11150,2024-07-02,PABLO.RAMOS1@EXAMPLE.COM,  Pablo ,Ramos Gómez,+34 648 29 52 10,28003,Moscatel de Alejandría,dulce,6,59.71,no,false
+WEB-12561,2026-11-28,nuria.herrera@example.org,Nuria,Herrera León,,28004,Godello Valdeorras 2023,blanco,12,282.28,yes,false
+WEB-12657,2025-09-27,clara.romero63@example.org,Clara,Romero Gallego,,28003,Toro Roble 2022,tinto,6,166.14,no,false
+WEB-12207,2023-09-05,JAIME.CORTES@EXAMPLE.NET,Jaime,Cortés,679-973-097,28002,Pedro Ximénez,dulce,3,32.51,yes,false
+WEB-10900,2025-01-26,GONZALO.RODRIGUEZ82@EXAMPLE.NET,GONZALO,Rodriguez Sanchez,620699138,28020,Toro Roble 2022,tinto,12,125.31,no,false
+WEB-10789,2025-11-01,begona.rodriguez@example.org,Begoña,RODRÍGUEZ,613 283 703,28004,Godello Valdeorras 2023,blanco,6,237.91,no,false
+WEB-10692,2025-11-11,laura.marquez15@example.com,Laura,Márquez Martínez,669 204 457,28003,Champagne Brut (importación),espumoso,6,53.35,yes,true
+WEB-12071,2024-11-23,pablo.moreno@example.com,  Pablo ,Moreno Castillo,0034674350354,28015,Priorat 2020,tinto,6,63.99,no,false
+WEB-12021,2024-03-31,maria.castro6@example.com,MARÍA,Castro Iglesias,670.828.592,28002,Rosado de Navarra 2024,rosado,6,61.79,yes,false
+WEB-13094,2026-05-24,alberto.munoz@example.org,Alberto,Munoz,+34 674 23 27 91,28003,Bierzo Mencía 2022,tinto,6,142.95,no,false
+WEB-12847,2025-12-30,raquel.diaz@example.org,Raquel,Diaz,0034646959878,28006,Verdejo Rueda 2024,blanco,6,155.93,yes,true
+WEB-12740,2025-07-07, marta.pena51@example.org  ,Marta,Peña,607275122,28045,Rioja Reserva 2019,tinto,3,82.74,yes,false
+WEB-11098,2026-02-04,PABLO.MARQUEZ45@EXAMPLE.COM,Pablo,Márquez Ortiz,624317088,28004,Godello Valdeorras 2023,blanco,3,60.79,yes,true
+WEB-11477,2026-03-11,hugo.lozano@example.com,Hugo,Lozano Gallego,,28003,Toro Roble 2022,tinto,12,309.57,yes,true
+WEB-12717,2025-01-16,hugo.marquez@example.com,Hugo,Márquez Castillo,,28010,Cava Brut Nature Reserva,espumoso,12,165.78,yes,true
+WEB-12881,2025-09-09,manuel.gil@example.com,Manuel,Gil,627 515 134,28005,Bierzo Mencía 2022,tinto,12,284.89,no,false
+WEB-10814,2026-10-31,david.medina@example.org,David,Medina Lozano,624756119,28004,Verdejo Rueda 2024,blanco,6,55.07,yes,false
+WEB-12854,2026-10-28,CARLOS.CALVO64@EXAMPLE.COM,Carlos,  Calvo  Guerrero ,+34 684 01 12 06,28045,Ribera del Duero Crianza 2021,tinto,6,70.79,yes,false
+WEB-11433,2025-10-13,irene.cabrera@example.com,Irene,Cabrera,663-013-574,28010,Priorat 2020,tinto,3,75.30,no,false
+WEB-12887,2025-11-09,manuel.gil@example.com,MANUEL,  Gil ,627 515 134,28005,Toro Roble 2022,tinto,12,253.48,no,false
+WEB-10746,2025-02-18,andres.serrano@example.com,Andrés,Serrano Ramírez,,28003,Garnacha de Madrid 2023,tinto,12,339.76,yes,false
+WEB-10880,2025-09-08, alvaro.mendez@example.org  ,ÁLVARO,Méndez Torres,694.628.955,28010,Fino de Jerez,generoso,12,246.54,yes,true
+WEB-10843,2026-05-01,manuel.iglesias67@example.net,Manuel,  Iglesias  Martín ,0034637489647,28010,Toro Roble 2022,tinto,3,33.57,no,false
+WEB-11624,2025-07-14,adrian.nunez@example.org,Adrián,Nunez Munoz,+34 675 36 02 66,28020,Albariño Rías Baixas 2024,blanco,6,65.94,yes,true
+WEB-11061,2025-04-04,manuel.vazquez@example.net,Manuel,VÁZQUEZ IGLESIAS,614 508 329,28010,Cava Brut Nature Reserva,espumoso,6,124.42,yes,true
+WEB-11737,2026-07-04,clara.torres@example.net,Clara,Torres Sánchez,605.057.727,28003,Godello Valdeorras 2023,blanco,6,64.91,yes,false
+WEB-12907,2025-09-12,pilar.prieto@example.com,Pilar,Prieto Morales,,28010,Clarete Cigales 2024,rosado,12,133.88,yes,true
+WEB-11080,2025-07-30,Pablo.marquez45@example.com,Pablo,Márquez Ortiz,+34 624 31 70 88,28004,Txakoli 2024,blanco,6,121.33,yes,true
+WEB-11562,2026-07-23,cristina.gallego@example.com,Cristina,Gallego Calvo,,28010,Corpinnat Gran Reserva,espumoso,3,33.80,yes,true
+WEB-13107,2024-01-18,Lucia.gallego@example.org,Lucía,Gallego,659-765-360,28010,Champagne Brut (importación),espumoso,12,114.90,no,false
+WEB-10470,2026-09-22,irene.ramos@example.com,Irene,Ramos,626 426 932,28002,Rioja Reserva 2019,tinto,6,63.07,yes,false
+WEB-11046,2026-02-04,silvia.gutierrez@example.com,Silvia,  Gutiérrez  Hernández ,,28006,Champagne Brut (importación),espumoso,6,245.00,no,false
+WEB-11746,2025-04-05,Ana.moreno@example.com,Ana,Moreno Prieto,0034634247051,28028,Ribera del Duero Crianza 2021,tinto,12,288.67,no,false
+WEB-11595,2024-05-05, jose.romero25@example.net  ,José,Romero,602-447-983,28045,Toro Roble 2022,tinto,3,41.99,no,false
+WEB-11884,2025-09-08,DAVID.NAVARRO42@EXAMPLE.ORG,David,Navarro Vázquez,,28003,Cava Brut Nature Reserva,espumoso,12,596.53,yes,false
+WEB-11392,2026-05-20,SERGIO.GONZALEZ74@EXAMPLE.ORG,Sergio,González Moreno,+34 636 95 45 01,28020,Clarete Cigales 2024,rosado,3,182.24,yes,false
+WEB-12638,2026-01-14,Laura.fernandez1@example.com,Laura,Fernández,673169884,28004,Ribera del Duero Crianza 2021,tinto,6,158.59,no,false
+WEB-12083,2025-02-24,pablo.moreno@example.com,Pablo,MORENO CASTILLO,674.350.354,28015,Albariño Rías Baixas 2024,blanco,6,59.33,no,false
+WEB-10466,2023-12-15,elena.blanco@example.com,Elena,Blanco Prieto,653-231-206,28004,Ribera del Duero Crianza 2021,tinto,3,104.97,no,false
+WEB-13186,2026-08-20,diego.perez20@example.org,Diego,PÉREZ BLANCO,+34 609 46 99 89,28014,Amontillado VORS,generoso,6,62.52,yes,false
+WEB-13047,2025-04-13,OSCAR.GONZALEZ15@EXAMPLE.COM,Óscar,González Márquez,611173029,28014,Corpinnat Gran Reserva,espumoso,3,37.89,yes,false
+WEB-11866,2025-02-22,david.navarro42@example.org,David,Navarro Vázquez,,28003,Garnacha de Madrid 2023,tinto,6,407.66,yes,false
+WEB-12335,2023-12-19,SILVIA.GUTIERREZ19@EXAMPLE.COM,Silvia,Gutiérrez Martínez,0034654366197,28004,Champagne Brut (importación),espumoso,6,116.29,yes,true
+WEB-12305,2024-07-29,ines.sanchez31@example.net,Inés,Sánchez Herrera,692683467,28039,Albariño Rías Baixas 2024,blanco,6,80.19,no,false
+WEB-12927,2026-03-07, lucia.navarro@example.net  ,Lucía,NAVARRO DOMÍNGUEZ,670849197,28003,Ribera del Duero Crianza 2021,tinto,6,138.36,yes,true
+WEB-11628,2025-07-19,ADRIAN.NUNEZ@EXAMPLE.ORG,ADRIÁN,Núñez Muñoz,,28020,Txakoli 2024,blanco,6,61.64,yes,true
+WEB-12066,2024-10-28,pablo.moreno@example.com,Pablo,Moreno Castillo,674 350 354,28015,Rosado de Navarra 2024,rosado,3,39.46,no,false
+WEB-11525,2026-01-18,Tomas.martin@example.net,Tomas,Martín Sanz,+34 617 31 06 99,28036,Garnacha de Madrid 2023,tinto,6,52.15,no,false
+WEB-10584,2026-06-07, jaime.cruz@example.com  ,Jaime,Cruz Cortés,,28028,Corpinnat Gran Reserva,espumoso,3,30.80,no,false
+WEB-12665,2025-10-12,CLARA.ROMERO63@EXAMPLE.ORG,Clara,Romero Gallego,,28003,Toro Roble 2022,tinto,12,236.07,no,false
+WEB-12559,2026-11-16,Nuria.herrera@example.org,NURIA,Herrera Leon,,28004,Ribera del Duero Crianza 2021,tinto,6,150.24,yes,false
+WEB-11374,2026-09-20,irene.cabrera17@example.org,Irene,Cabrera Ortega,,28003,Champagne Brut (importación),espumoso,3,32.09,yes,true
+WEB-11484,2023-07-20,irene.medina@example.net,Irene,Medina Sánchez,673 678 409,28003,Corpinnat Gran Reserva,espumoso,6,81.24,yes,true
+WEB-12342,2024-02-20,silvia.gutierrez19@example.com,Silvia,Gutiérrez Martínez,0034654366197,28004,Priorat 2020,tinto,3,54.36,yes,true
+WEB-11630,2025-09-08,Adrian.nunez@example.org,Adrián,Núñez Muñoz,675 360 266,28020,Txakoli 2024,blanco,6,75.34,yes,true
+WEB-11986,2025-12-31,alvaro.alonso22@example.com,Álvaro,Alonso,622422051,28004,Toro Roble 2022,tinto,3,58.21,no,false
+WEB-11369,2026-09-05,IRENE.CABRERA17@EXAMPLE.ORG,Irene,Cabrera Ortega,,28003,Champagne Brut (importación),espumoso,3,38.15,yes,true
+WEB-10828,2026-03-29,sergio.castro@example.org,Sergio,Castro Prieto,688-971-195,28010,Priorat 2020,tinto,6,127.87,yes,true
+WEB-11872,2025-03-22, david.navarro42@example.org  ,David,Navarro Vázquez,,28003,Champagne Brut (importación),espumoso,6,246.30,yes,false
+WEB-12345,2024-12-19, pablo.fernandez63@example.net  ,Pablo,Fernandez Garcia,667270535,28012,Ribera del Duero Crianza 2021,tinto,6,80.34,no,false
+WEB-13075,2025-10-29,alberto.munoz@example.org,ALBERTO,Muñoz,0034674232791,28003,Garnacha de Madrid 2023,tinto,3,60.62,no,false
+WEB-11475,2026-03-11,HUGO.LOZANO@EXAMPLE.COM,HUGO,Lozano Gallego,,28003,Toro Roble 2022,tinto,12,311.96,yes,true
+WEB-13194,2026-09-05,irene.cabrera17@example.org,Raquel,Cabrera Ortega,,28003,Rioja Reserva 2019,tinto,6,61.61,yes,true
+WEB-11241,2026-10-11,carlos.diaz16@example.com,Carlos,Díaz Gil,606-571-451,28014,Toro Roble 2022,tinto,6,156.07,no,false
+WEB-10975,2026-07-03,Lucia.torres@example.org,Lucia,TORRES HERNÁNDEZ,687.071.573,28008,Rioja Reserva 2019,tinto,6,100.08,yes,true
+WEB-11274,2026-06-11,mario.ortiz@example.net,  Mario ,Ortiz,,28045,Cava Brut Nature Reserva,espumoso,3,38.28,yes,true
+WEB-12030,2025-11-29,JOSE.MOLINA34@EXAMPLE.COM,José,Molina,+34 613 94 31 81,28004,Ribera del Duero Crianza 2021,tinto,12,160.73,yes,false
+WEB-12364,2025-10-27,Pablo.fernandez63@example.net,Pablo,Fernández García,+34 667 27 05 35,28012,Rioja Reserva 2019,tinto,6,55.15,no,false
+WEB-13032,2026-11-02, ines.ramos@example.com  ,Inés,Ramos Gutiérrez,,28003,Priorat 2020,tinto,3,31.13,no,false
+WEB-11799,2026-06-28,paula.delgado@example.org,Paula,DELGADO,+34 622 55 55 13,28010,Clarete Cigales 2024,rosado,6,122.40,no,false
+WEB-10800,2025-11-13,begona.rodriguez@example.org,Begoña,Rodriguez,,28004,Txakoli 2024,blanco,12,876.73,no,false
+WEB-12882,2025-10-23,manuel.gil@example.com,MANUEL,Gil,627515134,28005,Toro Roble 2022,tinto,3,75.81,no,false
+WEB-11289,2024-08-27,pilar.herrera@example.com,Pilar,Herrera Cano,+34 675 30 12 31,28008,Rioja Reserva 2019,tinto,6,368.84,no,false
+WEB-13201,2026-09-05,irene.cabrera17@example.org,Raquel,Cabrera Ortega,,28003,Verdejo Rueda 2024,blanco,12,118.27,yes,true
+WEB-11847,2025-11-02,irene.santos42@example.org,Irene,Santos,661-090-079,28020,Priorat 2020,tinto,3,105.16,no,false
+WEB-11073,2025-06-20,pablo.marquez45@example.com,Pablo,Márquez Ortiz,624317088,28004,Godello Valdeorras 2023,blanco,6,144.74,yes,true
+WEB-12572,2026-09-21,hugo.calvo@example.com,Hugo,Calvo Guerrero,+34 602 85 82 29,28028,Cava Brut Nature Reserva,espumoso,6,53.00,yes,true
+WEB-12416,2024-01-01,MANUEL.CASTILLO14@EXAMPLE.ORG,Manuel,Castillo Vidal,641401373,28015,Champagne Brut (importación),espumoso,6,270.89,yes,true
+WEB-12999,2025-11-07,TERESA.PENA9@EXAMPLE.ORG,TERESA,Peña Garrido,658047639,28004,Rioja Reserva 2019,tinto,12,772.76,no,false
+WEB-11510,2026-01-12,carlos.ortiz@example.com,Carlos,Ortiz Castillo,+34 668 70 77 10,28015,Verdejo Rueda 2024,blanco,6,123.75,yes,true
+WEB-11378,2025-03-03,jaime.calvo@example.org,  Jaime ,Calvo Castro,,28010,Champagne Brut (importación),espumoso,6,170.65,yes,false
+WEB-11053,2026-02-16,silvia.gutierrez@example.com,Silvia,Gutierrez Hernandez,,28006,Champagne Brut (importación),espumoso,6,447.23,no,false
+WEB-11924,2026-06-17, silvia.nunez90@example.net  ,Silvia,Núñez Gil,,28004,Garnacha de Madrid 2023,tinto,6,106.38,yes,true
+WEB-11449,2026-03-11,hugo.lozano@example.com,Hugo,Lozano Gallego,,28003,Manzanilla de Sanlúcar,generoso,12,316.85,yes,true
+WEB-13246,2024-11-14,rocio.leon@example.net,Mario,León Medina,+34 680 20 15 07,28039,Pedro Ximénez,dulce,3,30.11,yes,true
+WEB-10478,2026-10-13,irene.ramos@example.com,Irene,Ramos,626.426.932,28002,Priorat 2020,tinto,6,78.24,yes,false
+WEB-11375,2024-08-17,jaime.calvo@example.org,JAIME,Calvo Castro,600423477,28010,Verdejo Rueda 2024,blanco,12,208.71,yes,false
+WEB-10960,2026-07-03,LUCIA.TORRES@EXAMPLE.ORG,Lucía,Torres Hernández,,28008,Toro Roble 2022,tinto,3,83.87,yes,true
+WEB-12506,2026-11-20,MARTA.NUNEZ@EXAMPLE.ORG,MARTA,Núñez,+34 617 27 71 39,28004,Champagne Brut (importación),espumoso,12,216.34,no,false
+WEB-12460,2026-06-02,INES.VAZQUEZ74@EXAMPLE.COM,INÉS,Vázquez,666.860.199,28004,Rioja Reserva 2019,tinto,6,78.38,yes,false
+WEB-10510,2024-01-01,cristina.martinez@example.net,CRISTINA,Martínez Ruiz,623.565.096,28003,Priorat 2020,tinto,6,68.80,no,false
+WEB-11216,2026-04-18,javier.guerrero35@example.com,Javier,Guerrero,,28028,Albariño Rías Baixas 2024,blanco,6,60.39,yes,true
+WEB-11137,2026-10-03,PAULA.CABRERA12@EXAMPLE.NET,Paula,Cabrera Cano,,28028,Bierzo Mencía 2022,tinto,3,151.99,no,false
+WEB-11549,2026-07-10,cristina.gallego@example.com,Cristina,Gallego Calvo,,28010,Txakoli 2024,blanco,12,143.78,yes,true
+WEB-12000,2025-03-27,sergio.gil60@example.net,Sergio,  Gil  Prieto ,,28010,Toro Roble 2022,tinto,12,105.76,no,false
+WEB-11217,2025-02-08,ROCIO.GUERRERO8@EXAMPLE.NET,ROCÍO,Guerrero Calvo,,28010,Albariño Rías Baixas 2024,blanco,6,80.90,no,false
+WEB-10902,2024-08-16,jorge.sanz@example.com,Jorge,Sanz,,28003,Manzanilla de Sanlúcar,generoso,6,69.47,yes,true
+WEB-11534,2026-10-13,jaime.delgado32@example.com,Jaime,Delgado,689.174.982,28015,Ribera del Duero Crianza 2021,tinto,3,205.28,yes,true
+WEB-11421,2026-05-26,sergio.gonzalez74@example.org,Sergio,González Moreno,636.954.501,28020,Ribera del Duero Crianza 2021,tinto,6,191.80,yes,false
+WEB-11679,2026-01-11,Raul.ramirez27@example.net,Raul,Ramírez Gallego,+34 600 32 89 96,28028,Garnacha de Madrid 2023,tinto,6,54.58,no,false
+WEB-11600,2024-05-05,jose.romero25@example.net,José,Romero,602447983,28045,Priorat 2020,tinto,3,33.70,no,false
+WEB-10558,2026-04-13,elena.guerrero38@example.org,Elena,Guerrero Castro,616-165-615,28004,Rioja Reserva 2019,tinto,6,56.33,yes,true
+WEB-11638,2025-06-09,BEGONA.CABRERA@EXAMPLE.NET,BEGOÑA,Cabrera Martínez,697771973,28036,Amontillado VORS,generoso,6,162.05,yes,true
+WEB-10672,2024-03-06,manuel.delgado@example.net,Manuel,  Delgado  Iglesias ,,28004,Ribera del Duero Crianza 2021,tinto,12,125.43,yes,false
+WEB-12588,2026-11-13,rodrigo.garcia@example.net,Rodrigo,García Martínez,+34 604 00 07 75,28003,Bierzo Mencía 2022,tinto,3,205.13,no,false
+WEB-11358,2026-04-09,carmen.rubio@example.org,CARMEN,RUBIO MARTÍN,606-757-774,28010,Toro Roble 2022,tinto,6,160.90,no,false
+WEB-12774,2024-08-31,hugo.leon@example.com,Hugo,León Gil,+34 698 96 50 86,28015,Rioja Reserva 2019,tinto,6,85.35,yes,false
+WEB-11066,2025-05-21,pablo.marquez45@example.com,Pablo,Márquez Ortiz,624-317-088,28004,Godello Valdeorras 2023,blanco,12,244.27,yes,true
+WEB-12245,2024-06-07,adrian.gonzalez99@example.net,ADRIÁN,González Díaz,,28010,Ribera del Duero Crianza 2021,tinto,12,141.40,yes,false
+WEB-10611,2026-08-23,jaime.cruz@example.com,Jaime,Cruz Cortés,,28028,Corpinnat Gran Reserva,espumoso,12,135.52,no,false
+WEB-12975,2025-08-18,SILVIA.GONZALEZ@EXAMPLE.COM,Silvia,  González  Moreno ,655443606,28010,Priorat 2020,tinto,3,40.61,yes,false
+WEB-12153,2025-07-21,raul.santos@example.com,Raúl,Santos Jiménez,,28008,Clarete Cigales 2024,rosado,3,45.61,no,false
+WEB-10916,2026-09-28,jose.navarro@example.com,José,  Navarro ,,28003,Pedro Ximénez,dulce,12,114.02,yes,true
+WEB-10830,2024-09-30,Manuel.iglesias67@example.net,Manuel,IGLESIAS MARTÍN,+34 637 48 96 47,28010,Cava Brut Nature Reserva,espumoso,3,36.21,no,false
+WEB-11021,2026-04-02,fernando.cortes@example.net,Fernando,Cortés Romero,613-722-818,28010,Albariño Rías Baixas 2024,blanco,6,158.04,yes,true
+WEB-11326,2024-12-30,DANIEL.GARRIDO@EXAMPLE.NET,Daniel,  Garrido  Herrera ,661143586,28005,Moscatel de Alejandría,dulce,3,155.51,yes,false
+WEB-11718,2026-07-04,clara.torres@example.net,Clara,TORRES SÁNCHEZ,605 057 727,28003,Corpinnat Gran Reserva,espumoso,6,69.00,yes,false
+WEB-11343,2023-11-12,JORGE.DOMINGUEZ@EXAMPLE.ORG,Jorge,Domínguez Jiménez,0034653852706,28004,Garnacha de Madrid 2023,tinto,6,59.95,yes,false
+WEB-12827,2023-06-07,julia.navarro@example.net,Julia,Navarro Gallego,631.992.501,28006,Verdejo Rueda 2024,blanco,3,44.51,no,false
+WEB-10500,2026-01-18,cristina.perez@example.org,Cristina,Perez Ruiz,+34 691 82 40 79,28014,Bierzo Mencía 2022,tinto,3,34.94,yes,true
+WEB-12286,2025-09-16,oscar.serrano@example.com,Óscar,Serrano Gutierrez,637.443.511,28010,Verdejo Rueda 2024,blanco,6,65.21,yes,false
+WEB-13042,2025-07-01,sergio.gallego40@example.net,Sergio,Gallego Marin,+34 622 37 19 01,28015,Corpinnat Gran Reserva,espumoso,6,64.09,no,false
+WEB-12609,2025-11-25,teresa.sanz74@example.com,Teresa,  Sanz  Méndez ,642719025,28036,Rosado de Navarra 2024,rosado,3,63.39,no,false
+WEB-11619,2025-06-17,adrian.nunez@example.org,Adrián,Núñez Muñoz,675 360 266,28020,Godello Valdeorras 2023,blanco,6,59.14,yes,true
+WEB-12493,2026-03-16,ines.alonso50@example.org,Inés,Alonso Fernandez,,28010,Garnacha de Madrid 2023,tinto,6,159.30,yes,true
+WEB-10481,2026-03-24,pablo.marin@example.com,Pablo,Marín Rubio,0034631016507,28036,Toro Roble 2022,tinto,6,281.89,yes,true
+WEB-12487,2025-11-08,ines.alonso50@example.org,Inés,ALONSO FERNÁNDEZ,,28010,Toro Roble 2022,tinto,3,53.26,yes,true
+WEB-11650,2025-04-23,Alberto.nunez48@example.org,Alberto,Núñez Hernández,678 307 534,28010,Fino de Jerez,generoso,3,54.11,yes,true
+WEB-12110,2024-07-15, maria.vidal@example.org  ,María,Vidal Santos,+34 678 33 76 95,28005,Priorat 2020,tinto,12,844.81,no,false
+WEB-10572,2026-06-07,elena.guerrero38@example.org,Elena,Guerrero Castro,616 165 615,28004,Priorat 2020,tinto,6,87.04,yes,true
+WEB-10729,2026-11-03,mario.moreno52@example.org,Mario,Moreno,603 994 722,28015,Fino de Jerez,generoso,12,124.41,yes,true
+WEB-10634,2026-02-17,teresa.ramos@example.com,  Teresa ,Ramos,630 109 146,28010,Moscatel de Alejandría,dulce,3,28.18,no,false
+WEB-10782,2025-10-28,BEGONA.RODRIGUEZ@EXAMPLE.ORG,Begona,Rodríguez,+34 613 28 37 03,28004,Txakoli 2024,blanco,6,429.04,no,false
+WEB-12329,2023-12-08,silvia.gutierrez19@example.com,Silvia,  Gutiérrez  Martínez ,0034654366197,28004,Toro Roble 2022,tinto,6,115.82,yes,true
+WEB-11972,2026-01-13,ines.herrera11@example.com,Inés,Herrera,620.192.182,28015,Champagne Brut (importación),espumoso,6,51.69,no,false
+WEB-11950,2023-09-23,CLARA.MORALES@EXAMPLE.NET,Clara,Morales,+34 613 62 20 70,28015,Corpinnat Gran Reserva,espumoso,12,98.61,yes,false
+WEB-11013,2025-08-27,Lucia.alonso70@example.com,Lucía,Alonso Medina,+34 653 70 04 46,28020,Priorat 2020,tinto,12,160.32,no,false
+WEB-11035,2025-09-19,clara.castillo75@example.com,Clara,CASTILLO,628-242-233,28008,Godello Valdeorras 2023,blanco,6,170.47,yes,true
+WEB-13179,2026-06-22,DIEGO.PEREZ20@EXAMPLE.ORG,Diego,Pérez Blanco,0034609469989,28014,Manzanilla de Sanlúcar,generoso,6,50.44,yes,false
+WEB-12430,2025-03-01,DIEGO.TORRES50@EXAMPLE.ORG,Diego,Torres Rubio,630-292-203,28008,Toro Roble 2022,tinto,12,99.13,yes,true
+WEB-11779,2025-12-28,GONZALO.BLANCO70@EXAMPLE.ORG,Gonzalo,  Blanco ,,28010,Verdejo Rueda 2024,blanco,6,68.85,no,false
+WEB-11234,2025-06-02,Rocio.guerrero8@example.net,ROCÍO,Guerrero Calvo,+34 667 99 07 89,28010,Garnacha de Madrid 2023,tinto,6,58.54,no,false
+WEB-10557,2025-12-29,ELENA.GUERRERO38@EXAMPLE.ORG,Elena,GUERRERO CASTRO,616-165-615,28004,Albariño Rías Baixas 2024,blanco,3,27.04,yes,true
+WEB-12088,2025-03-02,Pablo.moreno@example.com,Pablo,Moreno Castillo,674.350.354,28015,Garnacha de Madrid 2023,tinto,6,67.17,no,false
+WEB-12399,2025-11-24, miguel.pena@example.net  ,MIGUEL,PEÑA GÓMEZ,639 644 103,28002,Cava Brut Nature Reserva,espumoso,6,96.85,yes,false
+WEB-10530,2026-02-01,irene.nunez@example.net,Irene,Núñez,,28008,Ribera del Duero Crianza 2021,tinto,3,40.30,yes,false
+WEB-10849,2025-06-25,MARIO.RAMIREZ95@EXAMPLE.ORG,Mario,RAMÍREZ SÁNCHEZ,626449317,28002,Bierzo Mencía 2022,tinto,6,59.32,yes,true
+WEB-12159,2025-09-13,raul.santos@example.com,Raul,  Santos  Jiménez ,,28008,Champagne Brut (importación),espumoso,6,82.61,no,false
+WEB-11017,2026-08-25,ANA.ORTIZ49@EXAMPLE.NET,Ana,Ortiz Prieto,,28008,Priorat 2020,tinto,6,394.87,no,false
+WEB-12835,2023-08-11,Julia.navarro@example.net,Julia,Navarro Gallego,0034631992501,28006,Verdejo Rueda 2024,blanco,6,68.01,no,false
+WEB-13026,2025-10-28,ana.hernandez82@example.com,Ana,Hernández Pérez,,28004,Toro Roble 2022,tinto,3,31.89,yes,true
+WEB-11657,2026-05-24,pilar.rodriguez77@example.org,Pilar,Rodríguez,633 014 757,28008,Ribera del Duero Crianza 2021,tinto,3,74.99,no,false
+WEB-12302,2024-06-26,ines.sanchez31@example.net,Ines,Sanchez Herrera,692-683-467,28039,Godello Valdeorras 2023,blanco,6,55.50,no,false
+WEB-12902,2026-05-02,manuel.gil@example.com,Manuel,Gil,0034627515134,28005,Priorat 2020,tinto,12,234.82,no,false
+WEB-12425,2025-12-31,manuel.castillo14@example.org,Manuel,Castillo Vidal,+34 641 40 13 73,28015,Corpinnat Gran Reserva,espumoso,6,341.33,yes,true
+WEB-12474,2025-01-28,diego.delgado36@example.org,Diego,DELGADO SANZ,+34 666 24 87 49,28015,Txakoli 2024,blanco,6,111.25,yes,false
+WEB-12472,2026-09-02,Sofia.diaz73@example.net,Sofía,Díaz,678297307,28003,Priorat 2020,tinto,12,550.73,no,false
+WEB-12179,2024-12-26,inigo.gonzalez86@example.org,Íñigo,Gonzalez Iglesias,,28005,Ribera del Duero Crianza 2021,tinto,12,247.33,no,false
+WEB-11710,2026-01-21,Elena.fernandez12@example.com,ELENA,Fernandez,620922725,28012,Ribera del Duero Crianza 2021,tinto,3,47.76,yes,false
+WEB-11290,2024-10-03,Pilar.herrera@example.com,Pilar,Herrera Cano,675-301-231,28008,Amontillado VORS,generoso,6,454.34,no,false
+WEB-13130,2025-03-26,lucia.gallego@example.org,Lucía,GALLEGO,659.765.360,28010,Champagne Brut (importación),espumoso,12,96.89,no,false
+WEB-12841,2025-12-30,raquel.diaz@example.org,RAQUEL,  Díaz ,+34 646 95 98 78,28006,Bierzo Mencía 2022,tinto,6,143.46,yes,true
+WEB-11264,2024-01-09,david.castro@example.com,DAVID,Castro,,28010,Champagne Brut (importación),espumoso,12,148.00,yes,true
+WEB-11980,2024-12-23,marta.fernandez15@example.com,Marta,Fernández Moreno,+34 630 76 73 19,28010,Godello Valdeorras 2023,blanco,6,114.15,no,false
+WEB-12468,2025-10-27,cristina.rodriguez70@example.net,Cristina,Rodríguez Rubio,,28004,Rioja Reserva 2019,tinto,3,64.37,yes,true
+WEB-10833,2026-03-26,Manuel.iglesias67@example.net,Manuel,IGLESIAS MARTÍN,637.489.647,28010,Ribera del Duero Crianza 2021,tinto,12,99.48,no,false
+WEB-11752,2026-05-02,diego.cruz6@example.net,Diego,  Cruz  Castro ,665 643 559,28010,Clarete Cigales 2024,rosado,6,169.26,no,false
+WEB-12167,2024-08-31,ignacio.vidal70@example.net,IGNACIO,Vidal,655-531-622,28002,Ribera del Duero Crianza 2021,tinto,6,159.45,yes,true
+WEB-11220,2025-04-17,rocio.guerrero8@example.net,ROCÍO,GUERRERO CALVO,667.990.789,28010,Bierzo Mencía 2022,tinto,3,40.54,no,false
+WEB-13076,2026-01-09, alberto.munoz@example.org  ,Alberto,Muñoz,,28003,Godello Valdeorras 2023,blanco,3,64.89,no,false
+WEB-11193,2026-04-09,julia.serrano@example.net,Julia,SERRANO CALVO,632-045-358,28008,Toro Roble 2022,tinto,6,63.05,yes,true
+WEB-10930,2025-11-14,lucia.torres99@example.com,Lucía,Torres Gutiérrez,616.075.647,28015,Toro Roble 2022,tinto,6,92.83,yes,true
+WEB-11468,2026-03-11, hugo.lozano@example.com  ,Hugo,Lozano Gallego,,28003,Ribera del Duero Crianza 2021,tinto,6,129.65,yes,true
+WEB-11507,2026-05-07,diego.ramirez@example.com,Diego,RAMÍREZ,689677458,28005,Verdejo Rueda 2024,blanco,6,79.91,yes,true
+WEB-10815,2026-07-08,cristina.munoz@example.org,Cristina,MUÑOZ,666.598.507,28015,Ribera del Duero Crianza 2021,tinto,12,317.40,yes,true
+WEB-13143,2024-01-30,CRISTINA.FERNANDEZ62@EXAMPLE.NET,Cristina,Fernández,,28003,Priorat 2020,tinto,6,150.96,no,false
+WEB-10997,2025-06-08,ignacio.romero37@example.org,Ignacio,Romero León,0034671021778,28003,Rosado de Navarra 2024,rosado,6,232.64,no,false
+WEB-10865,2026-11-21,mario.rodriguez@example.net,Mario,RODRÍGUEZ FERNÁNDEZ,0034656227318,28039,Godello Valdeorras 2023,blanco,6,155.64,yes,true
+WEB-12451,2024-05-20,miguel.prieto@example.org,Miguel,Prieto Ortiz,655 765 192,28010,Txakoli 2024,blanco,12,281.61,yes,false
+WEB-11341,2026-11-24,silvia.ramos18@example.com,Silvia,Ramos,0034679150877,28003,Corpinnat Gran Reserva,espumoso,6,145.01,yes,true
+WEB-10925,2023-08-17,noelia.nunez@example.com,Noelia,Nunez,664160409,28028,Godello Valdeorras 2023,blanco,12,734.91,no,false
+WEB-11500,2026-07-22,IRENE.MUNOZ73@EXAMPLE.COM,Irene,Munoz,0034687303666,28006,Cava Brut Nature Reserva,espumoso,6,74.98,yes,true
+WEB-13062,2024-10-25,jorge.sanz@example.net,Jorge,Sanz Serrano,651 741 008,28015,Garnacha de Madrid 2023,tinto,3,79.16,no,false
+WEB-11615,2024-10-09,jose.romero25@example.net,José,Romero,602447983,28045,Priorat 2020,tinto,6,63.95,no,false
+WEB-10680,2026-02-15,manuel.delgado@example.net,Manuel,Delgado Iglesias,,28004,Verdejo Rueda 2024,blanco,12,134.61,yes,false
+WEB-11665,2026-01-11,Raul.ramirez27@example.net,RAÚL,Ramírez Gallego,600-328-996,28028,Txakoli 2024,blanco,6,69.18,no,false
+WEB-11306,2024-02-09, daniel.garrido@example.net  ,Daniel,Garrido Herrera,,28005,Pedro Ximénez,dulce,6,197.21,yes,false
+WEB-10751,2025-08-29,andres.serrano@example.com,ANDRÉS,Serrano Ramirez,,28003,Garnacha de Madrid 2023,tinto,6,101.52,yes,false
+WEB-11416,2026-05-25,SERGIO.GONZALEZ74@EXAMPLE.ORG,SERGIO,González Moreno,636-954-501,28020,Clarete Cigales 2024,rosado,6,349.65,yes,false
+WEB-12194,2025-12-28,MANUEL.DELGADO@EXAMPLE.ORG,MANUEL,Delgado Serrano,694.767.330,28015,Verdejo Rueda 2024,blanco,6,61.74,yes,true
+WEB-11114,2026-06-17,paula.cabrera12@example.net,Paula,Cabrera Cano,,28028,Garnacha de Madrid 2023,tinto,6,245.69,no,false
+WEB-10698,2024-05-06,rocio.mendez81@example.net,Rocío,Méndez,622.100.084,28039,Corpinnat Gran Reserva,espumoso,6,141.64,no,false
+WEB-13053,2025-05-19,oscar.gonzalez15@example.com,Óscar,González Márquez,611173029,28014,Godello Valdeorras 2023,blanco,3,32.35,yes,false
+WEB-11158,2025-11-11,jose.cortes@example.com,José,Cortés,+34 690 33 33 48,28015,Toro Roble 2022,tinto,6,167.25,yes,true
+WEB-12765,2023-11-03,hugo.leon@example.com,Hugo,  León  Gil ,698-965-086,28015,Amontillado VORS,generoso,6,78.77,yes,false
+WEB-12114,2025-12-19,elena.dominguez@example.net,ELENA,Domínguez Cruz,,28008,Garnacha de Madrid 2023,tinto,6,57.32,yes,true
+WEB-11568,2025-02-12,FERNANDO.CASTRO@EXAMPLE.ORG,Fernando,CASTRO,,28015,Bierzo Mencía 2022,tinto,3,37.19,no,false
+WEB-11992,2026-06-11,alvaro.alonso22@example.com,Álvaro,Alonso,622-422-051,28004,Garnacha de Madrid 2023,tinto,3,46.45,no,false
+WEB-10737,2026-10-22,PAULA.MENDEZ@EXAMPLE.COM,Paula,Méndez Vidal,+34 672 21 13 95,28045,Garnacha de Madrid 2023,tinto,3,24.15,yes,false
+WEB-12939,2025-08-06, tomas.herrera68@example.com  ,Tomás,HERRERA GÓMEZ,,28002,Champagne Brut (importación),espumoso,3,186.68,yes,true
+WEB-13173,2024-10-16,diego.perez20@example.org,Diego,Perez Blanco,609 469 989,28014,Fino de Jerez,generoso,12,124.59,yes,false
+WEB-10654,2024-12-21,jose.gutierrez@example.com,Jose,Gutierrez,,28005,Cava Brut Nature Reserva,espumoso,3,37.15,yes,true
+WEB-12365,2023-09-27,miguel.pena@example.net,Miguel,PEÑA GÓMEZ,639644103,28002,Cava Brut Nature Reserva,espumoso,3,68.56,yes,false
+WEB-12941,2025-09-08,tomas.herrera68@example.com,Tomás,Herrera Gómez,,28002,Cava Brut Nature Reserva,espumoso,6,326.45,yes,true
+WEB-11005,2025-05-09,Diego.gutierrez19@example.org,Diego,Gutiérrez,0034641126352,28010,Cava Brut Nature Reserva,espumoso,12,286.61,yes,true
+WEB-10539,2025-11-20,gonzalo.cano@example.com,Gonzalo,Cano,,28003,Godello Valdeorras 2023,blanco,6,253.74,yes,true
+WEB-13237,2024-08-12,Rocio.leon@example.net,MARIO,León Medina,680.201.507,28039,Moscatel de Alejandría,dulce,12,115.35,yes,true
+WEB-10840,2026-04-05,manuel.iglesias67@example.net,Manuel,Iglesias Martín,+34 637 48 96 47,28010,Txakoli 2024,blanco,3,38.00,no,false
+WEB-10555,2026-09-25,gonzalo.cano@example.com,Gonzalo,Cano,600-657-803,28003,Verdejo Rueda 2024,blanco,6,348.04,yes,true
+WEB-10873,2024-11-21,alvaro.sanchez51@example.com,Álvaro,Sánchez,685.658.353,28010,Godello Valdeorras 2023,blanco,12,166.93,no,false
+WEB-13185,2026-07-22,Diego.perez20@example.org,Diego,Pérez Blanco,609-469-989,28014,Fino de Jerez,generoso,12,130.49,yes,false
+WEB-12915,2025-10-14,TOMAS.RUIZ72@EXAMPLE.ORG,Tomás,Ruiz Santos,,28010,Rioja Reserva 2019,tinto,3,228.00,yes,true
+WEB-11554,2026-07-13,cristina.gallego@example.com,Cristina,Gallego Calvo,,28010,Toro Roble 2022,tinto,3,39.60,yes,true
+WEB-11043,2026-09-18,TOMAS.CALVO@EXAMPLE.ORG,Tomás,  Calvo ,,28015,Bierzo Mencía 2022,tinto,3,58.34,yes,true
+WEB-12779,2025-06-25,MIGUEL.NUNEZ@EXAMPLE.COM,Miguel,Núñez Martínez,,28039,Godello Valdeorras 2023,blanco,6,51.58,yes,false
+WEB-12523,2026-06-03,fernando.prieto55@example.org,Fernando,Prieto,687 514 568,28004,Txakoli 2024,blanco,3,27.29,no,false
+WEB-11918,2026-05-23,SILVIA.NUNEZ90@EXAMPLE.NET,SILVIA,Núñez Gil,,28004,Rioja Reserva 2019,tinto,6,147.15,yes,true
+WEB-11415,2026-05-24,sergio.gonzalez74@example.org,Sergio,GONZÁLEZ MORENO,0034636954501,28020,Godello Valdeorras 2023,blanco,12,670.43,yes,false
+WEB-12003,2025-04-02,sergio.gil60@example.net,Sergio,Gil Prieto,694748851,28010,Verdejo Rueda 2024,blanco,6,81.69,no,false
+WEB-13228,2025-05-04,rocio.guerrero8@example.net,RAÚL,  Guerrero  Calvo ,607972020,28010,Pedro Ximénez,dulce,3,31.80,no,false
+WEB-11910,2026-05-06,silvia.nunez90@example.net,Silvia,Núñez Gil,,28004,Bierzo Mencía 2022,tinto,12,309.73,yes,true
+WEB-11688,2024-12-19,carmen.vazquez87@example.com,CARMEN,Vázquez,673-270-608,28015,Priorat 2020,tinto,3,73.57,yes,false
+WEB-11930,2026-08-12,silvia.nunez90@example.net,Silvia,Núñez Gil,,28004,Cava Brut Nature Reserva,espumoso,6,107.46,yes,true
+WEB-11743,2026-07-04,clara.torres@example.net,Clara,Torres Sánchez,605 057 727,28003,Corpinnat Gran Reserva,espumoso,12,132.34,yes,false
+WEB-12542,2026-02-20,raul.castro@example.org,Raúl,CASTRO MARÍN,604-124-277,28010,Ribera del Duero Crianza 2021,tinto,12,133.62,yes,false
+WEB-11088,2025-08-09,pablo.marquez45@example.com,Pablo,MÁRQUEZ ORTIZ,624 317 088,28004,Albariño Rías Baixas 2024,blanco,6,154.78,yes,true
+WEB-12009,2025-04-29,sergio.gil60@example.net,Sergio,Gil Prieto,694748851,28010,Godello Valdeorras 2023,blanco,6,83.20,no,false
+WEB-12280,2025-01-04,oscar.serrano@example.com,Óscar,Serrano Gutiérrez,637443511,28010,Albariño Rías Baixas 2024,blanco,6,76.76,yes,false
+WEB-11838,2025-08-29,irene.santos42@example.org,Irene,Santos,0034661090079,28020,Priorat 2020,tinto,3,229.47,no,false
+WEB-12794,2025-07-28,miguel.nunez@example.com,Miguel,Núñez Martínez,,28039,Albariño Rías Baixas 2024,blanco,6,67.22,yes,false
+WEB-13139,2023-11-27,cristina.fernandez62@example.net,Cristina,Fernández,,28003,Toro Roble 2022,tinto,6,133.82,no,false
+WEB-11586,2024-02-24,jose.romero99@example.net,José,ROMERO,602-447-983,28045,Toro Roble 2022,tinto,12,111.53,no,false
+WEB-12511,2026-06-15,LUCIA.SERRANO62@EXAMPLE.NET,Lucía,Serrano Vidal,606.713.154,28010,Corpinnat Gran Reserva,espumoso,6,242.96,no,false
+WEB-12558,2026-09-14,noelia.garcia@example.com,NOELIA,García Cortés,631.211.085,28003,Ribera del Duero Crianza 2021,tinto,6,63.03,unsubscribed,true
+WEB-11968,2026-10-25,silvia.romero@example.com,Silvia,Romero Prieto,0034687313490,28008,Moscatel de Alejandría,dulce,3,41.13,no,false
+WEB-12787,2025-06-29,Miguel.nunez@example.com,Miguel,Núñez Martínez,,28039,Albariño Rías Baixas 2024,blanco,12,166.95,yes,false
+WEB-12394,2025-06-22,miguel.pena@example.net,Miguel,Peña Gómez,639 644 103,28002,Clarete Cigales 2024,rosado,3,60.92,yes,false
+WEB-11260,2025-01-26,cristina.suarez@example.org,Cristina,  Suárez  Prieto ,669 315 478,28003,Priorat 2020,tinto,12,302.94,no,false
+WEB-11282,2026-06-15,mario.ortiz@example.net,Mario,Ortiz,,28045,Manzanilla de Sanlúcar,generoso,6,58.25,yes,true
+WEB-12471,2026-03-02,cristina.rodriguez70@example.net,Cristina,Rodríguez Rubio,,28004,Godello Valdeorras 2023,blanco,6,153.21,yes,true
+WEB-12229,2026-03-11,PAULA.MARTINEZ@EXAMPLE.ORG,Paula,Martínez Ruiz,,28015,Godello Valdeorras 2023,blanco,3,161.50,yes,true
+WEB-10988,2024-02-10,Ignacio.romero37@example.org,Ignacio,Romero Leon,,28003,Clarete Cigales 2024,rosado,6,371.79,no,false
+WEB-12263,2024-02-21,oscar.serrano@example.com,Oscar,Serrano Gutiérrez,0034637443511,28010,Albariño Rías Baixas 2024,blanco,12,144.78,yes,false
+WEB-12926,2025-08-19,lucia.navarro@example.net,Lucía,NAVARRO DOMÍNGUEZ,670 849 197,28003,Clarete Cigales 2024,rosado,6,161.20,yes,true
+WEB-10544,2026-03-14, gonzalo.cano@example.com  ,Gonzalo,Cano,600657803,28003,Albariño Rías Baixas 2024,blanco,6,401.54,yes,true
+WEB-11606,2024-10-04,jose.romero25@example.net,José,ROMERO,0034602447983,28045,Bierzo Mencía 2022,tinto,3,36.29,no,false
+WEB-12950,2023-10-22,SILVIA.RUIZ@EXAMPLE.ORG,Silvia,Ruiz Martínez,,28015,Clarete Cigales 2024,rosado,6,292.85,yes,false
+WEB-12582,2026-11-12,RODRIGO.GARCIA@EXAMPLE.NET,Rodrigo,Garcia Martinez,+34 604 00 07 75,28003,Champagne Brut (importación),espumoso,6,228.91,no,false
+WEB-10824,2025-06-28,sergio.castro@example.org,Sergio,Castro Prieto,+34 688 97 11 95,28010,Albariño Rías Baixas 2024,blanco,6,171.20,yes,true
+WEB-12868,2026-01-02,paula.ruiz86@example.com,Paula,Ruiz,,28036,Priorat 2020,tinto,6,159.32,yes,true
+WEB-10632,2025-12-13,teresa.ramos@example.net,Teresa,Ramos,630 109 146,28010,Verdejo Rueda 2024,blanco,3,34.69,no,false
+WEB-10647,2024-09-12,JOSE.GUTIERREZ@EXAMPLE.COM,Jose,Gutiérrez,673-516-970,28005,Garnacha de Madrid 2023,tinto,3,30.28,yes,true
+WEB-11487,2026-08-03,david.mendez5@example.com,DAVID,Méndez Torres,,28004,Cava Brut Nature Reserva,espumoso,3,62.45,yes,true
+WEB-11861,2026-08-20,julia.gonzalez75@example.net,Julia,González Calvo,,28010,Bierzo Mencía 2022,tinto,3,71.47,no,false
+WEB-10974,2026-07-03,lucia.torres@example.org,Lucía,Torres Hernández,687-071-573,28008,Garnacha de Madrid 2023,tinto,6,111.72,yes,true
+WEB-13213,2025-05-23,rocio.cruz62@example.org,Silvia,Cruz Romero,,28014,Verdejo Rueda 2024,blanco,12,121.32,yes,false
+WEB-10881,2025-09-09,alvaro.mendez@example.org,Álvaro,Méndez Torres,694 628 955,28010,Manzanilla de Sanlúcar,generoso,3,59.52,yes,true
+WEB-12188,2025-05-14,INIGO.GONZALEZ86@EXAMPLE.ORG,  Íñigo ,González Iglesias,,28005,Txakoli 2024,blanco,6,108.20,no,false
+WEB-12237,2023-08-24,adrian.gonzalez99@example.net,Adrián,González Díaz,626-787-007,28010,Cava Brut Nature Reserva,espumoso,6,70.83,yes,false
+WEB-10911,2024-08-16,jorge.sanz@example.com,Jorge,Sanz,,28003,Bierzo Mencía 2022,tinto,6,50.49,yes,true
+WEB-12807,2025-07-23,alberto.gutierrez35@example.org,ALBERTO,Gutiérrez Romero,667-546-440,28015,Verdejo Rueda 2024,blanco,6,160.11,yes,true
+WEB-10458,2025-03-20,alvaro.jimenez16@example.com,ÁLVARO,Jiménez Cortés,698 899 497,28045,Garnacha de Madrid 2023,tinto,3,33.17,yes,true
+WEB-11174,2025-12-20,Sergio.herrera@example.net,Sergio,Herrera Blanco,639 946 296,28004,Rosado de Navarra 2024,rosado,6,137.23,no,false
+WEB-12701,2023-06-02,hugo.marquez@example.com,Hugo,Márquez Castillo,,28010,Cava Brut Nature Reserva,espumoso,3,41.69,yes,true
+WEB-11064,2025-05-21,manuel.vazquez@example.net,MANUEL,Vázquez Iglesias,614.508.329,28010,Toro Roble 2022,tinto,6,133.17,yes,true
+WEB-10564,2026-05-19,elena.guerrero38@example.org,ELENA,Guerrero Castro,616 165 615,28004,Cava Brut Nature Reserva,espumoso,12,149.05,yes,true
+WEB-12444,2025-01-20,TERESA.RUIZ25@EXAMPLE.ORG,Teresa,Ruiz Serrano,602-040-710,28020,Txakoli 2024,blanco,6,178.76,yes,false
+WEB-13163,2026-04-28,lucia.sanchez@example.com,Lucía,Sánchez,+34 655 53 75 70,28004,Rosado de Navarra 2024,rosado,6,65.34,no,false
+WEB-11210,2026-04-18,javier.guerrero35@example.com,JAVIER,Guerrero,,28028,Godello Valdeorras 2023,blanco,6,68.52,yes,true
+WEB-11564,2024-12-30, fernando.castro@example.org  ,FERNANDO,CASTRO,,28015,Priorat 2020,tinto,6,67.39,no,false
+WEB-12097,2025-03-20,pablo.moreno@example.com,PABLO,Moreno Castillo,674 350 354,28015,Priorat 2020,tinto,3,37.10,no,false
+WEB-12047,2026-11-09,lucia.vidal@example.com,Lucía,Vidal Castillo,+34 653 15 67 14,28010,Priorat 2020,tinto,6,321.05,no,false
+WEB-11993,2026-11-11, paula.jimenez91@example.org  ,Paula,Jimenez Castro,,28015,Garnacha de Madrid 2023,tinto,6,298.19,no,false
+WEB-12578,2026-09-23,hugo.calvo@example.com,Hugo,Calvo Guerrero,602.858.229,28028,Godello Valdeorras 2023,blanco,6,53.31,yes,true
+WEB-11794,2026-05-05,gonzalo.blanco70@example.org,Gonzalo,Blanco,,28010,Corpinnat Gran Reserva,espumoso,3,27.72,no,false
+WEB-10896,2025-09-21,alvaro.mendez@example.org,Álvaro,Méndez Torres,694628955,28010,Amontillado VORS,generoso,3,57.48,yes,true
+WEB-12602,2025-07-17,teresa.sanz74@example.com,Teresa,SANZ MÉNDEZ,642.719.025,28036,Verdejo Rueda 2024,blanco,3,72.56,no,false
+WEB-12671,2025-11-10,Clara.romero63@example.org,Clara,  Romero  Gallego ,,28003,Ribera del Duero Crianza 2021,tinto,3,84.39,no,false
+WEB-11427,2026-05-29,sergio.gonzalez74@example.org,Sergio,González Moreno,636 954 501,28020,Clarete Cigales 2024,rosado,3,229.07,yes,false
+WEB-12254,2025-02-03,adrian.gonzalez99@example.net,Adrian,González Díaz,626.787.007,28010,Txakoli 2024,blanco,6,80.84,yes,false
+WEB-11692,2025-04-05,JAVIER.MOLINA30@EXAMPLE.NET,Javier,Molina Blanco,647-842-467,28008,Ribera del Duero Crianza 2021,tinto,6,348.16,yes,false
+WEB-10704,2025-10-18,rocio.mendez@example.net,Rocío,MÉNDEZ,622.100.084,28039,Corpinnat Gran Reserva,espumoso,3,61.64,no,false
+WEB-11691,2025-01-15,carmen.vazquez49@example.org,Carmen,Vázquez,0034673270608,28015,Fino de Jerez,generoso,6,129.67,yes,false
+WEB-12983,2025-08-27,silvia.gonzalez@example.com,Silvia,  González  Moreno ,+34 655 44 36 06,28010,Manzanilla de Sanlúcar,generoso,6,59.73,yes,false
+WEB-10674,2025-01-17,manuel.delgado@example.net,Manuel,Delgado Iglesias,,28004,Bierzo Mencía 2022,tinto,3,46.22,yes,false
+WEB-10496,2024-05-19,cristina.perez@example.org,  Cristina ,Pérez Ruiz,691824079,28014,Toro Roble 2022,tinto,6,79.20,yes,true
+WEB-12255,2025-01-15,raul.pena81@example.net,Raúl,Peña,+34 656 18 16 85,28008,Garnacha de Madrid 2023,tinto,6,162.77,no,false
+WEB-13079,2026-02-02,alberto.munoz@example.org,Alberto,Muñoz,674-232-791,28003,Ribera del Duero Crianza 2021,tinto,6,130.00,no,false
+WEB-10489,2026-07-14,pablo.marin@example.com,Pablo,Marín Rubio,0034631016507,28036,Priorat 2020,tinto,12,611.90,yes,true
+WEB-12359,2025-10-03,pablo.fernandez63@example.net,Pablo,Fernández García,667.270.535,28012,Clarete Cigales 2024,rosado,3,36.09,no,false
+WEB-10602,2026-07-19,jaime.cruz@example.com,Jaime,Cruz Cortés,,28028,Rosado de Navarra 2024,rosado,12,119.27,no,false
+WEB-10855,2025-08-31,Javier.morales@example.net,Javier,MORALES GÓMEZ,671.790.449,28008,Toro Roble 2022,tinto,3,24.76,yes,false
+WEB-13003,2026-04-14,mario.mendez@example.net,Mario,  Méndez  Torres ,611-838-589,28003,Rosado de Navarra 2024,rosado,6,137.26,no,false
+WEB-10635,2024-09-19,rocio.leon@example.net,Rocío,  León  Medina ,+34 674 75 10 01,28039,Priorat 2020,tinto,3,29.05,yes,true
+WEB-11299,2023-12-09,daniel.garrido@example.net,Daniel,Garrido Herrera,0034661143586,28005,Corpinnat Gran Reserva,espumoso,6,321.09,yes,false
+WEB-12379,2024-12-02,miguel.pena@example.net,Miguel,Peña Gómez,+34 639 64 41 03,28002,Corpinnat Gran Reserva,espumoso,3,79.84,yes,false
+WEB-12822,2023-06-04,julia.navarro@example.net,Julia,Navarro Gallego,631.992.501,28006,Txakoli 2024,blanco,3,26.85,no,false
+WEB-12309,2025-08-11,ines.sanchez31@example.net,Ines,Sánchez Herrera,692.683.467,28039,Verdejo Rueda 2024,blanco,3,25.50,no,false
+WEB-12816,2023-06-02,julia.navarro@example.net,Julia,Navarro Gallego,631992501,28006,Clarete Cigales 2024,rosado,12,134.73,no,false
+WEB-12912,2025-06-27,tomas.ruiz72@example.org,Tomás,Ruiz Santos,,28010,Rioja Reserva 2019,tinto,6,226.03,yes,true
+WEB-10491,2026-08-15,PABLO.MARIN@EXAMPLE.COM,Pablo,Marín Rubio,631.016.507,28036,Corpinnat Gran Reserva,espumoso,6,256.05,yes,true
+WEB-11807,2026-07-18,paula.delgado@example.net,Paula,Delgado,+34 622 55 55 13,28010,Priorat 2020,tinto,6,166.15,no,false
+WEB-12185,2025-02-23,inigo.gonzalez86@example.org,Íñigo,González Iglesias,,28005,Verdejo Rueda 2024,blanco,6,134.32,no,false
+WEB-10792,2025-11-01,BEGONA.RODRIGUEZ@EXAMPLE.ORG,Begoña,Rodríguez,613283703,28004,Garnacha de Madrid 2023,tinto,6,214.95,no,false
+WEB-12626,2025-12-30,PILAR.RAMIREZ@EXAMPLE.NET,Pilar,Ramirez,655.344.279,28003,Rosado de Navarra 2024,rosado,12,335.65,yes,true
+WEB-10482,2026-06-16,pablo.marin@example.com,PABLO,Marin Rubio,0034631016507,28036,Rioja Reserva 2019,tinto,6,234.71,yes,true
+WEB-12611,2026-06-09,teresa.sanz74@example.com,Teresa,  Sanz  Méndez ,642 719 025,28036,Clarete Cigales 2024,rosado,6,130.95,no,false
+WEB-11485,2025-09-09, irene.medina@example.net  ,Irene,Medina Sánchez,673-678-409,28003,Corpinnat Gran Reserva,espumoso,6,65.23,yes,true
+WEB-12875,2025-04-05,cristina.ortega86@example.com,Cristina,Ortega Iglesias,,28003,Albariño Rías Baixas 2024,blanco,6,66.96,yes,false
+WEB-10519,2024-02-14,cristina.martinez@example.net,Cristina,MARTÍNEZ RUIZ,+34 623 56 50 96,28003,Priorat 2020,tinto,6,61.29,no,false
+WEB-12439,2024-12-18,teresa.ruiz25@example.org,Teresa,Ruiz Serrano,0034602040710,28020,Godello Valdeorras 2023,blanco,6,130.21,yes,false
+WEB-12620,2025-01-22,gonzalo.ortega@example.net,Gonzalo,ORTEGA NAVARRO,633-927-083,28010,Ribera del Duero Crianza 2021,tinto,3,30.28,yes,true
+WEB-11941,2023-07-21, clara.morales@example.net  ,Clara,Morales,613622070,28015,Cava Brut Nature Reserva,espumoso,3,36.58,yes,false
+WEB-12129,2026-04-15,Sergio.santos@example.com,Sergio,Santos,,28008,Clarete Cigales 2024,rosado,12,150.31,no,false
+WEB-11235,2026-09-22,carlos.diaz16@example.com,Carlos,Diaz Gil,606-571-451,28014,Moscatel de Alejandría,dulce,12,277.82,no,false
+WEB-11702,2026-01-30,JAVIER.MOLINA30@EXAMPLE.NET,Javier,Molina Blanco,647-842-467,28008,Priorat 2020,tinto,12,575.33,yes,false
+WEB-10805,2024-06-05,jorge.dominguez@example.net,Jorge,Domínguez Torres,,28039,Albariño Rías Baixas 2024,blanco,6,139.76,yes,true
+WEB-11146,2026-10-16,paula.cabrera12@example.net,Paula,CABRERA CANO,,28028,Moscatel de Alejandría,dulce,6,239.32,no,false
+WEB-11785,2026-01-03,Gonzalo.blanco70@example.org,GONZALO,BLANCO,,28010,Txakoli 2024,blanco,6,64.51,no,false
+WEB-10977,2023-05-04,ignacio.romero37@example.org,Ignacio,Romero Leon,671.021.778,28003,Rosado de Navarra 2024,rosado,6,220.74,no,false
+WEB-11317,2024-12-04,daniel.garrido@example.net,Daniel,Garrido Herrera,661 143 586,28005,Moscatel de Alejandría,dulce,12,898.59,yes,false
+WEB-11579,2024-02-10,Jose.romero99@example.net,José,Romero,602447983,28045,Toro Roble 2022,tinto,6,80.48,no,false
+WEB-10945,2026-05-02,andres.ortiz@example.net,Andrés,Ortiz Ramos,618-229-864,28004,Rioja Reserva 2019,tinto,3,54.21,yes,true
+WEB-11856,2026-11-22,MARTA.HERNANDEZ79@EXAMPLE.ORG,MARTA,Hernández,639-465-467,28010,Cava Brut Nature Reserva,espumoso,3,90.07,yes,true
+WEB-13064,2026-06-20,gonzalo.calvo@example.org,Gonzalo,CALVO GUERRERO,605214920,28003,Toro Roble 2022,tinto,6,438.23,yes,false
+WEB-11440,2026-01-04,irene.cabrera@example.com,Irene,Cabrera,+34 663 01 35 74,28010,Toro Roble 2022,tinto,6,166.91,no,false
+WEB-10888,2025-09-13,alvaro.mendez@example.org,ÁLVARO,Mendez Torres,+34 694 62 89 55,28010,Manzanilla de Sanlúcar,generoso,6,161.82,yes,true
+WEB-10642,2026-05-10, clara.hernandez@example.net  ,Clara,Hernández Torres,674298807,28015,Moscatel de Alejandría,dulce,12,143.93,no,false
+WEB-12645,2026-04-04,marta.ramos43@example.com,Marta,Ramos,661-488-393,28003,Bierzo Mencía 2022,tinto,6,144.77,yes,true
+WEB-10936,2026-04-25,andres.ortiz@example.net,ANDRÉS,Ortiz Ramos,0034618229864,28004,Rioja Reserva 2019,tinto,12,334.49,yes,true
+WEB-12755,2025-09-26,marta.pena51@example.org,Marta,Peña,607.275.122,28045,Garnacha de Madrid 2023,tinto,3,58.21,yes,false
+WEB-10620,2026-08-30,jaime.cruz@example.com,Jaime,CRUZ CORTÉS,,28028,Champagne Brut (importación),espumoso,3,39.44,no,false
+WEB-11100,2025-04-03,clara.mendez@example.org,Clara,Méndez Martínez,673290812,28028,Verdejo Rueda 2024,blanco,6,135.30,yes,true
+WEB-13088,2026-04-16,alberto.munoz@example.org,Alberto,Munoz,674-232-791,28003,Priorat 2020,tinto,12,333.22,no,false
+WEB-12708,2024-07-11,hugo.marquez@example.com,HUGO,Márquez Castillo,,28010,Cava Brut Nature Reserva,espumoso,6,78.72,yes,true
+WEB-11969,2025-12-19,Ines.herrera13@example.com,Inés,Herrera,620192182,28015,Champagne Brut (importación),espumoso,6,54.49,no,false
+WEB-12498,2026-05-07,ines.alonso50@example.org,Ines,Alonso Fernández,,28010,Albariño Rías Baixas 2024,blanco,6,173.42,yes,true
+WEB-11000,2024-03-14, diego.gutierrez19@example.org  ,Diego,Gutierrez,0034641126352,28010,Albariño Rías Baixas 2024,blanco,3,50.90,yes,true
+WEB-13124,2024-11-12,lucia.gallego@example.org,LUCÍA,Gallego,659765360,28010,Corpinnat Gran Reserva,espumoso,6,78.49,no,false
+WEB-12373,2024-02-05,miguel.pena@example.net,MIGUEL,Peña Gómez,639 644 103,28002,Corpinnat Gran Reserva,espumoso,6,104.46,yes,false
+WEB-12866,2025-12-26,paula.ruiz86@example.com,Paula,Ruiz,,28036,Toro Roble 2022,tinto,3,69.90,yes,true
+WEB-11819,2024-08-11, adrian.rodriguez@example.com  ,  Adrián ,Rodríguez Medina,640 016 935,28014,Priorat 2020,tinto,6,95.68,yes,false
+WEB-12549,2026-09-11,noelia.garcia@example.net,Noelia,García Cortés,631 211 085,28003,Txakoli 2024,blanco,6,86.65,yes,true
+WEB-13072,2026-06-29,gonzalo.calvo@example.org,GONZALO,Calvo Guerrero,605 214 920,28003,Corpinnat Gran Reserva,espumoso,3,156.79,yes,false
+WEB-12654,2025-08-25,Clara.romero63@example.org,Clara,ROMERO GALLEGO,,28003,Garnacha de Madrid 2023,tinto,6,100.49,no,false
+WEB-12920,2025-04-19,lucia.navarro35@example.org,Lucía,NAVARRO DOMÍNGUEZ,0034670849197,28003,Garnacha de Madrid 2023,tinto,3,75.25,yes,true
+WEB-13011,2026-05-18,mario.mendez@example.net,Mario,Méndez Torres,611 838 589,28003,Ribera del Duero Crianza 2021,tinto,6,101.60,no,false
+WEB-11401,2026-05-21,sergio.gonzalez74@example.org,Sergio,González Moreno,636954501,28020,Moscatel de Alejandría,dulce,6,281.95,yes,false
+WEB-11156,2025-09-11,jose.cortes@example.com,José,Cortés,690 333 348,28015,Rioja Reserva 2019,tinto,12,324.90,yes,true
+WEB-12932,2026-03-20, lucia.navarro@example.net  ,Lucia,Navarro Domínguez,0034670849197,28003,Bierzo Mencía 2022,tinto,3,74.13,yes,true
+WEB-11408,2026-05-21,sergio.gonzalez74@example.org,Sergio,González Moreno,+34 636 95 45 01,28020,Rosado de Navarra 2024,rosado,3,211.12,yes,false
+WEB-10531,2024-11-22,gonzalo.cano@example.com,Gonzalo,Cano,0034600657803,28003,Txakoli 2024,blanco,6,214.72,yes,true
+WEB-11316,2024-11-12,daniel.garrido@example.net,Daniel,Garrido Herrera,+34 661 14 35 86,28005,Moscatel de Alejandría,dulce,6,328.85,yes,false
+WEB-13098,2026-08-30,ainhoa.rubio@example.org,Ainhoa,RUBIO RODRÍGUEZ,647.643.541,28008,Albariño Rías Baixas 2024,blanco,3,48.67,no,false
+WEB-13154,2025-07-17,Lucia.sanchez@example.com,Lucía,Sánchez,655.537.570,28004,Rosado de Navarra 2024,rosado,6,56.06,no,false
+WEB-12357,2025-09-28,PABLO.FERNANDEZ63@EXAMPLE.NET,  Pablo ,Fernández García,667270535,28012,Ribera del Duero Crianza 2021,tinto,6,65.84,no,false
+WEB-10506,2025-07-06,miguel.cortes30@example.net,Miguel,Cortés Ortega,624 808 746,28028,Rioja Reserva 2019,tinto,6,120.96,yes,false
+WEB-12732,2025-07-06,Marta.pena51@example.org,MARTA,Peña,607.275.122,28045,Moscatel de Alejandría,dulce,12,307.23,yes,false
+WEB-10950,2025-07-31,diego.nunez79@example.net,Diego,  Núñez ,,28008,Ribera del Duero Crianza 2021,tinto,12,545.45,yes,true
+WEB-10523,2025-09-14, irene.nunez@example.net  ,Irene,Núñez,,28008,Rioja Reserva 2019,tinto,3,39.62,yes,false
+WEB-13113,2024-01-21,lucia.gallego@example.org,Lucia,Gallego,659765360,28010,Champagne Brut (importación),espumoso,6,50.87,no,false
+WEB-10778,2025-10-25, begona.rodriguez@example.org  ,Begoña,RODRÍGUEZ,0034613283703,28004,Godello Valdeorras 2023,blanco,12,712.79,no,false
+WEB-11695,2025-09-07,JAVIER.MOLINA30@EXAMPLE.NET,Javier,Molina Blanco,+34 647 84 24 67,28008,Ribera del Duero Crianza 2021,tinto,3,152.07,yes,false
+WEB-11465,2026-03-11,hugo.lozano@example.com,Hugo,Lozano Gallego,,28003,Priorat 2020,tinto,6,150.59,yes,true
+WEB-10758,2025-03-14,alberto.alonso@example.net,Alberto,ALONSO,637592488,28008,Rioja Reserva 2019,tinto,12,219.14,no,false
+WEB-12669,2025-11-05,clara.romero63@example.org,CLARA,Romero Gallego,,28003,Rosado de Navarra 2024,rosado,6,126.17,no,false
+WEB-12899,2025-12-17, manuel.gil@example.com  ,Manuel,Gil,627.515.134,28005,Priorat 2020,tinto,3,70.55,no,false
+WEB-12813,2025-11-05,alberto.gutierrez35@example.org,Alberto,Gutiérrez Romero,,28015,Godello Valdeorras 2023,blanco,6,139.44,yes,true
+WEB-13061,2025-06-29,oscar.gonzalez15@example.com,Óscar,González Márquez,611-173-029,28014,Toro Roble 2022,tinto,3,39.38,yes,false
+WEB-12691,2025-04-30,AINHOA.ALONSO28@EXAMPLE.COM,Ainhoa,ALONSO PRIETO,,28003,Rioja Reserva 2019,tinto,12,125.92,yes,true
+WEB-11817,2025-12-19,jorge.blanco90@example.org,Jorge,Blanco,619.240.560,28028,Priorat 2020,tinto,3,29.75,yes,true
+WEB-12107,2025-06-16,Pablo.moreno@example.com,PABLO,Moreno Castillo,+34 674 35 03 54,28015,Rioja Reserva 2019,tinto,6,59.70,no,false
+WEB-11516,2026-08-20,carlos.ortiz@example.com,Carlos,ORTIZ CASTILLO,668-707-710,28015,Godello Valdeorras 2023,blanco,3,66.92,yes,true
+WEB-12005,2025-04-16,sergio.gil60@example.net,Sergio,Gil Prieto,694-748-851,28010,Albariño Rías Baixas 2024,blanco,3,27.57,no,false
+WEB-12287,2026-05-09,oscar.serrano@example.com,Óscar,Serrano Gutierrez,637443511,28010,Godello Valdeorras 2023,blanco,12,113.26,yes,false
+WEB-10588,2026-06-11,Jaime.cruz@example.com,Jaime,Cruz Cortés,,28028,Corpinnat Gran Reserva,espumoso,6,58.66,no,false
+WEB-12308,2025-05-07,ines.sanchez31@example.net,Inés,Sánchez Herrera,0034692683467,28039,Albariño Rías Baixas 2024,blanco,3,38.24,no,false
+WEB-12386,2025-02-09,MIGUEL.PENA@EXAMPLE.NET,Miguel,Peña Gómez,639 644 103,28002,Champagne Brut (importación),espumoso,12,251.80,yes,false
+WEB-11960,2026-06-22,ruben.jimenez@example.com,Rubén,Jiménez,,28015,Corpinnat Gran Reserva,espumoso,12,194.07,yes,true
+WEB-10549,2026-09-03,gonzalo.cano@example.com,Gonzalo,Cano,,28003,Cava Brut Nature Reserva,espumoso,3,91.07,yes,true
+WEB-12064,2025-10-08,Andres.delgado40@example.net,Andrés,Delgado Ortiz,614 705 183,28004,Rioja Reserva 2019,tinto,3,72.75,no,false
+WEB-10502,2025-11-23,alberto.alonso@example.com,ALBERTO,Alonso Martínez,,28036,Rosado de Navarra 2024,rosado,3,34.43,yes,true
+WEB-12566,2026-09-16,hugo.calvo@example.com,Hugo,Calvo Guerrero,602.858.229,28028,Albariño Rías Baixas 2024,blanco,3,33.32,yes,true
+WEB-13149,2024-12-25,lucia.sanchez@example.com,Lucía,Sánchez,0034655537570,28004,Clarete Cigales 2024,rosado,12,104.26,no,false
+WEB-12594,2025-11-15,jose.cabrera43@example.com,José,Cabrera Méndez,652890565,28003,Ribera del Duero Crianza 2021,tinto,3,37.62,no,false
+WEB-13206,2026-09-17,Irene.cabrera17@example.org,  Raquel ,Cabrera Ortega,,28003,Txakoli 2024,blanco,6,69.81,yes,true
+WEB-12896,2025-11-21,MANUEL.GIL@EXAMPLE.COM,Manuel,Gil,,28005,Priorat 2020,tinto,3,64.38,no,false
+WEB-12076,2025-01-24,pablo.moreno@example.com,Pablo,Moreno Castillo,0034674350354,28015,Bierzo Mencía 2022,tinto,6,83.20,no,false
+WEB-11257,2026-03-01,hugo.marin9@example.com,Hugo,Marín,665 153 546,28012,Pedro Ximénez,dulce,12,239.69,no,false
+WEB-12630,2026-02-13,pilar.ramirez@example.net,Pilar,Ramírez,,28003,Ribera del Duero Crianza 2021,tinto,6,98.38,yes,true
+WEB-13087,2026-03-30,alberto.munoz@example.org,Alberto,Muñoz,674232791,28003,Ribera del Duero Crianza 2021,tinto,12,336.17,no,false
+WEB-12921,2025-05-08,Lucia.navarro35@example.org,Lucía,NAVARRO DOMÍNGUEZ,670 849 197,28003,Clarete Cigales 2024,rosado,6,165.82,yes,true
+WEB-11576,2024-01-27,JOSE.ROMERO99@EXAMPLE.NET,José,Romero,+34 602 44 79 83,28045,Moscatel de Alejandría,dulce,6,65.78,no,false
+WEB-12648,2025-08-14,CLARA.ROMERO63@EXAMPLE.ORG,Clara,ROMERO GALLEGO,,28003,Garnacha de Madrid 2023,tinto,12,232.27,no,false
+WEB-10817,2026-07-08,CRISTINA.MUNOZ@EXAMPLE.ORG,Cristina,Muñoz,+34 666 59 85 07,28015,Bierzo Mencía 2022,tinto,6,163.28,yes,true
+WEB-11189,2023-05-28,julia.serrano@example.com,Julia,Serrano Calvo,+34 632 04 53 58,28008,Txakoli 2024,blanco,6,75.29,yes,true
+WEB-11040,2026-08-18,TOMAS.CALVO@EXAMPLE.ORG,Tomás,Calvo,,28015,Priorat 2020,tinto,12,211.62,yes,true
+WEB-10797,2025-11-07,begona.rodriguez@example.org,Begoña,Rodríguez,613.283.703,28004,Txakoli 2024,blanco,6,381.59,no,false
+WEB-12831,2023-08-08,julia.navarro@example.net,  Julia ,NAVARRO GALLEGO,0034631992501,28006,Txakoli 2024,blanco,6,64.54,no,false
+WEB-11505,2025-06-12,diego.ramirez@example.com,Diego,Ramírez,689677458,28005,Txakoli 2024,blanco,6,72.04,yes,true
+WEB-13117,2024-10-07,lucia.gallego@example.org,  Lucía ,Gallego,+34 659 76 53 60,28010,Corpinnat Gran Reserva,espumoso,3,46.72,no,false
+WEB-10720,2024-07-08,carlos.gonzalez@example.org,Carlos,GONZÁLEZ,608117244,28010,Albariño Rías Baixas 2024,blanco,3,41.29,yes,true
+WEB-12898,2025-12-17,manuel.gil@example.com,Manuel,Gil,627.515.134,28005,Garnacha de Madrid 2023,tinto,6,120.14,no,false
+WEB-11350,2026-01-12,carmen.rubio@example.org,  Carmen ,RUBIO MARTÍN,0034606757774,28010,Ribera del Duero Crianza 2021,tinto,6,148.74,no,false
+WEB-11180,2026-02-19,sergio.herrera@example.net,  Sergio ,HERRERA BLANCO,0034639946296,28004,Toro Roble 2022,tinto,6,100.44,no,false
+WEB-12724,2025-06-28,Hugo.marquez@example.com,Hugo,Marquez Castillo,,28010,Cava Brut Nature Reserva,espumoso,3,43.91,yes,true
+WEB-10947,2025-01-18,DIEGO.NUNEZ79@EXAMPLE.NET,DIEGO,  Núñez ,,28008,Rosado de Navarra 2024,rosado,6,303.97,yes,true
+WEB-12923,2025-07-29,LUCIA.NAVARRO35@EXAMPLE.ORG,Lucía,NAVARRO DOMÍNGUEZ,670849197,28003,Clarete Cigales 2024,rosado,6,168.64,yes,true
+WEB-12293,2024-09-04,javier.moreno@example.net,Javier,Moreno Ramírez,+34 666 07 11 97,28003,Bierzo Mencía 2022,tinto,6,73.02,no,false
+WEB-12863,2026-10-30,carlos.calvo64@example.com,Carlos,  Calvo  Guerrero ,684-011-206,28045,Priorat 2020,tinto,6,56.45,yes,false
+WEB-12791,2025-07-27,MIGUEL.NUNEZ@EXAMPLE.COM,Miguel,Núñez Martínez,,28039,Txakoli 2024,blanco,6,72.88,yes,false
+WEB-11904,2026-04-11,silvia.nunez90@example.net,Silvia,Núñez Gil,,28004,Ribera del Duero Crianza 2021,tinto,3,54.19,yes,true
+WEB-10577,2026-06-18, maria.cruz73@example.net  ,MARÍA,Cruz Lozano,,28010,Manzanilla de Sanlúcar,generoso,6,130.66,yes,false
+WEB-11727,2026-07-04,clara.torres@example.net,  Clara ,Torres Sánchez,0034605057727,28003,Corpinnat Gran Reserva,espumoso,6,79.06,yes,false
+WEB-12144,2025-07-16,Raul.santos@example.com,Raul,Santos Jiménez,,28008,Cava Brut Nature Reserva,espumoso,3,37.59,no,false
+WEB-11252,2024-08-18,hugo.marin9@example.com,Hugo,Marín,0034665153546,28012,Pedro Ximénez,dulce,12,185.43,no,false
+WEB-10989,2024-03-03,ignacio.romero37@example.org,Ignacio,Romero León,671-021-778,28003,Clarete Cigales 2024,rosado,6,431.96,no,false
+WEB-11218,2025-03-10,rocio.guerrero8@example.net,ROCÍO,Guerrero Calvo,667 990 789,28010,Txakoli 2024,blanco,12,157.32,no,false
+WEB-10844,2025-05-29,mario.ramirez95@example.org,Mario,Ramírez Sánchez,+34 626 44 93 17,28002,Rosado de Navarra 2024,rosado,12,129.96,yes,true
+WEB-12749,2025-08-24,MARTA.PENA51@EXAMPLE.ORG,MARTA,Peña,+34 607 27 51 22,28045,Champagne Brut (importación),espumoso,3,86.59,yes,false
+WEB-10957,2025-12-22,pilar.gutierrez14@example.net,  Pilar ,Gutiérrez Pérez,,28003,Txakoli 2024,blanco,6,163.81,no,false
+WEB-11891,2026-03-25,silvia.nunez90@example.net,Silvia,Núñez Gil,,28004,Garnacha de Madrid 2023,tinto,6,96.56,yes,true
+WEB-11105,2024-12-04,rocio.rubio46@example.com,Rocío,Rubio,685-748-170,28008,Rioja Reserva 2019,tinto,3,37.39,yes,true
+WEB-12828,2023-06-30,JULIA.NAVARRO@EXAMPLE.NET,  Julia ,Navarro Gallego,+34 631 99 25 01,28006,Rioja Reserva 2019,tinto,3,32.25,no,false
+WEB-11767,2026-11-10,pablo.cruz@example.net,Pablo,Cruz Rubio,+34 623 22 05 08,28010,Champagne Brut (importación),espumoso,3,50.45,no,false
+WEB-12535,2026-02-18,raul.castro@example.org,Raúl,Castro Marin,+34 604 12 42 77,28010,Bierzo Mencía 2022,tinto,6,77.96,yes,false
+WEB-12056,2025-09-26,andres.delgado40@example.net,Andrés,Delgado Ortiz,614705183,28004,Ribera del Duero Crianza 2021,tinto,6,128.40,no,false
+WEB-11228,2025-05-29,ROCIO.GUERRERO8@EXAMPLE.NET,Rocio,Guerrero Calvo,+34 667 99 07 89,28010,Garnacha de Madrid 2023,tinto,3,37.77,no,false
+WEB-12504,2026-11-10,IGNACIO.NAVARRO@EXAMPLE.NET,Ignacio,Navarro Alonso,608-734-745,28004,Corpinnat Gran Reserva,espumoso,6,71.74,no,false
+WEB-12679,2023-11-03,ALVARO.SUAREZ@EXAMPLE.COM,Alvaro,Suárez Garrido,,28004,Toro Roble 2022,tinto,6,59.99,yes,true
+WEB-11201,2026-04-18,Javier.guerrero35@example.com,Javier,GUERRERO,,28028,Verdejo Rueda 2024,blanco,6,71.05,yes,true
+WEB-12756,2025-07-10,paula.ortega@example.com,PAULA,Ortega,,28008,Moscatel de Alejandría,dulce,6,120.31,no,false
+WEB-12269,2024-03-29,oscar.serrano@example.com,Oscar,Serrano Gutiérrez,637-443-511,28010,Verdejo Rueda 2024,blanco,6,76.97,yes,false
+WEB-12562,2026-09-16,hugo.calvo@example.com,Hugo,Calvo Guerrero,602858229,28028,Rioja Reserva 2019,tinto,3,28.47,yes,true
+WEB-12437,2024-10-12,adrian.iglesias@example.net,Adrián,Iglesias Morales,0034683701044,28003,Bierzo Mencía 2022,tinto,6,66.56,yes,false
+WEB-12219,2026-03-11,paula.martinez@example.org,PAULA,Martínez Ruiz,,28015,Verdejo Rueda 2024,blanco,6,181.18,yes,true
+WEB-12226,2026-03-11,PAULA.MARTINEZ@EXAMPLE.ORG,Paula,Martínez Ruiz,,28015,Txakoli 2024,blanco,3,215.38,yes,true
+WEB-13215,2026-03-21,rocio.cruz62@example.org,Silvia,Cruz Romero,,28014,Verdejo Rueda 2024,blanco,12,155.87,yes,false
+WEB-12520,2024-04-15,IVAN.RAMIREZ11@EXAMPLE.COM,Iván,Ramírez Calvo,,28020,Moscatel de Alejandría,dulce,6,61.65,yes,true
+WEB-11431,2025-07-28,Irene.cabrera@example.com,Irene,Cabrera,663-013-574,28010,Garnacha de Madrid 2023,tinto,3,70.28,no,false
+WEB-10712,2026-01-28,rocio.cruz62@example.org,Rocio,Cruz Romero,605.657.550,28014,Cava Brut Nature Reserva,espumoso,3,25.07,yes,false
+WEB-10766,2025-08-28,alberto.alonso@example.net,Alberto,Alonso,,28008,Albariño Rías Baixas 2024,blanco,12,180.07,no,false
+WEB-11951,2025-07-08,clara.morales@example.net,Clara,  Morales ,+34 613 62 20 70,28015,Verdejo Rueda 2024,blanco,12,150.82,yes,false
+WEB-12639,2026-01-25,laura.fernandez1@example.com,LAURA,Fernández,673169884,28004,Priorat 2020,tinto,6,94.80,no,false
+WEB-10802,2025-11-13,andres.munoz23@example.com,Andrés,MUÑOZ MARÍN,,28036,Bierzo Mencía 2022,tinto,12,223.13,yes,true
+WEB-10623,2026-09-05, jaime.cruz@example.com  ,Jaime,CRUZ CORTÉS,,28028,Corpinnat Gran Reserva,espumoso,6,68.71,no,false
+WEB-11030,2025-08-19, clara.castillo75@example.com  ,Clara,Castillo,0034628242233,28008,Albariño Rías Baixas 2024,blanco,6,126.39,yes,true
+WEB-12023,2024-04-02,MARIA.CASTRO6@EXAMPLE.COM,María,Castro Iglesias,+34 670 82 85 92,28002,Albariño Rías Baixas 2024,blanco,6,82.64,yes,false
+WEB-11830,2025-06-07,irene.santos42@example.org,Irene,SANTOS,661 090 079,28020,Toro Roble 2022,tinto,3,113.18,no,false
+WEB-11307,2024-08-04,DANIEL.GARRIDO@EXAMPLE.NET,Daniel,Garrido Herrera,661-143-586,28005,Pedro Ximénez,dulce,12,851.94,yes,false
+WEB-12601,2024-09-13,david.hernandez@example.org,David,Hernández,,28020,Moscatel de Alejandría,dulce,12,144.70,no,false
+WEB-12759,2025-04-09, ines.gonzalez@example.org  ,Inés,González Martínez,654249297,28010,Ribera del Duero Crianza 2021,tinto,3,71.03,no,false
+WEB-12100,2025-05-24,pablo.moreno@example.com,Pablo,Moreno Castillo,+34 674 35 03 54,28015,Rosado de Navarra 2024,rosado,6,86.28,no,false
+WEB-12318,2023-03-28,silvia.gutierrez19@example.com,Silvia,Gutiérrez Martínez,+34 654 36 61 97,28004,Ribera del Duero Crianza 2021,tinto,6,160.21,yes,true
+WEB-11300,2024-02-08,Daniel.garrido@example.net,Daniel,Garrido Herrera,661 143 586,28005,Moscatel de Alejandría,dulce,3,213.11,yes,false
+WEB-12175,2024-09-08,Ignacio.vidal70@example.net,Ignacio,Vidal,655.531.622,28002,Toro Roble 2022,tinto,6,141.28,yes,true
+WEB-12473,2026-11-11,sofia.diaz73@example.net,SOFÍA,Díaz,678.297.307,28003,Garnacha de Madrid 2023,tinto,12,825.31,no,false
+WEB-12044,2026-04-23,jose.molina34@example.com,José,  Molina ,0034613943181,28004,Toro Roble 2022,tinto,6,84.57,yes,false
+WEB-11715,2026-07-04,clara.torres@example.net,Clara,Torres Sánchez,,28003,Cava Brut Nature Reserva,espumoso,3,41.71,yes,false
+WEB-11810,2026-07-20,Paula.delgado@example.net,Paula,Delgado,0034622555513,28010,Clarete Cigales 2024,rosado,3,50.91,no,false
+WEB-10862,2026-11-19,MARIO.RODRIGUEZ@EXAMPLE.NET,Mario,Rodriguez Fernandez,+34 656 22 73 18,28039,Albariño Rías Baixas 2024,blanco,3,72.85,yes,true
+WEB-11672,2026-01-11,raul.ramirez27@example.net,Raúl,Ramírez Gallego,0034600328996,28028,Albariño Rías Baixas 2024,blanco,6,51.78,no,false
+WEB-11244,2023-11-02,hugo.marin@example.com,Hugo,Marín,665153546,28012,Pedro Ximénez,dulce,12,308.41,no,false
+WEB-12411,2026-02-24,Luis.santos11@example.com,Luis,Santos,639 449 598,28004,Rioja Reserva 2019,tinto,12,313.97,yes,false
+WEB-11458,2026-03-11,hugo.lozano@example.com,HUGO,Lozano Gallego,,28003,Bierzo Mencía 2022,tinto,12,244.13,yes,true
+WEB-10580,2026-03-24,jaime.cruz@example.com,Jaime,Cruz Cortés,,28028,Corpinnat Gran Reserva,espumoso,6,53.76,no,false

@@ -1,0 +1,202 @@
+signup_id,signed_up_at,tasting_date,tasting_theme,full_name,email,mobile,postcode,attended,consent_email
+CATA-5164,2025-12-05T16:59,11-12-2025,Vinos de pueblo,Paula Ruiz,paula.ruiz86@@example.com,,28036,si,si
+CATA-5025,2026-08-31T21:29,10-09-2026,Generosos de Jerez,Laura Pérez,,619.177.169,28003,si,no
+CATA-5019,2024-07-04T17:28,11-07-2024,Maridaje con quesos,Ana Herrera León,ana.herrera@example.net,,28015,si,si
+CATA-5060,2023-05-08T14:55,11-05-2023,Garnachas de Madrid,Íñigo Romero,,0034679942012,,si,no
+CATA-5027,2024-07-03T16:57,11-07-2024,Maridaje con quesos,  Elena  Guerrero  Peña ,elena.guerrero@example.com,,,si,no
+CATA-5119,2025-12-10T12:32,11-12-2025,Vinos de pueblo,Raquel Díaz,Raquel.diaz@example.org,646-959-878,28006,si,si
+CATA-5033,2026-11-01T20:39,12-11-2026,Vinos de pueblo,Hugo Morales Suárez,,+34 687 06 79 65,28014,si,no
+CATA-5010,2025-08-01T16:19,14-08-2025,Blancos atlánticos,Ines Alonso Hernandez,,652-775-409,28039,no,no
+CATA-5026,2026-01-27T21:12,12-02-2026,Garnachas de Madrid,Ana Vidal,,686384516,,si,no
+CATA-5166,2025-06-01T15:51,12-06-2025,Maridaje con quesos,Cristina Ortega Iglesias,cristina.ortega86@example.com,+34 669 75 97 63,28003,si,si
+CATA-5174,2025-08-09T09:12,14-08-2025,Blancos atlánticos,SILVIA GONZÁLEZ MORENO, silvia.gonzalez@example.com  ,0034655443606,28010,si,si
+CATA-5040,2026-06-29T20:08,09-07-2026,Blancos atlánticos,HUGO PEÑA ORTEGA,,688.314.450,28012,si,no
+CATA-5076,2025-03-21T17:22,10-04-2025,Vinos de pueblo,Carlos Jiménez Cortés,,0034670874184,28020,si,no
+CATA-5123,2026-08-11T20:27,13-08-2026,Burbujas para Navidad,Gonzalo Cruz,gonzalo.cruz98@example.net,652.812.887,28010,si,si
+CATA-5088,2026-10-06T15:35,08-10-2026,Garnachas de Madrid,Jorge Cano Jiménez,jorge.cano88@example.com,658605573,28003,no,si
+CATA-5109,2025-04-21T19:19,08-05-2025,Rioja clásico vs moderno,Alvaro Suarez Garrido,alvaro.suarez@example.com,642-044-394,28004,si,si
+CATA-5098,2023-12-01T14:28,14-12-2023,Generosos de Jerez,David Hernández, david.hernandez@example.org  ,647 300 570,28020,si,no
+CATA-5013,2025-09-21T19:27,09-10-2025,Generosos de Jerez,Ainhoa Ortega,,622.653.824,28015,si,no
+CATA-5136,2024-02-24T15:50,14-03-2024,Generosos de Jerez,Rubén Castillo Martínez,ruben.castillo25 at example.com,691946891,,si,si
+CATA-5034,2026-09-09T14:08,10-09-2026,Generosos de Jerez,Hugo Álvarez Ortiz,,616684363,,si,no
+CATA-5059,2024-11-08T19:55,14-11-2024,Generosos de Jerez,  Julia  Gómez  Fernández , julia.gomez93@example.net  ,,28012,si,si
+CATA-5073,2026-08-24T11:06,10-09-2026,Generosos de Jerez,Inés Iglesias Vázquez,,646.026.740,28003,si,no
+CATA-5187,2026-07-07T21:14,09-07-2026,Blancos atlánticos,Gonzalo Calvo Guerrero,gonzalo.calvo@example.org,605.214.920,28003,no,si
+CATA-5055,2026-11-05T09:41,12-11-2026,Vinos de pueblo,Andrés Vidal Ortiz,,0034685779019,28028,si,no
+CATA-5039,2026-07-01T21:31,09-07-2026,Blancos atlánticos,Óscar Cano Gómez,OSCAR.CANO36@EXAMPLE.NET,672-293-864,28010,si,no
+CATA-5075,2025-07-28T17:16,14-08-2025,Blancos atlánticos,Manuel Castro Gallego,MANUEL.CASTRO@EXAMPLE.NET,682 527 138,28045,no,no
+CATA-5150,2024-10-27T21:21,14-11-2024,Generosos de Jerez,Victor Lozano,,615.740.235,28003,si,no
+CATA-5146,2025-11-06T11:46,13-11-2025,Garnachas de Madrid,Begoña Gutiérrez León,,+34 620 56 28 83,28003,no,no
+CATA-5188,2026-03-21T21:24,09-04-2026,Rioja clásico vs moderno,Alberto Muñoz,alberto.munoz@example.org,674.232.791,,si,no
+CATA-5065,2026-07-07T14:06,09-07-2026,Blancos atlánticos,Daniel Calvo Gómez,daniel.calvo75@example.com,646.719.728,28010,si,si
+CATA-5168,2026-04-08T21:51,09-04-2026,Rioja clásico vs moderno,Pilar Prieto Morales,pilar.prieto@example.com,611-840-703,28010,si,si
+CATA-5020,2025-09-08T17:43,11-09-2025,Burbujas para Navidad,Javier Muñoz,,+34 609 21 40,28045,si,no
+CATA-5095,2026-09-24T18:59,08-10-2026,Garnachas de Madrid,Hugo Calvo Guerrero,hugo.calvo@example.com,602858229,28028,no,si
+CATA-5069,2026-05-10T21:21,14-05-2026,Maridaje con quesos,Víctor López,,652-902-977,28039,si,no
+CATA-5067,2025-01-27T14:36,13-02-2025,Generosos de Jerez,María Gómez,MARIA.GOMEZ@EXAMPLE.COM,+34 670 55 52 58,28020,no,no
+CATA-5011,2026-05-12T16:05,14-05-2026,Maridaje con quesos,Inés Alonso Hernández,,+34 652 77 54 09,28039,si,no
+CATA-5051,2026-01-07T14:58,08-01-2026,Generosos de Jerez,Luis Garrido,luis.garrido98@example.org,0034675913325,28014,no,si
+CATA-5048,2024-12-20T15:06,09-01-2025,Burbujas para Navidad,Julia Delgado Serrano,Julia.delgado27@example.org,,28003,no,si
+CATA-5161,2025-06-28T22:10,10-07-2025,Riberas del Duero,Daniel Castro Martínez,,698-927-502,28004,no,no
+CATA-5117,2025-05-30T10:48,12-06-2025,Maridaje con quesos,Alberto Gutiérrez Romero,ALBERTO.GUTIERREZ35@EXAMPLE.ORG,,28015,si,si
+CATA-5056,2026-09-03T21:21,10-09-2026,Generosos de Jerez,Andrés Méndez García,andres.mendez@example.net,+34 694 05 78 45,28003,si,no
+CATA-5195,2025-09-28T19:06,09-10-2025,Generosos de Jerez,Lucía Sánchez,Lucia.sanchez@example.com,0034655537570,28004,si,no
+CATA-5113,2025-07-08T11:47,10-07-2025,Riberas del Duero,+34 602 57 81 22,paula.ortega@example.com,+34 602 57 81 22,28008,si,no
+CATA-5002,2025-11-01T18:48,13-11-2025,Garnachas de Madrid,Tomás Lozano,,602907243,28004,si,no
+CATA-5158,2026-03-21T10:43,09-04-2026,Rioja clásico vs moderno,Elena Vidal Sánchez,Elena.vidal63@example.net,+34 698 51 07 77,28003,si,si
+CATA-5103,2026-01-30T21:10,12-02-2026,Garnachas de Madrid,Pilar Ramírez,pilar.ramirez@example.net,655-344-279,28003,si,si
+CATA-5014,2024-11-05T17:15,14-11-2024,Generosos de Jerez,RUBÉN RUIZ RODRÍGUEZ,,+34 670 40 17 08,28003,si,no
+CATA-5015,2025-07-29T22:23,14-08-2025,Blancos atlánticos,669733919,,669733919,28006,no,no
+CATA-5023,2025-11-05T16:47,13-11-2025,Garnachas de Madrid,Raúl Torres,RAUL.TORRES@EXAMPLE.ORG,604-417-722,28015,si,si
+CATA-5169,2026-06-03T09:19,11-06-2026,Riberas del Duero,Pilar Prieto Morales,pilar.prieto@example.com,611840703,,si,si
+CATA-5134,2026-07-24T10:29,13-08-2026,Burbujas para Navidad,Marta Prieto Gil,,620424740,28010,si,no
+CATA-5054,2026-10-03T16:27,08-10-2026,Garnachas de Madrid,Andrés Vidal Ortiz,,685779019,28028,no,no
+CATA-5182,2026-11-02T21:00,12-11-2026,Vinos de pueblo,Sergio Medina Pérez,Sergio.medina54@example.com,655-636-300,28036,si,si
+CATA-5154,2025-09-01T20:56,11-09-2025,Burbujas para Navidad,Tomás Rubio,tomas.rubio@example.net,610-632-914,,si,si
+CATA-5135,2025-08-27T22:01,11-09-2025,Burbujas para Navidad,Noelia Méndez Prieto, noelia.mendez69@example.com  ,627 423 666,28002,si,si
+CATA-5087,2026-07-25T21:35,13-08-2026,Burbujas para Navidad,Jorge Cano Jiménez,jorge.cano88@example.com,+34 658 60 55 73,28003,no,si
+CATA-5089,2026-06-28T11:04,09-07-2026,Blancos atlánticos,Iván Ramírez Calvo, ivan.ramirez11@example.com  ,+34 621 24 65 90,,si,si
+CATA-5016,2025-12-19T16:00,08-01-2026,Generosos de Jerez,Sofía Jiménez Sanz,sofia.jimenez23@example.com,613-307-140,28003,si,si
+CATA-5118,2023-05-22T15:03,08-06-2023,Vinos de pueblo,Julia Navarro Gallego,julia.navarro@example.net,0034631992501,28006,si,no
+CATA-5012,2026-09-08T13:47,10-09-2026,Generosos de Jerez,  Sofía  Romero  Muñoz ,,607-623-004,28005,no,no
+CATA-5032,2026-07-03T16:37,09-07-2026,Blancos atlánticos,JORGE RODRÍGUEZ MORALES,jorge.rodriguez28@example.com,0034697621501,,si,no
+CATA-5079,2025-12-24T11:53,08-01-2026,Generosos de Jerez,Miguel Lozano Ortiz,,628 973 085,,si,no
+CATA-5082,2026-04-24T21:45,14-05-2026,Maridaje con quesos,Ainhoa Martínez González,ainhoa.martinez23@example.org,+34 662 13 29 28,28008,no,no
+CATA-5094,2026-10-04T17:33,08-10-2026,Garnachas de Madrid,Nuria Herrera León,NURIA.HERRERA@EXAMPLE.ORG,677-382-800,,si,si
+CATA-5030,2026-08-11T13:30,13-08-2026,Burbujas para Navidad,Raúl López Hernández,,626 136 495,28028,si,no
+CATA-5072,2026-08-28T18:27,10-09-2026,Generosos de Jerez,Tomás Morales Torres,,+34 645 82 79 35,28004,no,no
+CATA-5144,2025-02-25T12:15,13-03-2025,Garnachas de Madrid,Íñigo Muñoz,,694-025-806,28020,si,no
+CATA-5050,2025-05-30T14:19,12-06-2025,Maridaje con quesos,  Luis  Garrido ,luis.garrido98@example.org,675-913-325,28014,no,si
+CATA-5143,2025-02-03T11:15,13-02-2025,Generosos de Jerez,Íñigo Muñoz,,694 025 806,28020,si,no
+CATA-5122,2025-08-29T11:33,11-09-2025,Burbujas para Navidad,Carmen Ramos Ortega,,611724147,28010,si,no
+CATA-5037,2026-05-22T11:00,11-06-2026,Riberas del Duero,María Rodríguez,maria.rodriguez9@example.com,655-040-638,28003,si,no
+CATA-5176,2026-08-31T16:54,10-09-2026,Generosos de Jerez,MARIO MÉNDEZ TORRES,mario.mendez@example.net,0034611838589,28003,si,no
+CATA-5179,2026-10-06T14:22,08-10-2026,Garnachas de Madrid,Ines Ramos Gutierrez,INES.RAMOS@EXAMPLE.COM,+34 641 72 10 96,28003,si,no
+CATA-5018,2024-01-02T11:07,11-01-2024,Blancos atlánticos,Ana Herrera León,ana.herrera@example.net,,28015,si,si
+CATA-5178,2025-09-22T16:01,09-10-2025,Generosos de Jerez,Ana Hernández Pérez,ana.hernandez82@example.com,0034652054073,28004,si,si
+CATA-5127,2024-09-10T10:21,12-09-2024,Blancos atlánticos,Ainhoa Romero Rodríguez,,+34 607 49 51 59,,si,no
+CATA-5062,2025-05-02T12:38,08-05-2025,Rioja clásico vs moderno,Íñigo Romero,,679-942-012,,no,no
+CATA-5105,2026-01-01T17:47,08-01-2026,Generosos de Jerez,Laura Fernandez,laura.fernandez1@example.com,673-169-884,,si,no
+CATA-5115,2024-03-29T13:16,11-04-2024,Garnachas de Madrid,Hugo Leon Gil,hugo.leon@example.com,698-965-086,28015,si,si
+CATA-5049,2026-05-12T11:36,14-05-2026,Maridaje con quesos,Noelia Prieto Martín,,635.233.459,28010,si,no
+CATA-5156,2023-02-05T10:09,09-02-2023,Blancos atlánticos,Tomás Moreno,tomas.moreno84@example.org,645 380 989,28008,si,no
+CATA-5012,2026-09-08T13:47,10-09-2026,Generosos de Jerez,  Sofía  Romero  Muñoz ,,607-623-004,28005,no,no
+CATA-5139,2026-08-31T14:41,10-09-2026,Generosos de Jerez,Teresa López Muñoz, teresa.lopez@example.org  ,,28010,no,no
+CATA-5190,2026-07-02T12:38,09-07-2026,Blancos atlánticos,Ainhoa Rubio Rodríguez,ainhoa.rubio@example.org,647-643-541,28008,si,no
+CATA-5035,2026-09-18T12:56,08-10-2026,Garnachas de Madrid,Hugo Álvarez Ortiz,,+34 616 68 43 63,28036,si,no
+CATA-5173,2024-01-26T20:01,08-02-2024,Burbujas para Navidad,Silvia Ruiz Martínez,silvia.ruiz@example.org,,,si,si
+CATA-5121,2026-10-26T14:15,12-11-2026,Vinos de pueblo,  Carlos  Calvo  Guerrero ,CARLOS.CALVO64@EXAMPLE.COM,684-011-206,,si,si
+CATA-5189,2026-03-09T18:52,12-03-2026,Vinos de pueblo,Ainhoa Rubio Rodríguez,ainhoa.rubio@example.org,+34 647 64 35 41,28008,si,no
+CATA-5099,2024-06-26T18:03,11-07-2024,Maridaje con quesos,David Hernández,David.hernandez@example.org,+34 647 30 05 70,28020,si,no
+CATA-5108,2025-05-23T20:47,12-06-2025,Maridaje con quesos,Clara Romero Gallego,clara.romero63@example.org,,28003,si,no
+CATA-5077,2025-08-10T13:37,14-08-2025,Blancos atlánticos,Carlos Jiménez Cortés,,0034670874184,28020,si,no
+CATA-5110,2025-01-27T13:27,13-02-2025,Generosos de Jerez,Ainhoa Alonso Prieto,ainhoa.alonso28@example.com,6424026,28003,si,si
+CATA-5128,2026-06-22T15:22,09-07-2026,Blancos atlánticos,CARMEN NAVARRO SANZ,carmen.navarro@example.org,676.740.111,28014,si,si
+CATA-5066,2026-08-04T19:43,13-08-2026,Burbujas para Navidad,Nuria Muñoz,NURIA.MUNOZ@EXAMPLE.ORG,697.119.328,28010,si,no
+CATA-5184,2025-04-23T22:40,08-05-2025,Rioja clásico vs moderno,Óscar González Márquez, oscar.gonzalez15@example.com  ,+34 611 17 30 29,28014,no,si
+CATA-5028,2025-06-22T16:58,10-07-2025,Riberas del Duero,Elena Guerrero Pena,elena.guerrero@example.com,688522582,28003,si,no
+CATA-5086,2026-06-06T22:09,11-06-2026,Riberas del Duero,Lucia Serrano Vidal,lucia.serrano62@example.net,+34 606 71 31 54,28010,si,no
+CATA-5192,2023-07-11T19:56,13-07-2023,Rioja clásico vs moderno,LUCÍA GALLEGO,lucia.gallego@example.org,0034659765360,28010,no,no
+CATA-5147,2026-05-13T15:30,14-05-2026,Maridaje con quesos,Alicia Suárez, alicia.suarez8@example.org  ,697-398-697,28010,si,si
+CATA-5159,2026-05-13T09:03,14-05-2026,Maridaje con quesos,Elena Vidal Sánchez,elena.vidal63@example.net,698510777,28003,no,si
+CATA-5148,2024-12-08T22:39,12-12-2024,Garnachas de Madrid,Víctor Sanz Iglesias,,623482791,28002,si,no
+CATA-5120,2026-10-01T09:54,08-10-2026,Garnachas de Madrid,Carlos Calvo Guerrero,carlos.calvo64@example.com,684-011-206,,si,si
+CATA-5090,2026-05-08T11:02,14-05-2026,Maridaje con quesos,Fernando Prieto,Fernando.prieto55@example.org,687.514.568,28004,si,no
+CATA-5152,2026-09-24T19:28,08-10-2026,Garnachas de Madrid,Miguel Romero Alonso,,619509870,28003,si,no
+CATA-5104,2025-11-30T17:53,11-12-2025,Vinos de pueblo,Laura Fernández,laura.fernandez1@example.com,0034673169884,,si,no
+CATA-5078,2025-12-03T18:14,11-12-2025,Vinos de pueblo,Miguel Lozano Ortiz,,628973085,28015,no,no
+CATA-5163,2024-01-28T18:34,08-02-2024,Burbujas para Navidad,Raúl Gil Peña,raul.gil6@example.com,697.721.245,28003,no,si
+CATA-5091,2026-02-02T10:54,12-02-2026,Garnachas de Madrid,Raúl Castro Marín,raul.castro@example.org,604124277,28010,si,si
+CATA-5148,2024-12-08T22:39,12-12-2024,Garnachas de Madrid,Víctor Sanz Iglesias,,623482791,28002,si,no
+CATA-5074,2025-06-27T09:04,10-07-2025,Riberas del Duero,Manuel Castro Gallego,manuel.castroexample.net,682.527.138,28045,si,no
+CATA-5114,2026-02-05T17:45,12-02-2026,Garnachas de Madrid,Inés González Martínez,ines.gonzalez@example.org,,28010,si,no
+CATA-5107,2026-04-01T20:35,09-04-2026,Rioja clásico vs moderno,Marta Ramos,marta.ramos@example.org,661488393,,si,si
+CATA-5052,2024-11-29T16:06,12-12-2024,Garnachas de Madrid,Adrián Marín,,+34 631 94 81 48,28004,no,no
+CATA-5137,2026-06-20T13:01,09-07-2026,Blancos atlánticos,Rubén Castillo Martínez,ruben.castillo25@example.com,691 946 891,28003,si,si
+CATA-5177,2026-08-27T22:07,10-09-2026,Generosos de Jerez,Clara Gutiérrez Castillo,CLARA.GUTIERREZ42@EXAMPLE.COM,680508483,28005,si,si
+CATA-5007,2025-11-09T12:58,13-11-2025,Garnachas de Madrid,Raul Ramirez Sanchez,raul.ramirez91@example.org,621 338 681,28008,no,si
+CATA-5149,2023-05-21T21:30,08-06-2023,Vinos de pueblo,Víctor Lozano,,615.740.235,28003,no,no
+CATA-5100,2026-02-06T12:27,12-02-2026,Garnachas de Madrid,Teresa Sanz Mendez,teresa.sanz74@example.com,642 719 025,28036,si,no
+CATA-5193,2023-11-02T16:09,09-11-2023,Burbujas para Navidad,Lucía Gallego,LUCIA.GALLEGO@EXAMPLE.ORG,659.765.360,28010,si,no
+CATA-5029,2026-02-06T22:56,12-02-2026,Garnachas de Madrid,Elena Jiménez,elena.jimenez@example.net,635-136-771,28015,si,no
+CATA-5031,2026-06-09T21:25,11-06-2026,Riberas del Duero,Jorge Rodriguez Morales,JORGE.RODRIGUEZ28@EXAMPLE.COM,,28039,si,no
+CATA-5140,2025-06-20T09:26,10-07-2025,Riberas del Duero,Hugo Gutiérrez González,,+34 668 86 19 50,28010,si,no
+CATA-5175,2025-10-06T19:11,09-10-2025,Generosos de Jerez,TERESA PEÑA GARRIDO,Teresa.pena9@example.org,658-047-639,28004,no,no
+CATA-5165,2026-01-02T22:48,08-01-2026,Generosos de Jerez,Paula Ruiz,paula.ruiz86@example.com,634.174.361,,si,si
+CATA-5058,2023-05-04T15:45,11-05-2023,Garnachas de Madrid,Julia Gómez Fernández,JULIA.GOMEZ93@EXAMPLE.NET,0034603263376,28012,si,si
+CATA-5080,2023-10-03T14:11,12-10-2023,Blancos atlánticos,Sofía Martín,Sofia.martin6@example.org,,,no,si
+CATA-5185,2023-07-22T18:22,10-08-2023,Maridaje con quesos,Jorge Sanz Serrano,Jorge.sanz@example.net,+34 651 74 10 08,28015,si,no
+CATA-5017,2023-05-26T10:36,08-06-2023,Vinos de pueblo,  Ana  Herrera  León ,ana.herrera@example.net,646-260-309,28015,si,si
+CATA-5085,2026-05-08T14:22,14-05-2026,Maridaje con quesos,Lucía Serrano Vidal,LUCIA.SERRANO62@EXAMPLE.NET,606.713.154,,no,no
+CATA-5170,2025-10-03T15:25,09-10-2025,Generosos de Jerez,Tomás Ruiz Santos,TOMAS.RUIZ72@EXAMPLE.ORG,652412011,28010,si,si
+CATA-5044,2025-03-11T09:35,13-03-2025,Garnachas de Madrid,Alicia Alonso Ortiz,alicia.alonso@example.net,683-128-891,28004,si,no
+CATA-5006,2025-09-26T19:15,09-10-2025,Generosos de Jerez,Raúl Ramírez Sánchez,raul.ramirez91@example.org,621.338.681,,si,si
+CATA-5004,2026-06-23T20:15,09-07-2026,Blancos atlánticos,Andres Medina Castillo,,+34 660 72 92 35,28010,si,no
+CATA-5131,2026-02-03T09:50,12-02-2026,Garnachas de Madrid,Óscar Cruz Castillo,oscar.cruz@example.org,678.060.744,28039,si,si
+CATA-5063,2025-10-01T22:33,09-10-2025,Generosos de Jerez,Rodrigo Ortega Fernández,,658-448-971,28004,si,no
+CATA-5196,2025-01-06T10:25,09-01-2025,Burbujas para Navidad,Diego Pérez Blanco,diego.perez20@example.org,+34 609 46 99 89,28014,si,si
+CATA-5003,2026-11-07T19:59,12-11-2026,Vinos de pueblo,Javier Sanz,,0034624438591,28028,si,no
+CATA-5126,2023-10-06T16:42,12-10-2023,Blancos atlánticos,Ainhoa Romero Rodríguez,,607495159,28010,si,no
+CATA-5068,2026-07-03T22:41,09-07-2026,Blancos atlánticos,  Raquel  Garrido  Muñoz ,raquel.garrido@example.org,+34 637 27 80 58,28002,si,no
+CATA-5157,2026-10-04T21:34,08-10-2026,Garnachas de Madrid,Mario Hernández Blanco,mario.hernandez82@example.com,661-813-763,28015,si,si
+CATA-5097,2025-11-03T19:09,13-11-2025,Garnachas de Madrid,José Cabrera Méndez,jose.cabrera43@example.com,,,si,no
+CATA-5124,2025-08-04T15:04,14-08-2025,Blancos atlánticos,Pablo Sánchez Guerrero,pablo.sanchez@example.com,0034632975665,28005,si,no
+CATA-5024,2026-02-08T22:03,12-02-2026,Garnachas de Madrid,Raúl Torres,raul.torres@example.org,604-417-722,28015,si,si
+CATA-5001,2023-02-28T11:13,09-03-2023,Burbujas para Navidad,Tomás Lozano,,602907243,28004,si,no
+CATA-5153,2025-09-30T12:15,09-10-2025,Generosos de Jerez,BEGOÑA PEÑA,BEGONA.PENA@EXAMPLE.NET,0034680272825,28010,si,si
+CATA-5151,2024-12-24T15:58,09-01-2025,Burbujas para Navidad,Víctor Lozano,,615-740-235,,no,no
+CATA-5195,2025-09-28T19:06,09-10-2025,Generosos de Jerez,Lucía Sánchez,Lucia.sanchez@example.com,0034655537570,28004,si,no
+CATA-5101,2025-05-25T10:56,12-06-2025,Maridaje con quesos,Gonzalo Ortega Navarro,gonzalo.ortega@example.net,633-927-083,28010,si,si
+CATA-5045,2025-04-08T10:30,10-04-2025,Vinos de pueblo,ALICIA ALONSO ORTIZ,alicia.alonso@example.net,,28004,no,no
+CATA-5160,2026-06-05T09:10,11-06-2026,Riberas del Duero,Elena Vidal Sánchez,ELENA.VIDAL63@EXAMPLE.NET,,28003,si,si
+CATA-5005,2024-04-29T14:09,09-05-2024,Vinos de pueblo,Elena Gómez,,+34 693 82 40 76,28003,si,no
+CATA-5194,2023-08-25T15:14,14-09-2023,Riberas del Duero,Cristina Fernández,Cristina.fernandez62@example.net,658 379 814,28003,si,no
+CATA-5133,2026-03-24T15:35,09-04-2026,Rioja clásico vs moderno,Pablo Gómez Lozano,Pablo.gomez46@example.com,662823670,28003,no,si
+CATA-5162,2023-11-26T19:45,14-12-2023,Generosos de Jerez,Alicia Vidal Suárez,,647-632-583,28015,si,no
+CATA-5057,2026-10-29T12:47,12-11-2026,Vinos de pueblo,Andrés Méndez García,Andres.mendez@example.net,694-057-845,28003,si,no
+CATA-5112,2025-10-06T13:38,09-10-2025,Generosos de Jerez,Marta Peña,marta.pena51@example.org,,28045,si,si
+CATA-5183,2025-04-01T20:09,10-04-2025,Vinos de pueblo,Sergio Gallego Marín,SERGIO.GALLEGO40@EXAMPLE.NET,0034622371901,28015,si,no
+CATA-5116,2025-06-10T11:13,12-06-2025,Maridaje con quesos,Miguel Núñez Martínez,miguel.nunez@example.com,602-621-074,28039,si,si
+CATA-5106,2026-02-23T09:22,12-03-2026,Vinos de pueblo,Marta Ramos, marta.ramos43@example.com  ,+34 661 48 83 93,28003,no,si
+CATA-5083,2025-02-22T19:31,13-03-2025,Garnachas de Madrid,Iván Marín López,ivan.marin@example.net,608748522,28010,no,no
+CATA-5021,2026-06-21T12:26,09-07-2026,Blancos atlánticos,Javier Muñoz,,609214072,,si,no
+CATA-5081,2025-01-01T13:53,09-01-2025,Burbujas para Navidad,Ainhoa Cabrera Cano,"ainhoa.cabrera@example,org",+34 605 67 64 92,28039,no,si
+CATA-5070,2023-12-02T22:36,14-12-2023,Generosos de Jerez,  Raquel  Herrera ,raquel.herrera49@example.com,606 555 293,28010,no,no
+CATA-5071,2024-04-08T20:47,11-04-2024,Garnachas de Madrid,Raquel Herrera,raquel.herrera49@example.com,,28010,no,no
+CATA-5096,2026-11-07T18:23,12-11-2026,Vinos de pueblo,Rodrigo García Martínez,rodrigo.garcia@example.net,+34 604 00 07 75,28003,si,no
+CATA-5043,2024-10-30T10:33,14-11-2024,Generosos de Jerez,Alicia Alonso Ortiz,ALICIA.ALONSO@EXAMPLE.NET,0034683128891,28004,si,no
+CATA-5084,2025-12-20T18:49,08-01-2026,Generosos de Jerez,Iván Marín López,Ivan.marin@example.net,608.748.522,28010,si,no
+CATA-5081,2025-01-01T13:53,09-01-2025,Burbujas para Navidad,Ainhoa Cabrera Cano,"ainhoa.cabrera@example,org",+34 605 67 64 92,28039,no,si
+CATA-5041,2026-07-24T14:30,13-08-2026,Burbujas para Navidad,María Morales Vidal,,659.312.234,28015,si,no
+CATA-5038,2025-06-21T17:03,10-07-2025,Riberas del Duero,DIEGO ORTIZ RAMOS,,607707794,28020,si,no
+CATA-5186,2024-03-28T14:15,11-04-2024,Garnachas de Madrid,Jorge Sanz Serrano,jorge.sanz@example.net,+34 651 74 10 08,28015,si,no
+CATA-5155,2025-08-13T11:07,14-08-2025,Blancos atlánticos,Javier Ruiz,javier.ruiz29@example.net,,28010,si,no
+CATA-5171,2026-01-29T19:34,12-02-2026,Garnachas de Madrid,Lucia Navarro Dominguez,lucia.navarro35@example.org,0034670849197,28003,si,si
+CATA-5008,2024-04-30T18:48,09-05-2024,Vinos de pueblo,Cristina Alonso Cano,cristina.alonso99@example.com,0034636894000,28012,si,si
+CATA-5129,2025-08-31T17:27,11-09-2025,Burbujas para Navidad,JAIME DÍAZ VIDAL,,646.615.630,28015,si,no
+CATA-5181,2026-09-01T17:08,10-09-2026,Generosos de Jerez,Sergio Medina Pérez,sergio.medina54@example.com,,28036,si,si
+CATA-5111,2024-10-05T13:34,10-10-2024,Burbujas para Navidad,Hugo Márquez Castillo,hugo.marquez@example.com,+34 696 30 00 20,28010,si,si
+CATA-5036,2025-02-11T09:49,13-02-2025,Generosos de Jerez,Silvia Navarro Molina,silvia.navarro14@example.org,0034618738242,28003,si,si
+CATA-5064,2026-03-08T10:46,12-03-2026,Vinos de pueblo,Daniel Calvo Gómez,daniel.calvo75@example.com,646719728,28010,no,si
+CATA-5191,2023-05-10T10:07,11-05-2023,Garnachas de Madrid,LUCÍA GALLEGO,Lucia.gallego@example.org,659765360,28010,si,no
+CATA-5172,2025-07-31T21:33,14-08-2025,Blancos atlánticos,  Tomás  Herrera  Gómez ,tomas.herrera68@example.com,662-931-784,28002,si,si
+CATA-5141,2025-11-11T09:41,13-11-2025,Garnachas de Madrid,Hugo Gutiérrez González,,668.861.950,28010,si,no
+CATA-5145,2025-08-08T12:59,14-08-2025,Blancos atlánticos,ÍÑIGO MUÑOZ,,694.025.806,,si,no
+CATA-5078,2025-12-03T18:14,11-12-2025,Vinos de pueblo,Miguel Lozano Ortiz,,628973085,28015,no,no
+CATA-5125,2023-01-20T12:03,09-02-2023,Blancos atlánticos,Ainhoa Romero Rodriguez,,607495159,28010,si,no
+CATA-5047,2025-11-05T14:48,13-11-2025,Garnachas de Madrid,Rubén Alonso Méndez,ruben.alonso5@example.net,0034684009148,,si,no
+CATA-5142,2025-11-09T09:40,13-11-2025,Garnachas de Madrid,Ainhoa González López,,680 245 008,,no,no
+CATA-5022,2026-08-30T16:39,10-09-2026,Generosos de Jerez,Javier Muñoz,,609-214-072,,si,no
+CATA-5061,2023-11-08T12:40,09-11-2023,Burbujas para Navidad,Íñigo Romero,,679942012,28010,no,no
+CATA-5138,2025-02-10T10:52,13-02-2025,Generosos de Jerez,Paula Méndez Torres,paula.mendez71@example.com,696 308 867,28020,no,si
+CATA-5042,2026-02-09T12:38,12-02-2026,Garnachas de Madrid,ALICIA ÁLVAREZ GARRIDO,Alicia.alvarez98@example.org,600-677-971,28004,no,no
+CATA-5167,2026-03-22T20:31,09-04-2026,Rioja clásico vs moderno,Manuel Gil,manuel.gil@example.com,627.515.134,28005,si,no
+CATA-5130,2025-10-02T21:31,09-10-2025,Generosos de Jerez,Jaime Díaz Vidal,,646615630,28015,si,no
+CATA-5180,2026-11-01T22:05,12-11-2026,Vinos de pueblo,Inés Ramos Gutiérrez,ines.ramos@,,28003,si,no
+CATA-5093,2026-09-04T15:12,10-09-2026,Generosos de Jerez,Noelia García Cortés,noelia.garcia@example.com,631 211 085,28003,no,si
+CATA-5046,2025-10-04T14:45,09-10-2025,Generosos de Jerez,Rubén Alonso Méndez, ruben.alonso5@example.net  ,+34 684 00 91 48,28006,si,no
+CATA-5132,2026-03-24T15:42,09-04-2026,Rioja clásico vs moderno,0034678060744,Oscar.cruz@example.org,0034678060744,28039,si,si
+CATA-5102,2025-12-07T17:46,11-12-2025,Vinos de pueblo,Pilar Ramirez,PILAR.RAMIREZ@EXAMPLE.NET,655344279,28003,si,si
+CATA-5092,2026-08-05T21:19,13-08-2026,Burbujas para Navidad,NOELIA GARCÍA CORTÉS, noelia.garcia@example.com  ,0034631211085,28003,si,si
+CATA-5053,2026-09-06T16:17,10-09-2026,Generosos de Jerez,Andrés Vidal Ortiz,,685.779.019,28028,si,no
+CATA-5009,2025-02-06T16:57,13-02-2025,Generosos de Jerez,Cristina Alonso Cano, cristina.alonso99@example.com  ,636 894 000,,si,si

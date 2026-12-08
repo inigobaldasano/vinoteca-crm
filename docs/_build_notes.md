@@ -1,0 +1,3 @@
+# Build notes (raw material for the AI log)
+- Generator bug: defect D6 claimed 5 malformed emails; the normaliser's null report showed only 4. Cause: the injection replaced ".com" with ",com" but one target email had been written in UPPERCASE (".COM"), so nothing was changed and the row stayed valid. Fixed with a case-insensitive replace. Caught only because the null count was compared against the defect list.
+- First run: pass 3 reported 18 merges for 12 injected "two emails, one phone" people. Checked against ground truth: all 18 correct. Some of those people also had a third contact (a loyalty card founded while their phone was still ambiguous between two contacts). 18 contact merges = 12 people.

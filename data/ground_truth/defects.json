@@ -1,0 +1,117 @@
+{
+  "D1_same_phone_two_emails": {
+    "people": 12,
+    "pids": [
+      94,
+      215,
+      257,
+      70,
+      236,
+      352,
+      401,
+      224,
+      21,
+      342,
+      14,
+      66
+    ]
+  },
+  "D8_changed_phone_web_vs_store": {
+    "people": 10,
+    "pids": [
+      265,
+      252,
+      225,
+      419,
+      216,
+      417,
+      271,
+      272,
+      238,
+      261
+    ]
+  },
+  "D2_shared_family_email": {
+    "couples": 5,
+    "pairs": [
+      [
+        79,
+        421
+      ],
+      [
+        22,
+        422
+      ],
+      [
+        78,
+        423
+      ],
+      [
+        68,
+        424
+      ],
+      [
+        15,
+        425
+      ]
+    ]
+  },
+  "D7_namesakes_same_postcode": {
+    "pairs": 3,
+    "pids": [
+      [
+        131,
+        426
+      ],
+      [
+        115,
+        427
+      ],
+      [
+        140,
+        428
+      ]
+    ]
+  },
+  "D9_anonymous_till_sales": {
+    "rows": 40
+  },
+  "D3_phone_typed_in_name_field": {
+    "rows": 8,
+    "of_which_phone_box_empty": 5,
+    "of_which_card_also_missing": 2
+  },
+  "D5_invalid_phone_too_short": {
+    "rows": 6
+  },
+  "D6_malformed_email": {
+    "rows": 5
+  },
+  "D10_impossible_date": {
+    "rows": 3,
+    "value": "31/02/2025"
+  },
+  "D4_exact_duplicate_rows": {
+    "rows": 15,
+    "store_tickets": 10,
+    "tastings": 5
+  },
+  "_totals": {
+    "rows": {
+      "online_orders": 548,
+      "store_tickets": 989,
+      "tastings": 201,
+      "all": 1738
+    },
+    "real_people_in_data": 428,
+    "people_in_more_than_one_source": 155,
+    "tasting_rows_without_email": 63,
+    "online_rows_without_phone": 168,
+    "formats": {
+      "online_orders.ordered_at": "yyyy-mm-dd",
+      "store_tickets.sold_at": "dd/mm/yyyy hh:mi",
+      "tastings.tasting_date": "dd-mm-yyyy",
+      "store_tickets.amount_eur": "decimal comma"
+    }
+  }
+}

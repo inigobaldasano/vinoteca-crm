@@ -1,0 +1,990 @@
+ticket_id,sold_at,loyalty_card,customer_name,phone,postcode,product,wine_style,bottles,amount_eur,sms_optin
+T307859,02/05/2025 18:52,SAR-58813,Ignacio Morales,622 346 366,28012,Moscatel de Alejandría,dulce,1,"64,33",S
+T308512,17/12/2024 18:47,SAR-60403,Íñigo Delgado Ortega,613 014 518,28004,Garnacha de Madrid 2023,tinto,2,"43,63",S
+T303108,20/02/2026 16:05,SAR-84928,Irene Iglesias,685-001-999,28010,Ribera del Duero Crianza 2021,tinto,3,"31,57",N
+T317412,03/03/2023 11:33,SAR-46437,Tomás Moreno,645 380 989,28008,Verdejo Rueda 2024,blanco,1,"12,15",N
+T301828,09/07/2026 20:52,SAR-63656,  Diego  Prieto ,637.448.196,28015,Rosado de Navarra 2024,rosado,6,"56,25",N
+T320423,02/10/2024 19:11,,,,,Toro Roble 2022,tinto,2,"29,63",
+T319801,02/08/2025 12:25,SAR-55442,Lucía Gallego,681 114 780,28010,Corpinnat Gran Reserva,espumoso,6,"66,69",N
+T303377,10/05/2024 19:05,SAR-40904,Ana Cano González,+34 604 55 47 88,28008,Champagne Brut (importación),espumoso,2,"26,75",S
+T309607,29/03/2025 17:12,SAR-79604,Carlos Domínguez Fernández,+34 645 12 38 66,28010,Godello Valdeorras 2023,blanco,1,"10,07",N
+T300766,08/06/2026 19:25,SAR-11221,Begoña Torres Pérez,668840151,,Verdejo Rueda 2024,blanco,1,"31,91",S
+T305474,23/10/2024 10:47,SAR-98074,Beatriz Sanchez,649.431.980,28020,Albariño Rías Baixas 2024,blanco,2,"55,69",N
+T302230,21/07/2025 12:05,SAR-39690,Raúl Castillo Cruz,686548236,28045,Txakoli 2024,blanco,1,"21,73",S
+T309253,17/03/2026 13:25,SAR-54765,Tomás Márquez,661-514-574,28003,Manzanilla de Sanlúcar,generoso,3,"33,77",S
+T308182,26/05/2026 16:00,SAR-79603,Noelia Vidal Martin,654.484.090,,Rosado de Navarra 2024,rosado,1,"20,96",N
+T309986,29/06/2024 19:41,SAR-26155,Cristina Hernández Delgado,697.496.464,28008,Champagne Brut (importación),espumoso,3,"50,38",S
+T305563,11/11/2026 16:25,SAR-63411,Sergio Navarro Morales,674.202.640,28015,Corpinnat Gran Reserva,espumoso,2,"19,38",N
+T313960,07/02/2025 17:18,SAR-90056,Óscar Serrano Gutiérrez,+34 637 44 35 11,28010,Godello Valdeorras 2023,blanco,2,"20,99",N
+T302375,09/09/2025 12:41,SAR-39690,Raúl Castillo Cruz,686548236,28045,Albariño Rías Baixas 2024,blanco,2,"54,64",S
+T314449,23/06/2025 16:25,SAR-79878,Tomás Gallego,660-161-208,28008,Rioja Reserva 2019,tinto,6,"93,10",N
+T316975,27/06/2025 12:41,SAR-15224,Begoña Peña,+34 680 27 28 25,28010,Txakoli 2024,blanco,2,"26,74",N
+T318600,09/10/2023 15:25,SAR-77646,Silvia Ruiz Martínez,631 470 400,28015,Albariño Rías Baixas 2024,blanco,6,"189,84",N
+T306230,08/01/2025 12:00,SAR-74472,Lucía Pérez,623.441.584,28002,Ribera del Duero Crianza 2021,tinto,6,"72,55",N
+T320021,15/03/2024 12:33,SAR-75015,Raquel Núñez,664-462-081,28003,Rosado de Navarra 2024,rosado,3,"38,16",N
+T305700,06/07/2026 17:12,SAR-96672,Luis Ramos,664830393,28008,Verdejo Rueda 2024,blanco,3,"77,94",N
+T319468,19/12/2025 17:18,SAR-80173,Alberto Munoz,+34 674 23 27 91,28003,Garnacha de Madrid 2023,tinto,1,"18,85",N
+T300562,11/06/2025 11:12,SAR-19632,Noelia Medina,679528874,28002,Corpinnat Gran Reserva,espumoso,3,"35,20",S
+T307428,30/09/2025 19:25,SAR-73892,Raquel Molina Delgado,601 349 820,28036,Godello Valdeorras 2023,blanco,2,"17,43",S
+T312668,27/10/2026 12:25,SAR-80550,Paula Jimenez Castro,,28015,Champagne Brut (importación),espumoso,1,"65,15",N
+T312654,12/09/2025 17:41,SAR-56551,Álvaro Alonso,611-217-636,28004,Garnacha de Madrid 2023,tinto,1,"15,56",N
+T311252,04/07/2026 11:05,SAR-80075,CLARA TORRES SÁNCHEZ,605057727,28003,Cava Brut Nature Reserva,espumoso,3,"37,71",S
+T315002,17/11/2023 15:33,SAR-40180,Miguel Prieto Ortiz,607 985 942,28010,Godello Valdeorras 2023,blanco,1,"26,12",N
+T306044,25/04/2025 16:33,SAR-99123,Begoña Gutiérrez,+34 628 73 93 02,28045,Champagne Brut (importación),espumoso,2,"38,12",N
+T317432,03/03/2023 20:52,SAR-46437,Tomás Moreno,645380989,,Verdejo Rueda 2024,blanco,1,"10,19",N
+T303048,01/05/2026 11:52,SAR-32168,Tomás Cortés Lozano,654 576 048,28015,Rioja Reserva 2019,tinto,6,"132,07",N
+T320586,12/04/2025 16:26,,,,,Garnacha de Madrid 2023,tinto,1,"13,08",
+T303348,25/04/2024 19:12,SAR-40904,Ana Cano González,0034604554788,28008,Moscatel de Alejandría,dulce,1,"12,76",S
+T306640,02/12/2024 20:41,SAR-16847,Carlos Blanco León,0034619233782,28010,Verdejo Rueda 2024,blanco,1,"10,05",N
+T304422,11/08/2025 17:18,SAR-99237,DAVID RUBIO VÁZQUEZ,0034629315363,28039,Txakoli 2024,blanco,6,"57,09",N
+T306497,07/07/2026 19:18,SAR-87146,Pilar Díaz Núñez,692-556-142,28008,Corpinnat Gran Reserva,espumoso,6,"67,84",S
+T304610,01/08/2026 13:52,SAR-68758,Lucía Márquez Cortés,654-705-985,28002,Ribera del Duero Crianza 2021,tinto,3,"60,40",N
+T302853,10/09/2025 18:47,SAR-32168,Tomas Cortes Lozano,654576048,28015,Bierzo Mencía 2022,tinto,1,"28,71",N
+T313091,20/04/2024 10:33,SAR-42401,María Vidal Santos,678-337-695,28005,Cava Brut Nature Reserva,espumoso,2,"147,18",S
+T303437,23/09/2024 10:41,SAR-40904,Ana Cano González,604554788,28008,Moscatel de Alejandría,dulce,3,"41,50",S
+T309855,31/10/2024 15:33,SAR-40114,Beatriz Vidal,+34 673 87 56 38,28003,Manzanilla de Sanlúcar,generoso,1,"21,87",S
+T305365,02/04/2026 12:12,SAR-92462,Miguel Nunez,+34 663 44 62 48,28015,Garnacha de Madrid 2023,tinto,2,"46,29",S
+T320541,04/05/2023 17:44,,,,,Rioja Reserva 2019,tinto,1,"17,86",
+T314136,13/03/2025 12:25,SAR-54229,INÉS SÁNCHEZ HERRERA,,28039,Txakoli 2024,blanco,2,"16,72",S
+T319972,04/07/2023 14:33,SAR-75015,Raquel Núñez,0034664462081,28003,Clarete Cigales 2024,rosado,3,"41,79",N
+T303389,27/06/2024 10:05,SAR-40904,Ana Cano González,604 554 788,28008,Pedro Ximénez,dulce,2,"17,81",S
+T303519,23/01/2025 16:05,SAR-65118,Diego Ruiz Molina,647.229.960,28036,Pedro Ximénez,dulce,6,"50,99",N
+T318055,29/11/2025 20:47,SAR-55506,PAULA RUIZ,634.174.361,,Garnacha de Madrid 2023,tinto,2,"43,32",N
+T300620,31/02/2025 18:52,SAR-19632,NOELIA MEDINA,679.528.874,28002,Priorat 2020,tinto,3,"36,82",S
+T305757,24/08/2026 14:05,SAR-96672,Luis Ramos,664.830.393,28008,Albariño Rías Baixas 2024,blanco,2,"48,75",N
+T302018,10/10/2025 12:33,SAR-10350,Nuria Muñoz Núñez,+34 658 88 71 07,28010,Clarete Cigales 2024,rosado,2,"23,60",N
+T307136,01/12/2025 10:52,SAR-90230,Begona Cruz Martin,601.484.212,28010,Toro Roble 2022,tinto,1,"18,26",N
+T317131,21/03/2026 19:41,SAR-71418,Tomás Rubio,610 632 914,28003,Garnacha de Madrid 2023,tinto,6,"52,87",S
+T319889,18/09/2024 14:25,SAR-75765,  Diego  Pérez  Blanco ,609-469-989,28014,Manzanilla de Sanlúcar,generoso,1,"12,74",N
+T317365,03/03/2023 10:12,SAR-46437,Tomás Moreno,,28008,Verdejo Rueda 2024,blanco,1,"11,42",N
+T319332,28/07/2025 19:33,SAR-85987,Jorge Sanz Serrano,651 741 008,28015,Ribera del Duero Crianza 2021,tinto,3,"73,29",N
+T303077,10/06/2026 13:00,SAR-32168,Tomás Cortés Lozano,654 576 048,28015,Toro Roble 2022,tinto,2,"44,34",N
+T317095,04/03/2026 17:41,SAR-71418,Tomás Rubio,610.632.914,28003,Ribera del Duero Crianza 2021,tinto,1,"10,56",S
+T318658,25/07/2025 17:52,SAR-75039,Silvia Gonzalez Moreno,655-443-606,28010,Amontillado VORS,generoso,2,"26,24",N
+T312384,24/09/2026 11:00,SAR-49037,Silvia Núñez Gil,+34 687 26 22 49,28004,Ribera del Duero Crianza 2021,tinto,6,"109,41",S
+T318931,09/09/2026 11:52,SAR-82587,Mario Mendez Torres,611838589,28003,Rosado de Navarra 2024,rosado,1,"23,39",S
+T301651,09/07/2026 16:41,SAR-63656,DIEGO PRIETO,637 448 196,28015,Clarete Cigales 2024,rosado,1,"8,23",N
+T316356,07/03/2023 16:33,SAR-69099,Ainhoa González López,+34 680 24 50 08,28008,Bierzo Mencía 2022,tinto,1,"50,76",N
+T304394,11/04/2026 16:00,SAR-88408,Alicia Cruz Ramírez,+34 678 24 27 27,28015,Clarete Cigales 2024,rosado,2,"47,79",S
+T315611,05/06/2023 12:25,SAR-34761,Ainhoa Romero Rodríguez,+34 607 49 51 59,28010,Ribera del Duero Crianza 2021,tinto,1,"10,08",S
+T310952,25/04/2025 10:52,SAR-59042,  Alberto  Núñez  Hernández ,,28010,Manzanilla de Sanlúcar,generoso,2,"40,67",S
+T314371,03/07/2024 11:12,SAR-79878,Tomás Gallego,0034660161208,28008,Ribera del Duero Crianza 2021,tinto,2,"47,64",N
+T311360,22/03/2025 10:47,SAR-19697,Ana Moreno Prieto,634.247.051,28028,Bierzo Mencía 2022,tinto,2,"30,21",N
+T316394,01/03/2025 14:25,SAR-19663,Íñigo Muñoz,+34 694 02 58 06,,Txakoli 2024,blanco,1,"27,38",N
+T301161,24/04/2025 11:05,SAR-43769,MARIO DELGADO ORTEGA,654920539,28010,Ribera del Duero Crianza 2021,tinto,1,"22,75",N
+T313020,11/09/2025 12:25,SAR-21279,Andrés Delgado Ortiz,614.705.183,28004,Toro Roble 2022,tinto,3,"50,37",S
+T313348,22/08/2025 11:52,SAR-11757,Raúl Santos Jiménez,628043773,28008,Corpinnat Gran Reserva,espumoso,1,"10,28",S
+T300912,30/12/2025 17:00,SAR-27257,RODRIGO GUTIÉRREZ,680-166-868,28004,Rioja Reserva 2019,tinto,6,"107,58",N
+T310734,19/08/2023 14:18,SAR-89140,  Íñigo  Garrido  Gutiérrez ,645914004,28006,Garnacha de Madrid 2023,tinto,2,"24,80",N
+T308618,04/07/2025 18:52,SAR-81245,Álvaro Navarro Guerrero,661.965.707,28008,Txakoli 2024,blanco,2,"30,85",N
+T313014,15/10/2026 10:00,SAR-21499,Lucía Vidal Castillo,653 156 714,28010,Verdejo Rueda 2024,blanco,3,"137,60",N
+T301604,22/05/2026 12:52,SAR-41010,Elena Rubio Muñoz,631843509,28015,Ribera del Duero Crianza 2021,tinto,1,"35,99",N
+T304552,09/12/2025 20:00,SAR-68758,Lucía Márquez Cortés,0034654705985,28002,Bierzo Mencía 2022,tinto,2,"40,85",N
+T306794,20/10/2026 20:47,SAR-51004,Marta Morales Núñez,0034611648905,28015,Priorat 2020,tinto,6,"54,62",S
+T314896,09/06/2025 13:47,SAR-68400,Adrián Iglesias Morales,683701044,28003,Txakoli 2024,blanco,2,"20,30",S
+T305135,29/03/2025 19:18,SAR-22302,Silvia Martínez Ruiz,+34 687 31 34 46,28036,Bierzo Mencía 2022,tinto,1,"26,72",N
+T319247,25/03/2025 20:00,SAR-83658,Óscar González Márquez,0034611173029,28014,Champagne Brut (importación),espumoso,2,"17,26",S
+T315422,19/03/2025 19:05,SAR-94680,Gonzalo Cruz,652 812 887,28010,Moscatel de Alejandría,dulce,6,"148,54",N
+T312597,19/07/2025 15:00,SAR-56551,Alvaro Alonso,0034611217636,28004,Toro Roble 2022,tinto,1,"22,91",N
+T309723,03/11/2025 10:41,SAR-79604,Carlos Domínguez Fernández,645.123.866,28010,Txakoli 2024,blanco,1,"9,00",N
+T300528,14/11/2024 13:47,SAR-42558,SOFÍA GALLEGO SERRANO,+34 668 43 99 99,28010,Rioja Reserva 2019,tinto,1,"21,67",N
+T311213,24/12/2025 10:12,SAR-83153,Elena Fernández,+34 620 92 27 25,28012,Rioja Reserva 2019,tinto,3,"47,02",S
+T307582,14/06/2024 10:41,SAR-87746,Paula Méndez Rodríguez,0034621957523,28003,Priorat 2020,tinto,1,"25,91",S
+T305338,29/09/2025 11:18,SAR-92462,Miguel Núñez,663 446 248,28015,Priorat 2020,tinto,6,"119,98",S
+T320423,02/10/2024 19:11,,,,,Toro Roble 2022,tinto,2,"29,63",
+T309548,31/10/2025 18:00,SAR-50598,Julia Álvarez Muñoz,+34 657 86 11 46,28036,Ribera del Duero Crianza 2021,tinto,3,"81,91",S
+T308380,06/01/2024 19:00,SAR-60403,ÍÑIGO DELGADO ORTEGA,613-014-518,28004,Priorat 2020,tinto,1,"22,06",S
+T307553,08/06/2024 20:41,SAR-87746,Paula Méndez Rodríguez,621.957.523,28003,Ribera del Duero Crianza 2021,tinto,3,"51,48",S
+T318053,10/08/2026 14:47,SAR-37481,Raúl Gil Peña,697.721.245,28003,Txakoli 2024,blanco,2,"120,28",N
+T310474,13/03/2025 20:41,SAR-56983,Inés Lozano Santos,619-322-738,28015,Garnacha de Madrid 2023,tinto,1,"26,46",S
+T314118,25/11/2024 15:00,SAR-54229,Inés Sánchez Herrera,+34 692 68 34 67,28039,Verdejo Rueda 2024,blanco,3,"24,95",S
+T319551,28/01/2026 16:12,SAR-80173,Alberto Munoz,674.232.791,28003,Bierzo Mencía 2022,tinto,1,"25,40",N
+T314561,01/01/2025 15:25,SAR-34781,Diego Torres Rubio,630 292 203,28008,Garnacha de Madrid 2023,tinto,2,"18,61",S
+T319744,30/01/2024 11:52,SAR-55442,Lucía Gallego,681114780,28010,Toro Roble 2022,tinto,1,"10,65",N
+T316327,11/08/2026 12:25,SAR-56624,HUGO GUTIÉRREZ GONZÁLEZ,668 861 950,,Pedro Ximénez,dulce,2,"124,20",S
+T314762,21/12/2024 15:12,SAR-68400,Adrián Iglesias Morales,683 701 044,,Txakoli 2024,blanco,1,"10,63",S
+T312320,31/08/2026 11:12,SAR-49037,Silvia Nunez Gil,687.262.249,28004,Garnacha de Madrid 2023,tinto,1,"27,78",S
+T309655,28/04/2025 16:52,SAR-79604,Carlos Domínguez Fernández,645 123 866,28010,Godello Valdeorras 2023,blanco,1,"11,81",N
+T309225,26/01/2026 13:52,SAR-54765,Tomás Márquez,661-514-574,28003,Manzanilla de Sanlúcar,generoso,3,"26,69",S
+T313686,03/08/2026 19:18,SAR-12781,Alicia Iglesias Gil,0034632113294,28004,Garnacha de Madrid 2023,tinto,1,"20,27",N
+T316732,26/05/2026 20:12,SAR-10467,Alicia Suárez,697.398.697,28010,Rosado de Navarra 2024,rosado,2,"56,49",N
+T315555,05/01/2026 13:25,SAR-28400,Pablo Sánchez Guerrero,632 975 665,28005,Ribera del Duero Crianza 2021,tinto,1,"13,41",N
+T318501,20/10/2025 18:25,SAR-14962,TOMÁS RUIZ SANTOS,+34 652 41 20 11,28010,Priorat 2020,tinto,3,"103,63",N
+T307215,17/08/2026 15:52,SAR-71818,JAIME LEÓN GARRIDO,664 995 947,28012,Ribera del Duero Crianza 2021,tinto,2,"18,85",S
+T303688,19/01/2026 14:05,SAR-20055,Íñigo Álvarez Iglesias,617.057.489,28006,Fino de Jerez,generoso,2,"22,56",N
+T319620,29/04/2026 12:05,SAR-80173,Alberto Munoz,+34 674 23 27 91,28003,Bierzo Mencía 2022,tinto,2,"55,82",N
+T313847,11/03/2026 16:25,SAR-39166,Paula Martínez Ruiz,0034602522049,28015,Albariño Rías Baixas 2024,blanco,1,"62,08",S
+T301200,21/05/2025 10:00,SAR-43769,  Mario  Delgado  Ortega ,,28010,Verdejo Rueda 2024,blanco,6,"132,12",N
+T303569,15/09/2025 11:18,SAR-42120,Raúl Rodríguez Lozano,684-622-027,28036,Verdejo Rueda 2024,blanco,1,"17,00",N
+T310367,29/04/2024 11:41,SAR-56983,Inés Lozano Santos,619 322 738,28015,Corpinnat Gran Reserva,espumoso,2,"51,72",S
+T312921,20/04/2024 10:47,SAR-53654,Maria Castro Iglesias,670828592,,Clarete Cigales 2024,rosado,1,"8,22",S
+T307882,31/02/2025 15:12,SAR-75415,Carmen Guerrero Castillo,0034637537784,,Toro Roble 2022,tinto,3,"28,51",N
+T319432,11/11/2025 16:41,SAR-80173,ALBERTO MUÑOZ,674232791,28003,Garnacha de Madrid 2023,tinto,6,"169,66",N
+T304051,29/05/2025 16:05,SAR-60883,Fernando Rubio Martínez,612 712 811,28015,Txakoli 2024,blanco,6,"133,59",N
+T310008,09/08/2024 14:52,SAR-26155,Cristina Hernández Delgado,697496464,28008,Clarete Cigales 2024,rosado,1,"27,04",S
+T316842,05/04/2024 17:33,SAR-38174,Víctor Lozano,+34 615 74 02 35,28003,Bierzo Mencía 2022,tinto,2,"60,57",S
+T302987,21/03/2026 16:00,SAR-32168,Tomás Cortés Lozano,654 576 048,28015,Garnacha de Madrid 2023,tinto,2,"53,02",N
+T312053,21/11/2026 11:52,SAR-45737,Marta Hernández,639.465.467,28010,Corpinnat Gran Reserva,espumoso,2,"42,65",S
+T318026,26/06/2026 17:05,SAR-37481,Raúl Gil Peña,697-721-245,28003,Godello Valdeorras 2023,blanco,2,"64,10",N
+T301750,09/07/2026 20:47,SAR-63656,DIEGO PRIETO,+34 637 44 81 96,,Rosado de Navarra 2024,rosado,6,"81,40",N
+T308591,04/08/2025 10:52,SAR-60403,Íñigo Delgado Ortega,+34 613 01 45 18,28004,Priorat 2020,tinto,2,"57,53",S
+T314170,20/08/2025 19:05,SAR-54229,Inés Sánchez Herrera,0034692683467,28039,Albariño Rías Baixas 2024,blanco,2,"25,08",S
+T320858,21/12/2023 19:11,,,,,Clarete Cigales 2024,rosado,2,"16,19",
+T300241,01/09/2025 18:12,SAR-41622,MARTA SANZ,670 756 557,28012,Champagne Brut (importación),espumoso,2,"35,74",N
+T308888,27/12/2025 13:52,SAR-40988,Lucía Gómez Romero,0034636413499,28005,Amontillado VORS,generoso,2,"50,02",N
+T302971,14/02/2026 12:33,SAR-32168,Tomás Cortés Lozano,654576048,28015,Garnacha de Madrid 2023,tinto,6,"90,23",N
+T311033,31/07/2026 13:18,SAR-44447,Pilar Rodríguez,6330147,28008,Amontillado VORS,generoso,6,"158,46",N
+T302218,17/06/2025 16:12,SAR-39690,Raul Castillo Cruz,,28045,Pedro Ximénez,dulce,3,"61,21",S
+T318094,07/05/2026 12:52,SAR-55506,Paula Ruiz,634.174.361,28036,Garnacha de Madrid 2023,tinto,3,"51,10",N
+T316052,13/03/2026 10:25,SAR-63451,Pablo Gómez Lozano,662823670,28003,Bierzo Mencía 2022,tinto,1,"11,90",S
+T315173,13/07/2026 11:33,SAR-85864,Cristina Rodríguez Rubio,650.491.414,28004,Toro Roble 2022,tinto,1,"25,70",S
+T315795,29/11/2025 12:18,SAR-13101,Óscar Cruz Castillo,0034678060744,28039,Godello Valdeorras 2023,blanco,1,"27,68",N
+T305035,16/05/2026 20:33,SAR-85857,Ana Iglesias,644.914.662,28015,Corpinnat Gran Reserva,espumoso,1,"10,08",N
+T304218,01/05/2024 16:25,SAR-24080,Jaime Gutiérrez Guerrero,693 960 487,28020,Godello Valdeorras 2023,blanco,3,"109,56",S
+T311549,02/05/2026 18:18,SAR-98911,Diego Cruz Castro,665 643 559,28010,Verdejo Rueda 2024,blanco,1,"21,02",N
+T304478,05/04/2025 16:12,SAR-68758,Lucía Márquez Cortés,654-705-985,28002,Ribera del Duero Crianza 2021,tinto,2,"30,32",N
+T311057,12/01/2026 19:00,SAR-29854,Raúl Ramírez Gallego,600328996,28028,Albariño Rías Baixas 2024,blanco,1,"8,39",N
+T309623,07/04/2025 12:00,SAR-79604,Carlos Domínguez Fernández,645-123-866,28010,Verdejo Rueda 2024,blanco,1,"12,49",N
+T320638,09/04/2025 12:16,,,,,Albariño Rías Baixas 2024,blanco,1,"21,67",
+T314264,08/09/2025 17:33,SAR-68795,Pablo Fernández García,0034667270535,28012,Ribera del Duero Crianza 2021,tinto,2,"21,40",N
+T320055,27/05/2024 10:18,SAR-75015,Raquel Núñez,0034664462081,28003,Clarete Cigales 2024,rosado,1,"11,31",N
+T312001,17/07/2025 12:41,SAR-70921,Irene Santos,661 090 079,28020,Toro Roble 2022,tinto,3,"98,87",N
+T309600,11/07/2026 17:05,SAR-52855,  Julia  Domínguez  Castillo ,0034681628073,28006,Bierzo Mencía 2022,tinto,2,"23,66",N
+T318238,03/11/2025 12:05,SAR-80079,MANUEL GIL,627.515.134,28005,Bierzo Mencía 2022,tinto,3,"52,15",N
+T315362,21/11/2026 14:47,SAR-12262,Marta Núñez,0034617277139,,Cava Brut Nature Reserva,espumoso,2,"30,97",N
+T317900,27/02/2025 12:12,SAR-37481,Raúl Gil Peña,697-721-245,28003,Verdejo Rueda 2024,blanco,2,"111,23",N
+T312038,07/08/2025 10:05,SAR-43970,Julia Cruz Méndez,675 062 466,28015,Ribera del Duero Crianza 2021,tinto,3,"32,71",S
+T316636,18/11/2025 16:41,SAR-19663,Íñigo Muñoz,0034694025806,28020,Verdejo Rueda 2024,blanco,1,"18,32",N
+T310240,25/03/2025 15:25,SAR-79407,Marta Ortiz Santos,0034672514538,28008,Champagne Brut (importación),espumoso,2,"19,81",N
+T314369,17/01/2026 18:05,SAR-25786,Miguel Peña Gómez,639644103,28002,Corpinnat Gran Reserva,espumoso,1,"20,73",N
+T311181,04/06/2026 11:05,SAR-18290,Javier Molina Blanco,681711007,28008,Toro Roble 2022,tinto,1,"44,86",S
+T317284,12/07/2025 18:25,SAR-67385,Javier Ruiz,679 934 032,28010,Champagne Brut (importación),espumoso,1,"11,81",N
+T307438,09/02/2026 19:25,SAR-73892,Raquel Molina Delgado,+34 601 34 98 20,28036,Txakoli 2024,blanco,2,"24,24",S
+T319292,23/12/2024 17:18,SAR-85987,JORGE SANZ SERRANO,651741008,28015,Champagne Brut (importación),espumoso,2,"36,60",N
+T317324,03/03/2023 20:33,SAR-46437,  Tomás  Moreno ,+34 645 38 09 89,28008,Verdejo Rueda 2024,blanco,1,"10,67",N
+T312894,04/03/2024 18:25,SAR-53654,María Castro Iglesias,+34 670 82 85 92,28002,Rioja Reserva 2019,tinto,2,"24,83",S
+T300784,15/06/2026 11:05,SAR-11221,Begoña Torres Pérez,668 840 151,28020,Albariño Rías Baixas 2024,blanco,3,"191,68",S
+T316761,08/08/2025 11:47,SAR-97185,Víctor Sanz Iglesias,+34 623 48 27 91,,Clarete Cigales 2024,rosado,1,"42,00",S
+T312569,03/05/2025 19:12,SAR-56551,Álvaro Alonso,+34 611 21 76 36,28004,Rioja Reserva 2019,tinto,1,"15,90",N
+T314236,23/05/2025 12:52,SAR-68795,PABLO FERNÁNDEZ GARCÍA,+34 667 27 05 35,28012,Garnacha de Madrid 2023,tinto,1,"13,66",N
+T319786,29/07/2025 18:18,SAR-55442,LUCÍA GALLEGO,681 114 780,28010,Bierzo Mencía 2022,tinto,2,"17,02",N
+T315299,28/11/2025 17:41,SAR-84631,Inés Alonso Fernández,,28010,Bierzo Mencía 2022,tinto,2,"41,64",S
+T320556,02/01/2026 12:52,,,,,Bierzo Mencía 2022,tinto,1,"23,55",
+T317783,13/12/2023 18:00,SAR-40412,Alicia Vidal Suarez,0034647632583,28015,Amontillado VORS,generoso,1,"22,54",N
+T306463,03/06/2026 12:47,SAR-87146,Pilar Díaz Núñez,0034692556142,,Albariño Rías Baixas 2024,blanco,6,"51,13",S
+T314009,16/02/2026 19:00,SAR-90056,Óscar Serrano Gutiérrez,637443511,28010,Albariño Rías Baixas 2024,blanco,1,"10,00",N
+T316181,31/08/2026 11:05,SAR-12687,Marta Prieto Gil,+34 620 42 47 40,28010,Rosado de Navarra 2024,rosado,2,"46,21",S
+T314627,30/01/2025 13:47,SAR-34781,DIEGO TORRES RUBIO,630 292 203,,Ribera del Duero Crianza 2021,tinto,6,"52,26",S
+T303726,23/01/2026 20:47,SAR-20055,Íñigo Álvarez Iglesias,+34 617 05 74 89,28006,Amontillado VORS,generoso,2,"24,29",N
+T304345,19/04/2024 11:25,SAR-97407,Laura Cruz Alonso,689 268 366,28003,Verdejo Rueda 2024,blanco,2,"22,51",S
+T311898,27/03/2025 15:33,SAR-61239,Adrián Rodríguez Medina,+34 640 01 69 35,28014,Toro Roble 2022,tinto,2,"42,24",S
+T320332,20/05/2024 18:05,,,,,Garnacha de Madrid 2023,tinto,1,"12,39",
+T311691,27/02/2026 14:05,SAR-53963,Gonzalo Blanco,0034645498101,28010,Garnacha de Madrid 2023,tinto,6,"55,10",S
+T310969,30/04/2025 13:47,SAR-59042,Alberto Núñez Hernández,678307534,28010,Fino de Jerez,generoso,6,"153,88",S
+T307821,02/05/2025 11:47,SAR-58813,Ignacio Morales,0034622346366,28012,Toro Roble 2022,tinto,2,"69,49",S
+T312201,13/04/2026 17:12,SAR-49037,Silvia Núñez Gil,687262249,28004,Toro Roble 2022,tinto,3,"47,22",S
+T304598,13/07/2026 19:05,SAR-68758,Lucía Márquez Cortés,+34 654 70 59 85,28002,Rioja Reserva 2019,tinto,6,"119,69",N
+T300502,29/04/2024 20:12,SAR-42558,Sofia Gallego Serrano,0034668439999,28010,Txakoli 2024,blanco,3,"67,41",N
+T304239,22/01/2025 18:52,SAR-24080,Jaime Gutiérrez Guerrero,693-960-487,28020,Garnacha de Madrid 2023,tinto,6,"336,06",S
+T308450,08/06/2024 10:25,SAR-60403,Íñigo Delgado Ortega,+34 613 01 45 18,28004,Toro Roble 2022,tinto,1,"19,68",S
+T303461,03/10/2026 18:05,SAR-87977,Javier Delgado Alonso,665 898 477,28028,Toro Roble 2022,tinto,3,"48,84",N
+T316101,07/04/2026 14:00,SAR-63451,Pablo Gómez Lozano,0034662823670,28003,Rosado de Navarra 2024,rosado,2,"21,07",S
+T311163,11/02/2026 18:12,,681.711.007,,,Corpinnat Gran Reserva,espumoso,6,"333,37",S
+T319219,02/08/2023 18:47,SAR-54214,Sergio Gallego Marín,622-371-901,28015,Corpinnat Gran Reserva,espumoso,2,"23,87",S
+T307623,05/05/2025 13:00,SAR-87746,PAULA MÉNDEZ RODRÍGUEZ,621-957-523,28003,Ribera del Duero Crianza 2021,tinto,2,"39,93",S
+T314980,06/01/2026 11:00,SAR-93598,Maria Ramos Hernandez,641 725 043,28003,Rioja Reserva 2019,tinto,1,"20,97",N
+T319569,10/02/2026 12:12,SAR-80173,ALBERTO MUÑOZ,674.232.791,28003,Bierzo Mencía 2022,tinto,3,"52,67",N
+T319997,30/09/2023 17:41,SAR-75015,Raquel Núñez,664.462.081,,Rosado de Navarra 2024,rosado,1,"11,59",N
+T308320,11/07/2024 20:41,SAR-84252,Rodrigo Ortiz Alonso,+34 688 83 05 04,,Garnacha de Madrid 2023,tinto,2,"22,11",N
+T302783,03/03/2026 12:05,SAR-14967,David Jiménez,699.212.766,28012,Clarete Cigales 2024,rosado,2,"16,13",S
+T312086,20/08/2026 12:00,SAR-13930,Julia González Calvo,0034696492821,28010,Bierzo Mencía 2022,tinto,1,"18,86",N
+T319061,29/10/2025 14:00,SAR-22925,Ana Hernández Pérez,0034652054073,28004,Ribera del Duero Crianza 2021,tinto,1,"12,04",S
+T300979,15/01/2026 15:25,SAR-27257,Rodrigo Gutiérrez,680.166.868,28004,Rioja Reserva 2019,tinto,2,"50,84",N
+T313894,24/12/2025 10:47,SAR-93823,RAÚL PEÑA,656181685,28008,Priorat 2020,tinto,3,"47,93",N
+T303926,05/12/2024 20:41,SAR-60883,Fernando Rubio Martínez,612712811,28015,Ribera del Duero Crianza 2021,tinto,1,"28,36",N
+T311704,28/04/2026 10:41,SAR-53963,Gonzalo Blanco,0034645498101,28010,Godello Valdeorras 2023,blanco,1,"11,95",S
+T317617,09/05/2026 12:52,SAR-53385,Elena Vidal Sánchez,698 510 777,28003,Fino de Jerez,generoso,2,"16,56",N
+T303161,11/07/2023 14:47,SAR-40904,Ana Cano González,0034604554788,28008,Moscatel de Alejandría,dulce,3,"40,48",S
+T307872,03/05/2025 15:47,SAR-58813,Ignacio Morales,+34 622 34 63 66,28012,Rosado de Navarra 2024,rosado,3,"200,66",S
+T305174,13/11/2026 15:47,SAR-30605,Irene Jiménez Castro,0034697325009,,Champagne Brut (importación),espumoso,2,"20,11",N
+T310594,12/02/2024 14:47,SAR-40225,PABLO GALLEGO VÁZQUEZ,644 544 492,,Manzanilla de Sanlúcar,generoso,6,"68,62",N
+T315635,21/09/2023 18:47,SAR-34761,Ainhoa Romero Rodríguez,0034607495159,28010,Ribera del Duero Crianza 2021,tinto,6,"75,56",S
+T311719,20/07/2026 13:18,SAR-62645,Paula Delgado,0034622555513,28010,Clarete Cigales 2024,rosado,1,"22,25",N
+T309725,10/11/2025 19:12,SAR-79604,CARLOS DOMÍNGUEZ FERNÁNDEZ,0034645123866,28010,Txakoli 2024,blanco,3,"31,04",N
+T314003,17/10/2025 19:33,SAR-90056,Óscar Serrano Gutiérrez,637 443 511,28010,Txakoli 2024,blanco,2,"27,21",N
+T309261,21/03/2026 14:05,SAR-54765,Tomás Márquez,661.514.574,28003,Godello Valdeorras 2023,blanco,1,"13,72",S
+T315539,28/09/2026 20:33,SAR-94680,Gonzalo Cruz,652812887,28010,Ribera del Duero Crianza 2021,tinto,3,"50,51",N
+T313732,02/09/2026 16:25,SAR-12781,Alicia Iglesias Gil,632 113 294,28004,Bierzo Mencía 2022,tinto,6,"152,74",N
+T319181,20/10/2026 18:47,SAR-58316,Sergio Medina Pérez,+34 655 63 63 00,28036,Ribera del Duero Crianza 2021,tinto,1,"10,47",N
+T318802,08/04/2026 20:41,SAR-82587,Mario Méndez Torres,611838589,28003,Clarete Cigales 2024,rosado,2,"41,19",S
+T309834,14/09/2026 20:25,SAR-79604,Carlos Domínguez Fernández,645.123.866,28010,Albariño Rías Baixas 2024,blanco,6,"80,57",N
+T312819,13/05/2025 15:25,SAR-85280,Sergio Gil Prieto,694 748 851,28010,Pedro Ximénez,dulce,3,"41,84",N
+T304497,30/06/2025 14:12,SAR-68758,Lucía Márquez Cortés,654-705-985,28002,Champagne Brut (importación),espumoso,2,"53,41",N
+T300806,15/06/2026 18:18,SAR-11221,Begoña Torres Pérez,668840151,28020,Bierzo Mencía 2022,tinto,3,"135,75",S
+T309982,16/05/2024 16:41,SAR-26155,Cristina Hernández Delgado,697-496-464,28008,Champagne Brut (importación),espumoso,1,"25,10",S
+T306732,24/12/2025 20:00,SAR-56573,Elena Ramos,608 239 609,28003,Rioja Reserva 2019,tinto,2,"50,26",S
+T307713,27/01/2025 10:18,SAR-58813,Ignacio Morales,+34 622 34 63 66,28012,Clarete Cigales 2024,rosado,1,"41,81",S
+T317821,30/10/2023 19:00,SAR-37481,Raúl Gil Peña,697 721 245,,Godello Valdeorras 2023,blanco,6,"218,62",N
+T307785,15/04/2025 10:12,SAR-58813,Ignacio Morales,+34 622 34 63 66,,Rosado de Navarra 2024,rosado,1,"73,19",S
+T306580,29/01/2024 19:12,SAR-16847,Carlos Blanco León,0034619233782,28010,Txakoli 2024,blanco,1,"9,81",N
+T308786,08/10/2025 17:25,SAR-40988,Lucía Gómez Romero,636.413.499,28005,Champagne Brut (importación),espumoso,2,"57,79",N
+T309511,14/04/2025 14:52,SAR-50598,Julia Álvarez Muñoz,657 861 146,28036,Ribera del Duero Crianza 2021,tinto,1,"21,87",S
+T302415,24/05/2025 19:05,SAR-92930,Beatriz Guerrero Cruz,672.568.885,28010,Clarete Cigales 2024,rosado,1,"25,75",S
+T312421,24/05/2023 20:00,SAR-75948,Clara Morales,613.622.070,28015,Champagne Brut (importación),espumoso,6,"58,33",S
+T310997,06/06/2026 20:05,SAR-44447,Pilar Rodríguez,0034633014757,28008,Ribera del Duero Crianza 2021,tinto,1,"28,18",N
+T308656,17/07/2025 17:52,SAR-81245,Álvaro Navarro Guerrero,661-965-707,28008,Txakoli 2024,blanco,3,"55,11",N
+T314515,28/04/2026 11:33,SAR-98845,Manuel Castillo Vidal,,28015,Cava Brut Nature Reserva,espumoso,6,"378,13",S
+T317668,17/07/2026 20:12,SAR-53385,ELENA VIDAL SÁNCHEZ,698510777,28003,Amontillado VORS,generoso,1,"8,86",N
+T306693,02/07/2025 14:18,SAR-56573,Elena Ramos,0034608239609,28003,Garnacha de Madrid 2023,tinto,1,"27,36",S
+T312624,10/09/2025 13:05,SAR-56551,Álvaro Alonso,611-217-636,28004,Bierzo Mencía 2022,tinto,2,"50,27",N
+T311806,16/04/2025 11:12,SAR-26745,JORGE BLANCO,+34 602 99 26 10,28028,Pedro Ximénez,dulce,1,"12,86",S
+T316200,31/08/2026 11:33,SAR-12687,Marta Prieto Gil,0034620424740,28010,Txakoli 2024,blanco,3,"80,59",S
+T313256,15/04/2026 17:52,SAR-37275,Sergio Santos,657 256 746,28008,Rioja Reserva 2019,tinto,2,"19,87",S
+T308309,10/09/2026 10:52,SAR-60196,Noelia Sanz,654-861-471,28003,Garnacha de Madrid 2023,tinto,1,"22,03",S
+T311162,22/03/2024 14:52,SAR-13599,Carmen Vázquez,+34 673 27 06 08,28015,Manzanilla de Sanlúcar,generoso,3,"80,41",N
+T318762,22/09/2025 18:12,SAR-53534,Teresa Peña Garrido,658-047-639,28004,Toro Roble 2022,tinto,1,"48,73",N
+T311313,04/07/2026 12:18,SAR-80075,CLARA TORRES SÁNCHEZ,0034605057727,28003,Champagne Brut (importación),espumoso,3,"31,02",S
+T306833,16/03/2026 19:52,SAR-89810,Andrés Blanco,639.467.176,28004,Bierzo Mencía 2022,tinto,3,"57,03",S
+T317706,01/08/2026 16:18,SAR-53385,Elena Vidal Sánchez,0034698510777,28003,Fino de Jerez,generoso,1,"13,73",N
+T316921,17/04/2025 18:33,SAR-15224,Begoña Peña,680272825,28010,Verdejo Rueda 2024,blanco,2,"20,00",N
+T304705,11/04/2023 13:47,SAR-32915,Clara Lozano,628.736.808,,Bierzo Mencía 2022,tinto,1,"16,37",N
+T306211,19/06/2026 13:18,SAR-81264,Cristina Fernández,666370453,28015,Albariño Rías Baixas 2024,blanco,1,"12,78",S
+T306254,10/01/2025 18:47,SAR-74472,Lucía Pérez,+34 623 44 15 84,28002,Champagne Brut (importación),espumoso,6,"66,85",N
+T312302,04/08/2026 20:41,SAR-49037,Silvia Núñez Gil,687 262 249,28004,Garnacha de Madrid 2023,tinto,1,"15,05",S
+T308150,29/05/2026 16:12,SAR-35487,Alberto Gutiérrez,0034677828736,28003,Rioja Reserva 2019,tinto,2,"20,74",S
+T318376,17/02/2026 20:00,SAR-80079,Manuel Gil,+34 627 51 51 34,28005,Ribera del Duero Crianza 2021,tinto,3,"52,66",N
+T306199,18/04/2025 19:12,SAR-14250,RAQUEL DÍAZ GIL,+34 697 75 64 13,28004,Txakoli 2024,blanco,1,"24,97",N
+T300171,07/02/2025 19:41,SAR-78830,Marta Herrera,0034647545195,28003,Rioja Reserva 2019,tinto,3,"47,07",N
+T313886,01/01/2024 15:25,SAR-13984,Adrián González Díaz,+34 626 78 70 07,28010,Champagne Brut (importación),espumoso,2,"27,70",S
+T307477,17/04/2025 11:41,SAR-14606,Alberto López,0034693833655,28010,Godello Valdeorras 2023,blanco,1,"9,31",S
+T305674,28/05/2026 14:41,SAR-96672,Luis Ramos,0034664830393,,Txakoli 2024,blanco,1,"18,90",N
+T306965,03/05/2025 14:05,SAR-82648,Jaime Fernandez Cabrera,0034653850633,28039,Moscatel de Alejandría,dulce,1,"67,03",S
+T313554,12/09/2024 19:47,SAR-80783,Ignacio Vidal,655-531-622,28002,Garnacha de Madrid 2023,tinto,1,"17,19",N
+T313720,10/08/2026 10:05,SAR-12781,  Alicia  Iglesias  Gil ,632-113-294,28004,Ribera del Duero Crianza 2021,tinto,2,"37,20",N
+T301998,04/08/2025 14:05,SAR-10350,NURIA MUÑOZ NÚÑEZ,658-887-107,28010,Manzanilla de Sanlúcar,generoso,3,"30,48",N
+T309290,29/04/2026 16:33,SAR-54765,Tomás Márquez,0034661514574,28003,Manzanilla de Sanlúcar,generoso,1,"13,41",S
+T303109,01/04/2026 11:47,SAR-90146,Paula Morales Márquez,684-317-727,28015,Bierzo Mencía 2022,tinto,1,"26,33",S
+T308094,17/02/2025 12:41,SAR-18806,Víctor Guerrero,666.188.182,28015,Fino de Jerez,generoso,1,"10,78",S
+T320570,18/04/2023 13:46,,,,,Ribera del Duero Crianza 2021,tinto,2,"25,15",
+T316770,08/08/2025 20:52,SAR-97185,Victor Sanz Iglesias,623482791,28002,Verdejo Rueda 2024,blanco,1,"44,79",S
+T320710,04/11/2025 17:35,,,,,Bierzo Mencía 2022,tinto,2,"16,66",
+T315753,21/07/2025 15:52,,+34 646 61 56 30,,28015,Ribera del Duero Crianza 2021,tinto,2,"39,02",S
+T316012,06/03/2026 18:12,SAR-63451,Pablo Gómez Lozano,0034662823670,28003,Rioja Reserva 2019,tinto,6,"69,64",S
+T306875,09/04/2024 19:47,SAR-20472,Alvaro Munoz,663.066.562,28015,Verdejo Rueda 2024,blanco,3,"34,49",N
+T311674,24/02/2026 10:47,SAR-53963,Gonzalo Blanco,645 498 101,28010,Ribera del Duero Crianza 2021,tinto,6,"82,10",S
+T317249,25/12/2024 15:33,SAR-67385,Javier Ruiz,0034679934032,28010,Corpinnat Gran Reserva,espumoso,6,"68,37",N
+T303127,10/11/2026 20:33,SAR-90146,Paula Morales Márquez,684317727,,Priorat 2020,tinto,6,"107,30",S
+T311267,04/07/2026 19:12,SAR-80075,Clara Torres Sánchez,605-057-727,28003,Corpinnat Gran Reserva,espumoso,6,"82,35",S
+T307384,20/03/2025 11:52,SAR-73892,  Raquel  Molina  Delgado ,601349820,28036,Txakoli 2024,blanco,2,"17,55",S
+T306329,27/02/2023 17:33,SAR-96572,Sofía Ortiz Cortés,,,Godello Valdeorras 2023,blanco,6,"66,86",N
+T310196,25/01/2024 12:33,SAR-79407,Marta Ortiz Santos,672514538,28008,Corpinnat Gran Reserva,espumoso,2,"24,84",N
+T320850,18/11/2023 11:42,,,,,Pedro Ximénez,dulce,1,"9,07",
+T301854,09/07/2026 17:41,SAR-63656,Diego Prieto,637 448 196,28015,Clarete Cigales 2024,rosado,6,"76,68",N
+T300439,21/03/2024 12:12,SAR-80091,  Beatriz  González ,672.733.823,28008,Cava Brut Nature Reserva,espumoso,1,"8,70",N
+T300949,03/01/2026 19:25,SAR-27257,Rodrigo Gutiérrez,+34 680 16 68 68,28004,Bierzo Mencía 2022,tinto,3,"80,18",N
+T315970,27/02/2026 15:12,SAR-63451,Pablo Gómez Lozano,662823670,28003,Albariño Rías Baixas 2024,blanco,2,"21,09",S
+T307346,29/06/2024 17:47,SAR-73892,Raquel Molina Delgado,601.349.820,28036,Godello Valdeorras 2023,blanco,3,"41,50",S
+T313164,18/02/2026 12:12,SAR-42401,María Vidal Santos,678 337 695,,Rosado de Navarra 2024,rosado,3,"223,45",S
+T320600,24/03/2024 18:19,,,,,Rosado de Navarra 2024,rosado,1,"17,56",
+T314824,28/03/2025 16:12,SAR-68400,Adrián Iglesias Morales,683701044,28003,Txakoli 2024,blanco,1,"8,39",S
+T303929,03/02/2025 16:05,SAR-60883,Fernando Rubio Martínez,612-712-811,28015,Godello Valdeorras 2023,blanco,3,"46,99",N
+T320787,18/06/2025 16:05,,,,,Garnacha de Madrid 2023,tinto,1,"21,23",
+T312500,23/09/2025 16:47,SAR-31408,Inés Herrera,+34 620 19 21 82,28015,Corpinnat Gran Reserva,espumoso,1,"9,12",S
+T317548,09/11/2026 18:05,SAR-99120,MARIO HERNÁNDEZ BLANCO,661 813 763,28015,Toro Roble 2022,tinto,6,"95,58",N
+T309196,17/01/2026 15:18,SAR-54765,Tomás Márquez,661 514 574,28003,Fino de Jerez,generoso,3,"30,20",S
+T306682,04/07/2026 15:33,SAR-16847,Carlos Blanco León,+34 619 23 37 82,28010,Txakoli 2024,blanco,2,"25,74",N
+T301891,06/09/2024 10:18,SAR-30715,Iván Molina Cano,699-282-844,28008,Toro Roble 2022,tinto,1,"10,62",S
+T303823,09/02/2026 11:25,SAR-43040,Raquel Núñez,661759901,28003,Ribera del Duero Crianza 2021,tinto,2,"16,27",N
+T309798,11/04/2026 17:12,SAR-79604,Carlos Domínguez Fernández,0034645123866,28010,Rosado de Navarra 2024,rosado,1,"8,78",N
+T313809,11/03/2026 20:25,SAR-39166,Paula Martínez Ruiz,,28015,Albariño Rías Baixas 2024,blanco,1,"42,62",S
+T318978,16/10/2026 18:47,SAR-45540,Clara Gutiérrez Castillo,680 508 483,28005,Rioja Reserva 2019,tinto,2,"80,28",S
+T312489,26/10/2026 11:52,SAR-45844,Silvia Romero Prieto,687.313.490,28008,Garnacha de Madrid 2023,tinto,1,"12,12",N
+T305981,27/07/2026 20:00,SAR-30614,Tomás Castro Marín,,28010,Champagne Brut (importación),espumoso,1,"12,32",S
+T302871,04/11/2025 12:41,SAR-32168,Tomás Cortés Lozano,654-576-048,28015,Godello Valdeorras 2023,blanco,6,"100,36",N
+T317649,14/07/2026 16:18,SAR-53385,Elena Vidal Sánchez,698510777,28003,Manzanilla de Sanlúcar,generoso,6,"58,05",N
+T310921,19/04/2025 11:47,SAR-59042,Alberto Núñez Hernández,678307534,28010,Amontillado VORS,generoso,3,"47,58",S
+T320840,25/01/2023 18:58,,,,,Cava Brut Nature Reserva,espumoso,1,"8,90",
+T300263,12/04/2025 15:18,SAR-23209,Daniel Navarro Cruz,+34 619 82 97 05,28003,Albariño Rías Baixas 2024,blanco,2,"17,96",S
+T316989,03/11/2025 13:05,SAR-71418,  Tomás  Rubio ,610 632 914,28003,Ribera del Duero Crianza 2021,tinto,2,"18,65",S
+T320373,10/06/2023 17:38,,,,,Cava Brut Nature Reserva,espumoso,2,"24,69",
+T313499,26/08/2024 15:47,SAR-80783,Ignacio Vidal,655-531-622,28002,Corpinnat Gran Reserva,espumoso,2,"52,97",N
+T308715,17/11/2025 20:12,SAR-81245,Álvaro Navarro Guerrero,+34 661 96 57 07,28008,Albariño Rías Baixas 2024,blanco,1,"22,25",N
+T310044,27/02/2025 17:05,SAR-26155,Cristina Hernández Delgado,697.496.464,28008,Corpinnat Gran Reserva,espumoso,1,"22,59",S
+T304456,09/12/2024 19:52,SAR-68758,Lucía Márquez Cortés,654.705.985,28002,Ribera del Duero Crianza 2021,tinto,2,"37,79",N
+T312354,09/09/2026 18:00,SAR-49037,Silvia Nunez Gil,687-262-249,28004,Priorat 2020,tinto,2,"49,65",S
+T307306,09/07/2025 16:12,SAR-16917,Silvia Cruz Díaz,641746418,28045,Rioja Reserva 2019,tinto,6,"154,81",N
+T320872,22/08/2026 15:19,,,,,Bierzo Mencía 2022,tinto,1,"17,55",
+T312758,07/05/2025 19:05,SAR-85280,Sergio Gil Prieto,+34 694 74 88 51,,Albariño Rías Baixas 2024,blanco,2,"24,32",N
+T305408,12/01/2026 13:25,SAR-20775,Irene Sanz,602 297 898,28015,Champagne Brut (importación),espumoso,6,"141,84",N
+T304676,30/09/2026 13:12,SAR-68758,Lucía Márquez Cortés,654-705-985,28002,Toro Roble 2022,tinto,1,"24,30",N
+T308991,06/08/2025 11:18,SAR-20051,Inés León,0034621780473,28010,Priorat 2020,tinto,3,"39,31",N
+T314532,16/12/2024 12:25,SAR-34781,Diego Torres Rubio,0034630292203,28008,Ribera del Duero Crianza 2021,tinto,2,"24,54",S
+T316419,04/03/2025 14:00,SAR-19663,Íñigo Muñoz,694-025-806,28020,Verdejo Rueda 2024,blanco,3,"60,07",N
+T312526,01/04/2026 14:25,SAR-31408,Ines Herrera,0034620192182,28015,Rioja Reserva 2019,tinto,1,"10,86",S
+T320177,12/02/2025 12:28,,,,,Bierzo Mencía 2022,tinto,1,"9,01",
+T313776,11/03/2026 16:05,SAR-39166,Paula Martínez Ruiz,602.522.049,28015,Godello Valdeorras 2023,blanco,6,"234,67",S
+T318390,31/03/2026 15:25,SAR-80079,Manuel Gil,627.515.134,28005,Bierzo Mencía 2022,tinto,1,"27,24",N
+T305125,26/03/2025 13:52,SAR-22302,Silvia Martínez Ruiz,0034687313446,28036,Toro Roble 2022,tinto,1,"23,17",N
+T308104,17/02/2025 14:33,SAR-18806,Víctor Guerrero,666188182,,Verdejo Rueda 2024,blanco,1,"9,95",S
+T304292,19/08/2026 14:12,SAR-69974,Clara Vidal Ramos,,28008,Clarete Cigales 2024,rosado,1,"13,39",N
+T319247,25/03/2025 20:00,SAR-83658,Óscar González Márquez,0034611173029,28014,Champagne Brut (importación),espumoso,2,"17,26",S
+T304571,13/04/2026 17:18,SAR-68758,LUCÍA MÁRQUEZ CORTÉS,,28002,Godello Valdeorras 2023,blanco,2,"37,86",N
+T302563,18/03/2025 14:25,SAR-66929,Álvaro Muñoz Ruiz,+34 613 20 53 81,28036,Bierzo Mencía 2022,tinto,6,"171,43",N
+T319943,25/12/2025 16:18,SAR-75765,Diego Pérez Blanco,+34 609 46 99 89,28014,Manzanilla de Sanlúcar,generoso,3,"36,99",N
+T300422,30/09/2023 18:33,SAR-80091,Beatriz González,672 733 823,28008,Cava Brut Nature Reserva,espumoso,2,"22,56",N
+T310892,16/04/2025 11:18,SAR-59042,Alberto Núñez Hernández,0034678307534,28010,Cava Brut Nature Reserva,espumoso,1,"15,93",S
+T310496,27/09/2025 15:18,SAR-56983,Inés Lozano Santos,619.322.738,28015,Cava Brut Nature Reserva,espumoso,2,"55,07",S
+T317223,24/10/2024 10:52,SAR-67385,Javier Ruiz,679934032,28010,Rosado de Navarra 2024,rosado,6,"61,98",N
+T317974,12/02/2026 18:25,SAR-37481,Raúl Gil Peña,697.721.245,,Godello Valdeorras 2023,blanco,1,"37,35",N
+T311063,12/01/2026 19:00,SAR-29854,Raúl Ramírez Gallego,0034600328996,28028,Clarete Cigales 2024,rosado,2,"16,04",N
+T310626,13/02/2024 18:12,SAR-40225,Pablo Gallego Vázquez,644 544 492,28008,Pedro Ximénez,dulce,2,"24,48",N
+T318884,01/07/2026 10:00,SAR-82587,Mario Méndez Torres,0034611838589,28003,Clarete Cigales 2024,rosado,1,"17,80",S
+T312925,03/06/2024 13:33,SAR-53654,MARÍA CASTRO IGLESIAS,670828592,28002,Rosado de Navarra 2024,rosado,1,"8,95",S
+T302541,18/02/2025 18:25,SAR-66929,ÁLVARO MUÑOZ RUIZ,613.205.381,28036,Bierzo Mencía 2022,tinto,2,"55,92",N
+T301915,08/06/2024 10:52,SAR-10350,  Nuria  Muñoz  Núñez ,658 887 107,28010,Amontillado VORS,generoso,1,"8,64",N
+T311938,15/04/2025 10:12,SAR-61239,Adrián Rodríguez Medina,640.016.935,28014,Bierzo Mencía 2022,tinto,1,"21,87",S
+T313903,11/04/2026 18:52,SAR-93823,Raúl Peña,+34 656 18 16 85,28008,Garnacha de Madrid 2023,tinto,6,"156,52",N
+T301300,10/03/2026 11:18,SAR-27539,Pilar Santos Iglesias,640.531.478,28039,Corpinnat Gran Reserva,espumoso,1,"70,50",N
+T314799,27/03/2025 11:33,SAR-68400,Adrián Iglesias Morales,+34 683 70 10 44,28003,Godello Valdeorras 2023,blanco,6,"79,01",S
+T305634,21/04/2026 14:00,SAR-96672,Luis Ramos,664 830 393,28008,Bierzo Mencía 2022,tinto,6,"132,73",N
+T320862,01/07/2026 14:10,,,,,Garnacha de Madrid 2023,tinto,1,"13,90",
+T301455,20/06/2026 15:33,SAR-11594,Carlos Gil Medina,663-829-132,28010,Champagne Brut (importación),espumoso,6,"72,03",N
+T315922,12/02/2026 13:18,SAR-63451,Pablo Gómez Lozano,0034662823670,28003,Toro Roble 2022,tinto,6,"64,35",S
+T315123,19/09/2024 16:00,SAR-85864,Cristina Rodríguez Rubio,650491414,28004,Rosado de Navarra 2024,rosado,1,"18,85",S
+T315405,27/10/2025 15:18,SAR-77881,Carmen Ramos Ortega,611 724 147,28010,Godello Valdeorras 2023,blanco,1,"12,38",S
+T313755,26/09/2026 14:12,SAR-12781,Alicia Iglesias Gil,,28004,Rioja Reserva 2019,tinto,2,"53,13",N
+T310514,06/12/2025 17:47,SAR-56983,Inés Lozano Santos,+34 619 32 27 38,28015,Cava Brut Nature Reserva,espumoso,1,"21,78",S
+T314115,26/10/2024 17:05,SAR-54229,Ines Sanchez Herrera,692.683.467,28039,Pedro Ximénez,dulce,6,"64,68",S
+T304841,03/04/2023 13:18,SAR-85857,Ana Iglesias,+34 644 91 46 62,28015,Cava Brut Nature Reserva,espumoso,3,"28,35",N
+T307736,31/03/2025 11:52,SAR-58813,Ignacio Morales,622-346-366,28012,Bierzo Mencía 2022,tinto,2,"115,31",S
+T302819,03/06/2026 20:05,SAR-14967,David Jiménez,,28012,Clarete Cigales 2024,rosado,1,"13,75",S
+T320258,20/02/2025 20:33,,,,,Bierzo Mencía 2022,tinto,1,"15,74",
+T306061,06/07/2024 16:05,SAR-94826,Miguel Márquez Jiménez,635706345,28010,Priorat 2020,tinto,1,"21,16",S
+T315883,10/10/2026 19:52,SAR-13101,ÓSCAR CRUZ CASTILLO,678-060-744,28039,Priorat 2020,tinto,2,"40,16",N
+T313725,17/08/2026 20:52,SAR-12781,ALICIA IGLESIAS GIL,632-113-294,28004,Garnacha de Madrid 2023,tinto,3,"72,89",N
+T305102,19/03/2025 16:00,SAR-22302,Silvia Martínez Ruiz,687313446,28036,Garnacha de Madrid 2023,tinto,3,"71,98",N
+T320276,05/12/2024 16:00,,,,,Ribera del Duero Crianza 2021,tinto,1,"14,24",
+T315601,14/02/2023 16:12,SAR-34761,Ainhoa Romero Rodríguez,607495159,28010,Txakoli 2024,blanco,2,"26,08",S
+T320233,17/02/2024 11:26,,,,,Champagne Brut (importación),espumoso,1,"13,81",
+T318247,17/12/2025 14:41,SAR-80079,Manuel Gil,627-515-134,28005,Bierzo Mencía 2022,tinto,1,"22,74",N
+T300926,03/01/2026 16:41,SAR-27257,Rodrigo Gutiérrez,+34 680 16 68 68,28004,Garnacha de Madrid 2023,tinto,1,"21,14",N
+T319048,29/10/2025 18:12,SAR-22925,Ana Hernández Pérez,+34 652 05 40 73,28004,Toro Roble 2022,tinto,3,"40,08",S
+T314665,19/02/2025 14:47,SAR-34781,Diego Torres Rubio,630292203,28008,Priorat 2020,tinto,3,"25,97",S
+T310400,06/08/2024 16:05,SAR-56983,Inés Lozano Santos,619322738,28015,Albariño Rías Baixas 2024,blanco,6,"104,89",S
+T302587,28/03/2025 19:05,SAR-66929,Álvaro Muñoz Ruiz,0034613205381,28036,Garnacha de Madrid 2023,tinto,2,"34,65",N
+T314856,31/03/2025 13:25,SAR-68400,Adrián Iglesias Morales,683 701 044,28003,Godello Valdeorras 2023,blanco,3,"41,90",S
+T315800,18/02/2026 14:52,SAR-13101,Oscar Cruz Castillo,678.060.744,28039,Godello Valdeorras 2023,blanco,3,"46,17",N
+T317511,03/03/2023 14:12,SAR-46437,Tomás Moreno,645 380 989,28008,Rioja Reserva 2019,tinto,2,"24,66",N
+T316822,27/03/2024 11:00,SAR-38174,Víctor Lozano,615-740-235,28003,Champagne Brut (importación),espumoso,1,"71,25",S
+T317404,03/03/2023 18:00,SAR-46437,Tomás Moreno,0034645380989,28008,Godello Valdeorras 2023,blanco,2,"18,38",N
+T304875,22/05/2023 16:12,SAR-85857,Ana Iglesias,644914662,,Priorat 2020,tinto,2,"19,46",N
+T314771,18/01/2025 18:47,SAR-68400,Adrián Iglesias Morales,+34 683 70 10 44,28003,Champagne Brut (importación),espumoso,2,"16,79",S
+T309919,17/02/2024 15:41,SAR-26155,Cristina Hernandez Delgado,0034697496464,28008,Cava Brut Nature Reserva,espumoso,1,"15,92",S
+T308213,19/02/2025 11:41,SAR-86268,Daniel Gallego Gómez,649 506 463,28008,Godello Valdeorras 2023,blanco,1,"24,91",S
+T306916,13/07/2026 15:25,SAR-20472,Álvaro Muñoz,+34 663 06 65,28015,Txakoli 2024,blanco,1,"10,82",N
+T310627,22/02/2024 16:25,SAR-40225,Pablo Gallego Vázquez,+34 644 54 44 92,28008,Toro Roble 2022,tinto,1,"10,03",N
+T306122,11/03/2025 16:00,SAR-94826,Miguel Márquez Jiménez,635.706.345,28010,Godello Valdeorras 2023,blanco,1,"21,00",S
+T304129,18/08/2023 17:33,SAR-24080,Jaime Gutiérrez Guerrero,693-960-487,28020,Txakoli 2024,blanco,1,"32,61",S
+T301243,02/09/2025 17:47,SAR-43769,Mario Delgado Ortega,654.920.539,28010,Verdejo Rueda 2024,blanco,1,"26,67",N
+T300909,29/12/2025 15:47,SAR-27257,Rodrigo Gutierrez,680 166 868,28004,Toro Roble 2022,tinto,2,"41,91",N
+T309199,24/01/2026 19:33,SAR-54765,Tomás Márquez,661-514-574,28003,Amontillado VORS,generoso,1,"13,68",S
+T309073,23/06/2026 18:25,SAR-41419,Íñigo Delgado Vidal,638-251-059,28003,Clarete Cigales 2024,rosado,2,"25,92",N
+T302154,27/05/2025 14:52,SAR-39690,Raúl Castillo Cruz,,28045,Manzanilla de Sanlúcar,generoso,1,"26,85",S
+T314926,31/07/2025 15:05,SAR-71766,Teresa Ruiz Serrano,602 040 710,28020,Albariño Rías Baixas 2024,blanco,6,"127,26",S
+T304535,15/09/2025 11:05,SAR-68758,Lucía Márquez Cortés,654705985,28002,Priorat 2020,tinto,2,"54,48",N
+T302227,21/07/2025 10:47,SAR-39690,Raúl Castillo Cruz,+34 686 54 82 36,28045,Pedro Ximénez,dulce,2,"38,20",S
+T308127,14/08/2024 15:18,SAR-80055,  Elena  Vázquez  Santos ,601471385,28039,Toro Roble 2022,tinto,1,"16,74",N
+T309431,04/03/2024 10:47,SAR-50598,Julia Álvarez Muñoz,0034657861146,28036,Ribera del Duero Crianza 2021,tinto,3,"52,11",S
+T314958,15/10/2025 13:25,SAR-93598,María Ramos Hernández,641-725-043,28003,Bierzo Mencía 2022,tinto,2,"45,13",N
+T307179,11/05/2026 20:41,SAR-85107,Beatriz Blanco Suárez,+34 607 36 01 64,28004,Rosado de Navarra 2024,rosado,1,"13,18",S
+T308417,25/01/2024 19:05,SAR-60403,Íñigo Delgado Ortega,613.014.518,28004,Ribera del Duero Crianza 2021,tinto,6,"97,15",S
+T306760,10/04/2025 20:18,SAR-15364,David Lopez,0034610003495,28004,Godello Valdeorras 2023,blanco,3,"68,05",N
+T304757,23/06/2025 13:33,SAR-97464,Marta Castillo,606 297 177,28003,Cava Brut Nature Reserva,espumoso,1,"11,58",S
+T309841,31/02/2025 19:33,SAR-40114,Beatriz Vidal,673.875.638,28003,Amontillado VORS,generoso,2,"51,95",S
+T307250,14/10/2025 19:33,SAR-45322,Paula Domínguez Gil,,28003,Garnacha de Madrid 2023,tinto,2,"51,74",N
+T303414,26/08/2024 18:00,SAR-40904,Ana Cano González,+34 604 55 47 88,28008,Moscatel de Alejandría,dulce,2,"23,75",S
+T319602,13/04/2026 14:52,SAR-80173,Alberto Muñoz,,28003,Priorat 2020,tinto,1,"23,27",N
+T311111,12/01/2026 12:33,SAR-29854,Raúl Ramírez Gallego,600328996,28028,Toro Roble 2022,tinto,1,"8,54",N
+T311276,04/07/2026 11:00,SAR-80075,Clara Torres Sánchez,605-057-727,28003,Clarete Cigales 2024,rosado,1,"11,66",S
+T301115,27/01/2025 15:33,SAR-43769,Mario Delgado Ortega,654.920.539,28010,Txakoli 2024,blanco,6,"116,88",N
+T310228,29/11/2024 16:05,SAR-79407,Marta Ortiz Santos,672514538,28008,Cava Brut Nature Reserva,espumoso,1,"8,33",N
+T307930,16/12/2024 14:41,SAR-13307,Laura Hernandez,0034606263811,28010,Rioja Reserva 2019,tinto,1,"19,22",S
+T320336,14/02/2023 20:48,,,,,Rioja Reserva 2019,tinto,1,"17,76",
+T309684,23/09/2025 18:52,SAR-79604,Carlos Dominguez Fernandez,0034645123866,28010,Verdejo Rueda 2024,blanco,1,"10,59",N
+T308589,05/06/2025 10:25,SAR-60403,ÍÑIGO DELGADO ORTEGA,613 014 518,,Priorat 2020,tinto,1,"19,29",S
+T300987,29/10/2025 11:25,SAR-81128,DIEGO TORRES FERNÁNDEZ,688.364.771,28010,Verdejo Rueda 2024,blanco,1,"24,82",N
+T318309,30/01/2026 14:47,SAR-80079,Manuel Gil,0034627515134,28005,Bierzo Mencía 2022,tinto,1,"24,17",N
+T312844,12/02/2024 20:00,SAR-53654,María Castro Iglesias,670-828-592,28002,Corpinnat Gran Reserva,espumoso,1,"13,49",S
+T301736,09/07/2026 16:18,SAR-63656,Diego Prieto,637448196,28015,Clarete Cigales 2024,rosado,2,"18,07",N
+T308143,31/03/2026 13:12,SAR-35487,Alberto Gutiérrez,,28003,Priorat 2020,tinto,1,"11,22",S
+T309129,10/08/2026 19:47,SAR-41419,Íñigo Delgado Vidal,638-251-059,28003,Rosado de Navarra 2024,rosado,1,"13,39",N
+T313493,19/08/2024 13:00,SAR-80783,Ignacio Vidal,+34 655 53 16 22,28002,Rioja Reserva 2019,tinto,1,"21,51",N
+T302082,30/03/2026 12:33,SAR-10350,Nuria Muñoz Núñez,+34 658 88 71 07,28010,Amontillado VORS,generoso,1,"10,05",N
+T310647,22/05/2024 12:47,SAR-40225,Pablo Gallego Vázquez,644-544-4,28008,Moscatel de Alejandría,dulce,1,"13,58",N
+T301697,09/07/2026 19:25,SAR-63656,Diego Prieto,637 448 196,28015,Clarete Cigales 2024,rosado,6,"66,31",N
+T316807,15/04/2023 20:12,SAR-38174,Víctor Lozano,615 740 235,28003,Priorat 2020,tinto,1,"34,14",S
+T311097,12/01/2026 19:12,SAR-29854,Raúl Ramírez Gallego,0034600328996,28028,Cava Brut Nature Reserva,espumoso,1,"8,01",N
+T320270,04/06/2023 20:16,,,,,Rosado de Navarra 2024,rosado,2,"28,61",
+T317330,03/03/2023 11:33,SAR-46437,TOMÁS MORENO,+34 645 38 09 89,28008,Godello Valdeorras 2023,blanco,2,"25,74",N
+T306020,06/08/2026 11:05,SAR-30614,Tomas Castro Marin,654 891 391,28010,Champagne Brut (importación),espumoso,2,"20,16",S
+T309164,08/10/2026 18:05,SAR-41419,Íñigo Delgado Vidal,0034638251059,28003,Champagne Brut (importación),espumoso,1,"10,83",N
+T314125,17/12/2024 18:00,SAR-54229,Inés Sánchez Herrera,692.683.467,28039,Txakoli 2024,blanco,3,"40,98",S
+T300712,27/06/2025 16:00,SAR-19632,Noelia Medina,679 528 874,28002,Corpinnat Gran Reserva,espumoso,2,"16,21",S
+T307061,17/08/2026 17:41,SAR-82648,Jaime Fernández Cabrera,0034653850633,,Verdejo Rueda 2024,blanco,6,"281,51",S
+T302569,24/03/2025 10:05,SAR-66929,Álvaro Muñoz Ruiz,613 205 381,28036,Toro Roble 2022,tinto,6,"128,51",N
+T313576,13/01/2025 12:52,SAR-84300,Inigo Gonzalez Iglesias,+34 623 09 33 52,28005,Verdejo Rueda 2024,blanco,1,"22,76",N
+T308249,25/04/2025 13:18,SAR-86268,Daniel Gallego Gómez,649506463,28008,Toro Roble 2022,tinto,6,"157,52",S
+T312748,18/04/2025 12:47,SAR-85280,Sergio Gil Prieto,694 748 851,28010,Albariño Rías Baixas 2024,blanco,2,"19,37",N
+T320800,20/05/2023 10:53,,,,,Rioja Reserva 2019,tinto,1,"15,36",
+T317166,07/04/2026 20:33,SAR-71418,TOMÁS RUBIO,610632914,,Rioja Reserva 2019,tinto,2,"21,93",S
+T304099,03/08/2023 16:41,SAR-24080,Jaime Gutiérrez Guerrero,693 960 487,,Rioja Reserva 2019,tinto,1,"53,90",S
+T319490,31/12/2025 17:00,SAR-80173,Alberto Muñoz,674-232-791,,Ribera del Duero Crianza 2021,tinto,2,"38,56",N
+T315203,14/09/2026 16:05,SAR-85760,Sofia Diaz,678.297.307,28003,Rioja Reserva 2019,tinto,1,"69,57",S
+T305540,14/03/2025 17:41,SAR-98074,Beatriz Sánchez,649 431 980,28020,Pedro Ximénez,dulce,1,"24,70",N
+T307286,22/03/2025 10:05,SAR-16917,SILVIA CRUZ DÍAZ,641 746 418,28045,Garnacha de Madrid 2023,tinto,6,"142,72",N
+T320706,03/10/2026 17:35,,,,,Corpinnat Gran Reserva,espumoso,2,"36,18",
+T300627,12/06/2025 20:25,SAR-19632,Noelia Medina,679 528 874,28002,Corpinnat Gran Reserva,espumoso,3,"35,85",S
+T306097,09/11/2024 18:33,SAR-94826,Miguel Márquez Jiménez,635706345,28010,Garnacha de Madrid 2023,tinto,6,"101,78",S
+T316467,18/04/2025 18:18,SAR-19663,Íñigo Muñoz,694 025 806,28020,Verdejo Rueda 2024,blanco,2,"47,70",N
+T308441,13/03/2024 18:05,SAR-60403,Íñigo Delgado Ortega,613014518,28004,Toro Roble 2022,tinto,3,"61,91",S
+T306530,29/07/2026 19:05,SAR-87146,Pilar Díaz Núñez,692 556 142,28008,Txakoli 2024,blanco,1,"12,88",S
+T301244,30/10/2025 15:18,SAR-43769,Mario Delgado Ortega,654920539,28010,Rioja Reserva 2019,tinto,1,"18,04",N
+T300278,14/05/2025 20:12,SAR-23209,Daniel Navarro Cruz,+34 619 82 97 05,28003,Corpinnat Gran Reserva,espumoso,3,"26,43",S
+T302325,11/08/2025 14:12,SAR-39690,Raúl Castillo Cruz,686-548-236,28045,Moscatel de Alejandría,dulce,2,"51,63",S
+T305880,26/09/2026 16:00,SAR-13967,Noelia Serrano Romero,667.359.961,28003,Clarete Cigales 2024,rosado,1,"74,87",S
+T306879,14/11/2025 19:12,SAR-20472,Álvaro Muñoz,0034663066562,28015,Verdejo Rueda 2024,blanco,1,"11,93",N
+T302051,30/10/2025 14:12,SAR-10350,Nuria Munoz Nunez,,28010,Manzanilla de Sanlúcar,generoso,1,"9,86",N
+T301575,20/04/2026 19:18,SAR-41010,Elena Rubio Muñoz,631.843.509,28015,Garnacha de Madrid 2023,tinto,3,"158,09",N
+T313046,07/04/2025 19:52,SAR-90971,Pablo Moreno Castillo,674.350.354,28015,Txakoli 2024,blanco,2,"19,18",N
+T313600,12/05/2025 10:25,SAR-84300,Íñigo González Iglesias,623-093-352,28005,Txakoli 2024,blanco,3,"56,80",N
+T302678,01/04/2025 12:47,SAR-14967,David Jimenez,699 212 766,,Rosado de Navarra 2024,rosado,2,"24,45",S
+T320668,02/06/2026 10:55,,,,,Txakoli 2024,blanco,1,"18,77",
+T318861,18/06/2026 19:25,SAR-82587,Mario Méndez Torres,611 838 589,28003,Clarete Cigales 2024,rosado,6,"156,57",S
+T303472,12/10/2026 18:47,SAR-87977,Javier Delgado Alonso,665 898 477,28028,Txakoli 2024,blanco,6,"90,55",N
+T314913,09/08/2025 20:47,SAR-68400,Adrián Iglesias Morales,683 701 044,28003,Txakoli 2024,blanco,2,"26,60",S
+T302127,18/05/2026 11:41,SAR-10350,Nuria Munoz Nunez,+34 658 88 71 07,28010,Garnacha de Madrid 2023,tinto,3,"38,91",N
+T312710,16/04/2025 18:12,SAR-85280,Sergio Gil Prieto,694.748.851,28010,Albariño Rías Baixas 2024,blanco,2,"27,72",N
+T319277,08/09/2023 11:41,SAR-85987,Jorge Sanz Serrano,+34 651 74 10 08,28015,Verdejo Rueda 2024,blanco,1,"24,14",N
+T314715,03/09/2024 20:33,SAR-68400,ADRIÁN IGLESIAS MORALES,,28003,Godello Valdeorras 2023,blanco,3,"27,94",S
+T303890,11/11/2024 20:47,SAR-60883,Fernando Rubio Martínez,+34 612 71 28 11,28015,Clarete Cigales 2024,rosado,1,"24,17",N
+T318913,07/09/2026 12:47,SAR-82587,Mario Méndez Torres,611.838.589,28003,Ribera del Duero Crianza 2021,tinto,2,"32,35",S
+T315328,07/11/2026 19:52,SAR-95164,IGNACIO NAVARRO ALONSO,608.734.745,28004,Verdejo Rueda 2024,blanco,6,"50,03",S
+T310708,17/03/2026 11:52,SAR-64056,Alicia Castillo,617.308.110,28006,Rosado de Navarra 2024,rosado,1,"23,04",N
+T312565,03/04/2026 20:33,SAR-33539,Marta Fernández Moreno,630.767.319,28010,Verdejo Rueda 2024,blanco,1,"25,29",N
+T314345,10/11/2025 11:25,SAR-25786,Miguel Peña Gómez,0034639644103,28002,Ribera del Duero Crianza 2021,tinto,6,"168,45",N
+T301432,10/06/2026 18:33,SAR-11594,Carlos Gil Medina,663 829 132,28010,Cava Brut Nature Reserva,espumoso,2,"27,32",N
+T315636,17/04/2024 19:47,SAR-34761,Ainhoa Romero Rodríguez,0034607495159,28010,Ribera del Duero Crianza 2021,tinto,6,"81,64",S
+T319364,31/08/2026 18:33,SAR-82578,Gonzalo Calvo Guerrero,+34 605 21 49 20,28003,Garnacha de Madrid 2023,tinto,2,"139,53",N
+T310146,09/02/2026 12:00,SAR-26155,Cristina Hernández Delgado,697-496-464,28008,Champagne Brut (importación),espumoso,2,"55,95",S
+T316516,26/06/2025 18:05,SAR-19663,Íñigo Muñoz,694025806,28020,Albariño Rías Baixas 2024,blanco,6,"132,18",N
+T301932,31/08/2024 17:18,SAR-10350,Nuria Munoz Nunez,658887107,28010,Manzanilla de Sanlúcar,generoso,6,"71,95",N
+T308728,01/12/2025 11:25,SAR-81245,Álvaro Navarro Guerrero,661 965 707,28008,Amontillado VORS,generoso,3,"52,77",N
+T315528,11/07/2026 17:33,SAR-94680,652 812 887,,28010,Pedro Ximénez,dulce,1,"21,02",N
+T313457,26/09/2025 19:25,SAR-11757,Raúl Santos Jiménez,+34 628 04 37 73,28008,Cava Brut Nature Reserva,espumoso,6,"73,36",S
+T305729,11/07/2026 16:00,SAR-96672,Luis Ramos,0034664830393,28008,Ribera del Duero Crianza 2021,tinto,6,"114,44",N
+T309334,05/06/2026 11:41,SAR-54765,Tomás Márquez,+34 661 51 45 74,28003,Fino de Jerez,generoso,1,"13,14",S
+T314688,21/02/2025 10:47,SAR-34781,Diego Torres Rubio,630.292.203,28008,Rioja Reserva 2019,tinto,1,"12,84",S
+T310026,25/11/2024 16:00,SAR-26155,Cristina Hernandez Delgado,0034697496464,28008,Corpinnat Gran Reserva,espumoso,1,"27,36",S
+T314065,27/10/2025 18:33,SAR-72900,Javier Moreno Ramirez,0034666071197,28003,Amontillado VORS,generoso,2,"24,99",N
+T310865,24/02/2025 19:33,SAR-59042,ALBERTO NÚÑEZ HERNÁNDEZ,0034678307534,28010,Manzanilla de Sanlúcar,generoso,1,"22,84",S
+T301608,09/07/2026 13:12,SAR-63656,Diego Prieto,+34 637 44 81 96,28015,Corpinnat Gran Reserva,espumoso,1,"10,66",N
+T313916,26/09/2023 11:41,SAR-90056,Óscar Serrano Gutiérrez,,28010,Godello Valdeorras 2023,blanco,1,"12,23",N
+T312793,08/05/2025 11:47,SAR-85280,Sergio Gil Prieto,694748851,28010,Amontillado VORS,generoso,1,"10,55",N
+T308281,02/05/2025 13:41,SAR-86268,Daniel Gallego Gómez,649506463,28008,Godello Valdeorras 2023,blanco,1,"24,95",S
+T307618,10/04/2025 20:25,SAR-87746,Paula Méndez Rodríguez,621-957-523,28003,Toro Roble 2022,tinto,6,"96,19",S
+T315036,27/03/2025 18:12,SAR-40180,Miguel Prieto Ortiz,607 985 942,28010,Albariño Rías Baixas 2024,blanco,1,"19,63",N
+T310346,22/02/2024 11:25,SAR-56983,Inés Lozano Santos,619 322 738,,Rioja Reserva 2019,tinto,1,"15,22",S
+T309841,31/02/2025 19:33,SAR-40114,Beatriz Vidal,673.875.638,28003,Amontillado VORS,generoso,2,"51,95",S
+T310810,13/06/2025 18:33,SAR-12927,BEGOÑA CABRERA MARTÍNEZ,0034697771973,28036,Amontillado VORS,generoso,2,"40,50",N
+T305548,09/11/2026 11:33,SAR-63411,Sergio Navarro Morales,,28015,Cava Brut Nature Reserva,espumoso,1,"12,70",N
+T302937,02/02/2026 20:18,SAR-32168,Tomás Cortés Lozano,654.576.048,28015,Ribera del Duero Crianza 2021,tinto,2,"44,23",N
+T313442,16/09/2025 10:18,SAR-11757,Raúl Santos Jiménez,628-043-773,28008,Corpinnat Gran Reserva,espumoso,1,"13,25",S
+T316551,27/09/2025 16:00,SAR-19663,ÍÑIGO MUÑOZ,694 025 806,28020,Godello Valdeorras 2023,blanco,6,"165,55",N
+T313629,20/03/2026 18:12,SAR-15352,Manuel Delgado Serrano,603.593.872,28015,Verdejo Rueda 2024,blanco,6,"55,85",N
+T318707,06/05/2025 19:25,SAR-53534,Teresa Peña Garrido,,28004,Cava Brut Nature Reserva,espumoso,2,"123,95",N
+T314085,27/07/2024 19:12,SAR-54229,Inés Sánchez Herrera,692-683-467,28039,Txakoli 2024,blanco,1,"11,87",S
+T318272,18/12/2025 18:41,SAR-80079,Manuel Gil,627515134,28005,Ribera del Duero Crianza 2021,tinto,2,"55,04",N
+T305680,05/06/2026 11:05,SAR-96672,Luis Ramos,,28008,Godello Valdeorras 2023,blanco,1,"27,12",N
+T315716,30/07/2026 19:00,SAR-84303,Carmen Navarro Sanz,676.740.111,28014,Toro Roble 2022,tinto,2,"18,70",N
+T316234,28/08/2024 13:33,SAR-69506,Rubén Castillo Martínez,0034691946891,28003,Rosado de Navarra 2024,rosado,1,"13,70",S
+T308024,07/04/2026 18:41,SAR-20370,Beatriz Hernández Gil,660.130.526,28015,Rioja Reserva 2019,tinto,1,"28,29",N
+T301037,10/12/2025 16:05,SAR-81128,Diego Torres Fernández,688364771,28010,Cava Brut Nature Reserva,espumoso,1,"27,55",N
+T314946,23/06/2025 15:47,SAR-93598,María Ramos Hernández,,28003,Ribera del Duero Crianza 2021,tinto,2,"51,25",N
+T315228,19/09/2026 20:00,SAR-85760,Sofia Diaz,0034678297307,28003,Ribera del Duero Crianza 2021,tinto,1,"31,83",S
+T305064,04/08/2026 12:47,SAR-85857,Ana Iglesias,644914662,28015,Priorat 2020,tinto,2,"16,36",N
+T305285,26/01/2026 13:52,SAR-49911,Óscar Cruz Ruiz,653 100 024,28006,Fino de Jerez,generoso,2,"18,88",N
+T301386,26/01/2026 17:41,SAR-11594,Carlos Gil Medina,,28010,Amontillado VORS,generoso,1,"12,64",N
+T313924,11/04/2024 12:33,SAR-90056,Óscar Serrano Gutiérrez,637443511,28010,Albariño Rías Baixas 2024,blanco,6,"71,39",N
+T308142,16/12/2024 17:47,SAR-80055,Elena Vazquez Santos,0034601471385,28039,Rioja Reserva 2019,tinto,1,"15,69",N
+T319588,23/02/2026 19:18,SAR-80173,Alberto Munoz,0034674232791,28003,Toro Roble 2022,tinto,1,"17,75",N
+T320264,14/08/2025 12:40,,,,,Toro Roble 2022,tinto,1,"8,15",
+T319652,26/05/2026 17:00,SAR-80173,Alberto Munoz,674.232.791,,Toro Roble 2022,tinto,2,"56,24",N
+T318820,01/06/2026 17:05,SAR-82587,611 838 589,,28003,Rosado de Navarra 2024,rosado,1,"19,87",S
+T316882,07/11/2026 15:18,SAR-59061,Miguel Romero Alonso,619.509.870,28003,Rosado de Navarra 2024,rosado,2,"23,90",S
+T315266,29/07/2024 12:00,SAR-23527,Marta Sanz Molina,638.652.065,28015,Garnacha de Madrid 2023,tinto,2,"17,76",N
+T306805,16/03/2026 18:25,SAR-89810,Andrés Blanco,639 467 176,28004,Clarete Cigales 2024,rosado,1,"20,52",S
+T312426,16/12/2024 16:52,SAR-75948,Clara Morales,613622070,28015,Ribera del Duero Crianza 2021,tinto,2,"20,54",S
+T310422,11/01/2025 16:41,SAR-56983,INÉS LOZANO SANTOS,619-322-738,28015,Corpinnat Gran Reserva,espumoso,1,"24,51",S
+T314483,10/01/2024 19:47,SAR-98845,MANUEL CASTILLO VIDAL,0034641401373,28015,Corpinnat Gran Reserva,espumoso,2,"140,25",S
+T302910,19/11/2025 12:33,SAR-32168,Tomás Cortés Lozano,654 576 048,28015,Priorat 2020,tinto,1,"25,83",N
+T312280,24/06/2026 18:00,SAR-49037,Silvia Núñez Gil,687-262-249,28004,Rioja Reserva 2019,tinto,2,"47,53",S
+T309074,27/07/2026 19:41,SAR-41419,Íñigo Delgado Vidal,638-251-059,28003,Rosado de Navarra 2024,rosado,2,"23,07",N
+T307640,07/06/2025 16:41,SAR-87746,Paula Mendez Rodriguez,621.957.523,28003,Garnacha de Madrid 2023,tinto,1,"16,84",S
+T311340,04/07/2026 12:25,SAR-80075,Clara Torres Sánchez,605 057 727,28003,Champagne Brut (importación),espumoso,1,"12,07",S
+T300479,15/12/2025 11:12,SAR-80091,Beatriz González,672.733.823,28008,Godello Valdeorras 2023,blanco,1,"8,07",N
+T319338,20/07/2026 10:18,SAR-82578,Gonzalo Calvo Guerrero,605214920,,Pedro Ximénez,dulce,1,"54,45",N
+T320738,21/05/2025 13:33,,,,,Txakoli 2024,blanco,1,"18,56",
+T318342,14/02/2026 20:52,SAR-80079,Manuel Gil,627 515 134,28005,Rioja Reserva 2019,tinto,2,"54,41",N
+T310630,22/04/2024 19:41,SAR-40225,  Pablo  Gallego  Vázquez ,+34 644 54 44 92,28008,Verdejo Rueda 2024,blanco,6,"61,29",N
+T312966,17/02/2025 15:18,SAR-77767,JOSÉ MOLINA,613.943.181,28004,Toro Roble 2022,tinto,1,"10,11",N
+T307907,06/02/2024 16:12,SAR-13307,Laura Hernández,606.263.811,28010,Champagne Brut (importación),espumoso,6,"159,38",S
+T315402,25/11/2026 12:33,SAR-12262,Marta Núñez,617-277-139,28004,Champagne Brut (importación),espumoso,1,"19,90",N
+T315663,25/06/2024 16:00,SAR-34761,Ainhoa Romero Rodríguez,+34 607 49 51 59,28010,Garnacha de Madrid 2023,tinto,6,"69,03",S
+T315484,03/11/2025 16:52,SAR-94680,Gonzalo Cruz,+34 652 81 28 87,28010,Champagne Brut (importación),espumoso,2,"43,83",N
+T306647,19/02/2026 19:47,SAR-16847,Carlos Blanco León,0034619233782,28010,Garnacha de Madrid 2023,tinto,1,"9,25",N
+T300845,15/06/2026 16:12,SAR-11221,Begoña Torres Pérez,+34 668 84 01 51,28020,Garnacha de Madrid 2023,tinto,1,"63,13",S
+T300556,05/10/2026 12:33,SAR-91227,Beatriz Suárez Márquez,0034609968687,28010,Clarete Cigales 2024,rosado,3,"34,43",S
+T301533,02/09/2026 20:47,SAR-11594,Carlos Gil Medina,663829132,28010,Albariño Rías Baixas 2024,blanco,6,"68,69",N
+T304794,20/02/2023 18:25,SAR-85857,Ana Iglesias,644914662,28015,Corpinnat Gran Reserva,espumoso,6,"49,58",N
+T314348,09/01/2026 10:25,SAR-25786,Miguel Peña Gómez,639-644-103,28002,Champagne Brut (importación),espumoso,6,"111,55",N
+T308416,11/01/2024 11:18,SAR-60403,Íñigo Delgado Ortega,+34 613 01 45 18,28004,Bierzo Mencía 2022,tinto,2,"43,62",S
+T307891,20/08/2025 14:05,SAR-75415,Carmen Guerrero Castillo,637 537 784,28003,Priorat 2020,tinto,2,"22,88",N
+T316611,06/10/2025 11:12,SAR-19663,Íñigo Muñoz,694.025.806,28020,Verdejo Rueda 2024,blanco,3,"72,23",N
+T302639,27/03/2025 15:00,SAR-14967,DAVID JIMÉNEZ,699-212-766,28012,Clarete Cigales 2024,rosado,1,"13,17",S
+T311456,02/05/2026 18:18,SAR-98911,Diego Cruz Castro,665643559,28010,Rosado de Navarra 2024,rosado,1,"23,37",N
+T318862,22/06/2026 13:25,SAR-82587,Mario Méndez Torres,+34 611 83 85 89,28003,Clarete Cigales 2024,rosado,6,"161,04",S
+T317771,06/07/2023 20:33,SAR-35611,Daniel Castro Martinez,698 927 502,28004,Rosado de Navarra 2024,rosado,1,"16,68",N
+T315787,10/11/2025 14:52,SAR-13101,Óscar Cruz Castillo,+34 678 06 07 44,28039,Txakoli 2024,blanco,1,"22,37",N
+T317930,17/06/2025 18:33,SAR-37481,Raúl Gil Peña,697.721.245,28003,Txakoli 2024,blanco,6,"422,76",N
+T310680,17/11/2025 14:41,SAR-64056,Alicia Castillo,+34 617 30 81 10,28006,Clarete Cigales 2024,rosado,1,"19,43",N
+T309063,04/02/2026 17:41,SAR-41419,Íñigo Delgado Vidal,638.251.059,28003,Rosado de Navarra 2024,rosado,6,"81,43",N
+T306260,08/02/2023 16:52,SAR-96572,  Sofía  Ortiz  Cortés ,,28015,Amontillado VORS,generoso,2,"22,47",N
+T315416,27/02/2025 14:41,SAR-94680,GONZALO CRUZ,,28010,Pedro Ximénez,dulce,1,"24,98",N
+T312016,21/06/2025 15:18,SAR-43970,Julia Cruz Méndez,675062466,28015,Priorat 2020,tinto,3,"29,43",S
+T302775,12/01/2026 13:47,SAR-14967,David Jiménez,699212766,28012,Clarete Cigales 2024,rosado,6,"63,03",S
+T300341,23/09/2026 20:12,SAR-30869,Rubén Domínguez Vidal,661 379 459,28003,Rioja Reserva 2019,tinto,6,"107,95",N
+T311769,07/09/2026 15:47,SAR-62645,PAULA DELGADO,622555513,28010,Rosado de Navarra 2024,rosado,1,"15,88",N
+T318134,23/05/2026 17:00,SAR-55506,Paula Ruiz,634-174-361,28036,Ribera del Duero Crianza 2021,tinto,1,"22,73",N
+T320773,04/02/2024 16:17,,,,,Rioja Reserva 2019,tinto,1,"15,45",
+T302351,01/09/2025 15:00,SAR-39690,Raúl Castillo Cruz,686 548 236,,Pedro Ximénez,dulce,2,"55,27",S
+T320215,21/05/2024 16:21,,,,,Garnacha de Madrid 2023,tinto,2,"35,47",
+T305145,02/11/2026 15:05,SAR-30605,Irene Jiménez Castro,,28010,Garnacha de Madrid 2023,tinto,1,"11,54",N
+T306072,30/07/2024 20:12,SAR-94826,Miguel Márquez Jiménez,635.706.345,28010,Priorat 2020,tinto,3,"58,96",S
+T301266,02/01/2026 17:25,SAR-43769,Mario Delgado Ortega,654 920 539,28010,Verdejo Rueda 2024,blanco,6,"125,28",N
+T310458,24/01/2025 18:12,SAR-56983,Inés Lozano Santos,619322738,28015,Cava Brut Nature Reserva,espumoso,3,"83,25",S
+T302171,29/05/2025 13:12,SAR-39690,Raúl Castillo Cruz,686-548-236,28045,Albariño Rías Baixas 2024,blanco,2,"57,13",S
+T320296,02/04/2026 13:02,,,,,Rosado de Navarra 2024,rosado,1,"13,02",
+T306491,09/06/2026 15:12,SAR-87146,Pilar Díaz Núñez,692556142,28008,Albariño Rías Baixas 2024,blanco,6,"66,44",S
+T304006,17/04/2025 13:52,SAR-60883,Fernando Rubio Martínez,612-712-811,28015,Bierzo Mencía 2022,tinto,3,"82,30",N
+T311026,13/06/2026 18:18,SAR-44447,Pilar Rodríguez,633014757,28008,Garnacha de Madrid 2023,tinto,1,"26,06",N
+T305433,08/10/2026 13:00,SAR-60039,Irene Morales Cruz,640.415.701,28015,Txakoli 2024,blanco,6,"58,69",S
+T316587,06/10/2025 17:33,SAR-19663,Íñigo Muñoz,694 025 806,28020,Albariño Rías Baixas 2024,blanco,1,"16,81",N
+T308687,04/10/2025 10:18,SAR-81245,Álvaro Navarro Guerrero,661-965-707,28008,Albariño Rías Baixas 2024,blanco,2,"33,19",N
+T312475,13/08/2025 13:18,SAR-49467,Ruben Jimenez,+34 651 93 13 41,28015,Corpinnat Gran Reserva,espumoso,1,"22,44",N
+T304949,14/05/2024 15:18,SAR-85857,Ana Iglesias,644-914-662,28015,Champagne Brut (importación),espumoso,1,"9,34",N
+T310515,16/12/2025 20:05,SAR-56983,Inés Lozano Santos,619.322.738,28015,Cava Brut Nature Reserva,espumoso,1,"21,15",S
+T302484,16/10/2024 11:05,SAR-66929,Álvaro Muñoz Ruiz,613.205.381,28036,Bierzo Mencía 2022,tinto,1,"27,36",N
+T313228,15/04/2026 19:41,SAR-37275,Sergio Santos,0034657256746,28008,Clarete Cigales 2024,rosado,1,"12,75",S
+T303253,21/12/2023 13:41,SAR-40904,Ana Cano González,604.554.788,28008,Moscatel de Alejandría,dulce,2,"22,58",S
+T314285,25/09/2025 12:00,SAR-68795,PABLO FERNÁNDEZ GARCÍA,+34 667 27 05 35,28012,Bierzo Mencía 2022,tinto,1,"13,41",N
+T301493,20/08/2026 20:00,SAR-11594,CARLOS GIL MEDINA,663.829.132,,Verdejo Rueda 2024,blanco,2,"21,16",N
+T304897,03/06/2023 20:33,SAR-85857,Ana Iglesias,644.914.662,28015,Corpinnat Gran Reserva,espumoso,1,"8,81",N
+T318301,01/01/2026 17:47,SAR-80079,Manuel Gil,627 515 134,28005,Garnacha de Madrid 2023,tinto,6,"172,26",N
+T304015,23/04/2025 16:00,SAR-60883,FERNANDO RUBIO MARTÍNEZ,0034612712811,28015,Pedro Ximénez,dulce,3,"81,02",N
+T308468,25/06/2024 14:41,SAR-60403,Íñigo Delgado Ortega,613-014-518,28004,Txakoli 2024,blanco,1,"20,15",S
+T315069,15/04/2025 13:18,SAR-40180,Miguel Prieto Ortiz,0034607985942,28010,Godello Valdeorras 2023,blanco,1,"17,30",N
+T313154,24/09/2025 14:25,SAR-42401,María Vidal Santos,,28005,Albariño Rías Baixas 2024,blanco,2,"120,46",S
+T311797,08/08/2024 15:12,SAR-26745,Jorge Blanco,602992610,28028,Moscatel de Alejandría,dulce,1,"8,11",S
+T315257,21/06/2024 18:33,SAR-23527,Marta Sanz Molina,638-652-065,28015,Manzanilla de Sanlúcar,generoso,1,"9,83",N
+T316939,21/04/2025 13:25,SAR-15224,BEGOÑA PEÑA,680272825,28010,Godello Valdeorras 2023,blanco,6,"71,43",N
+T320012,17/02/2024 14:25,SAR-75015,Raquel Núñez,0034664462081,28003,Rioja Reserva 2019,tinto,2,"18,80",N
+T300666,24/06/2025 11:33,SAR-19632,Noelia Medina,679528874,28002,Corpinnat Gran Reserva,espumoso,1,"12,11",S
+T313056,24/10/2023 18:05,SAR-42401,María Vidal Santos,+34 678 33 76 95,28005,Priorat 2020,tinto,3,"106,35",S
+T301892,16/10/2024 15:12,SAR-30715,Iván Molina Cano,699282844,28008,Ribera del Duero Crianza 2021,tinto,1,"9,56",S
+T306399,08/01/2024 17:12,SAR-96572,  Sofía  Ortiz  Cortés ,0034674455016,28015,Albariño Rías Baixas 2024,blanco,2,"17,62",N
+T305392,04/03/2024 19:25,SAR-30996,Andrés Alonso Domínguez,684732734,28039,Albariño Rías Baixas 2024,blanco,1,"11,11",S
+T303985,18/03/2025 13:25,SAR-60883,Fernando Rubio Martínez,612712811,28015,Pedro Ximénez,dulce,1,"17,47",N
+T315250,31/03/2025 13:41,SAR-96744,Diego Delgado Sanz,,28015,Albariño Rías Baixas 2024,blanco,3,"49,02",N
+T314526,31/08/2026 15:52,SAR-98845,Manuel Castillo Vidal,641 401 373,28015,Corpinnat Gran Reserva,espumoso,1,"53,72",S
+T314307,23/11/2023 18:12,SAR-25786,Miguel Peña Gómez,+34 639 64 41 03,28002,Corpinnat Gran Reserva,espumoso,1,"23,28",N
+T317454,03/03/2023 11:33,SAR-46437,Tomás Moreno,645 380 989,28008,Cava Brut Nature Reserva,espumoso,1,"8,74",N
+T300199,10/06/2025 20:52,SAR-78830,Marta Herrera,647.545.195,28003,Albariño Rías Baixas 2024,blanco,1,"25,48",N
+T304923,03/02/2024 16:00,SAR-85857,Ana Iglesias,0034644914662,28015,Champagne Brut (importación),espumoso,3,"26,53",N
+T314173,19/04/2023 14:25,SAR-84809,Silvia Gutiérrez Martínez,0034632270205,28004,Garnacha de Madrid 2023,tinto,1,"20,24",S
+T303871,29/09/2026 10:00,SAR-43040,Raquel Nunez,661 759 901,,Txakoli 2024,blanco,6,"82,08",N
+T319280,11/06/2024 12:33,SAR-85987,Jorge Sanz Serrano,+34 651 74 10 08,,Cava Brut Nature Reserva,espumoso,6,"140,20",N
+T300364,16/12/2025 10:41,SAR-46992,Raquel Gil Núñez,+34 621 91 64 70,28015,Pedro Ximénez,dulce,6,"443,09",N
+T301470,13/07/2026 17:41,SAR-11594,Carlos Gil Medina,663 829 132,,Txakoli 2024,blanco,2,"17,06",N
+T310308,30/10/2025 14:25,SAR-79407,Marta Ortiz Santos,+34 672 51 45 38,28008,Champagne Brut (importación),espumoso,6,"54,31",N
+T307767,12/04/2025 14:25,SAR-58813,Ignacio Morales,622.346.366,28012,Toro Roble 2022,tinto,3,"205,67",S
+T316487,05/06/2025 13:05,SAR-19663,ÍÑIGO MUÑOZ,0034694025806,28020,Godello Valdeorras 2023,blanco,2,"32,71",N
+T304647,22/08/2026 11:41,SAR-68758,Lucía Márquez Cortés,654.705.985,28002,Rioja Reserva 2019,tinto,2,"44,32",N
+T302210,16/06/2025 13:05,SAR-39690,Raúl Castillo Cruz,+34 686 54 82 36,28045,Moscatel de Alejandría,dulce,1,"28,19",S
+T311504,02/05/2026 12:33,SAR-98911,Diego Cruz Castro,665643559,28010,Fino de Jerez,generoso,1,"18,44",N
+T310170,23/08/2023 18:41,SAR-79407,  Marta  Ortiz  Santos ,0034672514538,28008,Corpinnat Gran Reserva,espumoso,2,"25,67",N
+T318585,18/05/2026 14:12,SAR-34731,Lucía Navarro Domínguez,,28003,Albariño Rías Baixas 2024,blanco,1,"25,43",S
+T302453,24/09/2024 19:47,SAR-66929,Álvaro Muñoz Ruiz,0034613205381,28036,Bierzo Mencía 2022,tinto,2,"52,63",N
+T300445,07/04/2025 14:00,SAR-80091,Beatriz González,672733823,28008,Cava Brut Nature Reserva,espumoso,1,"8,88",N
+T316219,12/05/2025 14:18,SAR-15831,Noelia Méndez Prieto,627.423.666,28002,Priorat 2020,tinto,6,"158,77",S
+T306948,25/04/2025 15:52,SAR-82648,Jaime Fernández Cabrera,653-850-633,28039,Verdejo Rueda 2024,blanco,2,"65,73",S
+T309816,26/08/2026 16:00,SAR-79604,Carlos Domínguez Fernández,,28010,Ribera del Duero Crianza 2021,tinto,1,"9,74",N
+T304253,18/02/2025 15:52,SAR-24080,JAIME GUTIÉRREZ GUERRERO,693.960.487,28020,Txakoli 2024,blanco,2,"72,92",S
+T318840,10/06/2026 20:41,SAR-82587,Mario Méndez Torres,+34 611 83 85 89,28003,Rosado de Navarra 2024,rosado,6,"143,32",S
+T313974,28/03/2025 17:05,SAR-90056,Óscar Serrano Gutiérrez,0034637443511,28010,Txakoli 2024,blanco,6,"75,33",N
+T300672,25/06/2025 20:25,SAR-19632,Noelia Medina,679528874,28002,Corpinnat Gran Reserva,espumoso,3,"40,71",S
+T301092,26/05/2026 14:00,SAR-20296,JAVIER CASTILLO,0034643327539,28010,Cava Brut Nature Reserva,espumoso,2,"24,65",N
+T308863,04/11/2025 10:05,SAR-40988,LUCÍA GÓMEZ ROMERO,636-413-499,28005,Garnacha de Madrid 2023,tinto,1,"21,53",N
+T311253,04/07/2026 10:52,SAR-80075,Clara Torres Sánchez,605 057 727,,Cava Brut Nature Reserva,espumoso,1,"13,56",S
+T320776,07/12/2023 19:57,,,,,Amontillado VORS,generoso,1,"17,60",
+T320878,20/05/2025 10:10,,,,,Bierzo Mencía 2022,tinto,1,"17,88",
+T302269,25/07/2025 10:52,SAR-39690,Raúl Castillo Cruz,686-548-236,28045,Moscatel de Alejandría,dulce,1,"26,55",S
+T300207,28/07/2025 11:18,SAR-78830,Marta Herrera,+34 647 54 51 95,28003,Toro Roble 2022,tinto,1,"16,53",N
+T311151,12/01/2026 16:05,SAR-29854,Raul Ramirez Gallego,+34 600 32 89 96,28028,Rosado de Navarra 2024,rosado,1,"8,18",N
+T302510,16/11/2024 13:05,SAR-66929,Álvaro Muñoz Ruiz,+34 613 20 53 81,28036,Garnacha de Madrid 2023,tinto,6,"146,04",N
+T305599,09/03/2026 13:12,SAR-96672,Luis Ramos,,28008,Txakoli 2024,blanco,1,"27,12",N
+T303764,05/06/2025 16:41,SAR-43040,Raquel Núñez,661.759.901,28003,Garnacha de Madrid 2023,tinto,1,"10,01",N
+T320745,05/10/2026 14:36,,,,,Bierzo Mencía 2022,tinto,1,"11,84",
+T319822,13/02/2024 20:18,SAR-86404,Lucía Sánchez,685-217-594,28004,Bierzo Mencía 2022,tinto,1,"9,05",N
+T300400,29/05/2023 13:52,SAR-80091,Beatriz González,672733823,28008,Txakoli 2024,blanco,6,"83,04",N
+T317190,19/09/2024 10:52,SAR-67385,JAVIER RUIZ,679.934.032,28010,Champagne Brut (importación),espumoso,3,"30,59",N
+T318640,25/09/2024 20:41,SAR-77646,Silvia Ruiz Martinez,631.470.400,,Toro Roble 2022,tinto,3,"223,64",N
+T318193,19/01/2026 12:05,SAR-91078,Cristina Ortega Iglesias,669.759.763,28003,Godello Valdeorras 2023,blanco,3,"26,08",N
+T318437,30/03/2026 11:12,SAR-70210,Pilar Prieto Morales,611.840.703,,Clarete Cigales 2024,rosado,3,"41,35",N
+T318055,29/11/2025 20:47,SAR-55506,PAULA RUIZ,634.174.361,,Garnacha de Madrid 2023,tinto,2,"43,32",N
+T305455,09/05/2026 10:18,SAR-37046,Clara Cruz,641.209.842,28010,Cava Brut Nature Reserva,espumoso,2,"21,34",S
+T310278,29/05/2025 11:25,SAR-79407,Marta Ortiz Santos,0034672514538,28008,Corpinnat Gran Reserva,espumoso,6,"70,54",N
+T314434,14/11/2024 20:41,SAR-79878,Tomas Gallego,660161208,28008,Fino de Jerez,generoso,3,"78,07",N
+T306784,22/12/2025 11:25,SAR-15364,David López,610003495,,Godello Valdeorras 2023,blanco,2,"42,84",N
+T303966,12/02/2025 15:05,SAR-60883,Fernando Rubio Martinez,0034612712811,28015,Pedro Ximénez,dulce,1,"23,13",N
+T303980,01/03/2025 17:47,SAR-60883,  Fernando  Rubio  Martínez ,612.712.811,28015,Pedro Ximénez,dulce,1,"27,60",N
+T303874,11/10/2024 16:33,SAR-60883,Fernando Rubio Martínez,612.712.811,28015,Corpinnat Gran Reserva,espumoso,2,"45,56",N
+T306557,11/11/2023 18:33,SAR-16847,Carlos Blanco León,619 233 782,28010,Verdejo Rueda 2024,blanco,2,"26,74",N
+T304184,06/02/2024 19:33,SAR-24080,Jaime Gutierrez Guerrero,693 960 487,28020,Verdejo Rueda 2024,blanco,2,"104,70",S
+T316706,06/12/2025 15:47,SAR-51899,Begoña Gutiérrez León,0034620562883,,Priorat 2020,tinto,1,"23,79",N
+T314619,16/01/2025 10:00,SAR-34781,Diego Torres Rubio,630292203,28008,Godello Valdeorras 2023,blanco,2,"21,25",S
+T309498,18/12/2024 12:52,SAR-50598,Julia Álvarez Muñoz,0034657861146,28036,Toro Roble 2022,tinto,2,"30,44",S
+T316133,13/04/2026 20:47,SAR-63451,Pablo Gómez Lozano,+34 662 82 36 70,28003,Bierzo Mencía 2022,tinto,6,"75,60",S
+T315087,14/10/2026 13:33,SAR-80740,Diego Díaz Gallego,690.618.313,28003,Toro Roble 2022,tinto,2,"104,72",S
+T320499,18/07/2026 19:51,,,,,Garnacha de Madrid 2023,tinto,1,"12,54",
+T309958,11/04/2024 16:33,SAR-26155,CRISTINA HERNÁNDEZ DELGADO,+34 697 49 64 64,28008,Champagne Brut (importación),espumoso,1,"18,37",S
+T306427,11/05/2026 13:18,SAR-87146,Pilar Díaz Núñez,692 556 142,,Albariño Rías Baixas 2024,blanco,6,"79,67",S
+T310102,21/05/2025 16:25,SAR-26155,Cristina Hernández Delgado,697 496 464,28008,Cava Brut Nature Reserva,espumoso,1,"15,19",S
+T305893,05/05/2026 13:47,SAR-30614,Tomás Castro Marín,+34 654 89 13 91,28010,Champagne Brut (importación),espumoso,1,"10,94",S
+T302704,13/05/2025 10:12,SAR-14967,  David  Jiménez ,0034699212766,28012,Rosado de Navarra 2024,rosado,2,"25,04",S
+T307411,10/05/2025 18:33,SAR-73892,Raquel Molina Delgado,601 349 820,28036,Verdejo Rueda 2024,blanco,1,"12,09",S
+T305974,19/06/2026 16:18,SAR-30614,Tomas Castro Marin,+34 654 89 13 91,28010,Pedro Ximénez,dulce,2,"27,62",S
+T308978,12/03/2025 13:25,SAR-20051,INÉS LEÓN,+34 621 78 04 73,28010,Verdejo Rueda 2024,blanco,1,"11,41",N
+T319398,27/10/2025 13:41,SAR-80173,Alberto Muñoz,674.232.791,28003,Priorat 2020,tinto,2,"53,23",N
+T320455,20/02/2023 19:59,,,,,Ribera del Duero Crianza 2021,tinto,1,"21,52",
+T318731,14/07/2025 18:12,SAR-53534,Teresa Peña Garrido,+34 658 04 76 39,,Rosado de Navarra 2024,rosado,6,"205,05",N
+T313660,26/09/2023 14:33,SAR-10263,Jaime Cortés,0034679973097,,Moscatel de Alejandría,dulce,2,"17,00",N
+T315979,27/02/2026 12:00,SAR-63451,Pablo Gómez Lozano,0034662823670,28003,Garnacha de Madrid 2023,tinto,1,"8,37",S
+T303788,11/06/2025 17:18,SAR-43040,Raquel Núñez,+34 661 75 99 01,,Garnacha de Madrid 2023,tinto,3,"39,45",N
+T313940,17/08/2024 17:33,SAR-90056,Óscar Serrano Gutiérrez,637 443 511,,Corpinnat Gran Reserva,espumoso,3,"37,04",N
+T303546,14/04/2025 17:41,SAR-65118,Diego Ruiz Molina,+34 647 22 99 60,28036,Moscatel de Alejandría,dulce,2,"21,92",N
+T312860,27/02/2024 16:12,SAR-53654,María Castro Iglesias,670 828 592,28002,Rosado de Navarra 2024,rosado,1,"10,64",S
+T318209,17/03/2026 17:41,SAR-91078,Cristina Ortega Iglesias,669-759-763,28003,Garnacha de Madrid 2023,tinto,6,"56,51",N
+T303829,09/03/2026 17:41,SAR-43040,  Raquel  Núñez ,+34 661 75 99 01,28003,Clarete Cigales 2024,rosado,2,"19,15",N
+T305621,14/03/2026 19:12,SAR-96672,LUIS RAMOS,664830393,28008,Txakoli 2024,blanco,2,"48,84",N
+T312506,16/02/2026 12:05,SAR-31408,Inés Herrera,+34 620 19 21 82,28015,Corpinnat Gran Reserva,espumoso,6,"72,57",S
+T309888,09/06/2025 14:52,SAR-40114,Beatriz Vidal,673.875.638,28003,Fino de Jerez,generoso,1,"26,06",S
+T300135,23/09/2026 19:00,SAR-31900,Carmen Márquez,634-096-089,28006,Cava Brut Nature Reserva,espumoso,2,"25,94",S
+T307121,18/04/2025 19:25,SAR-90230,BEGOÑA CRUZ MARTÍN,601.484.212,,Toro Roble 2022,tinto,1,"16,02",N
+T300876,24/07/2026 12:00,SAR-11221,Begoña Torres Pérez,+34 668 84 01 51,28020,Priorat 2020,tinto,1,"47,97",S
+T306194,27/03/2025 10:12,SAR-14250,Raquel Díaz Gil,697-756-413,28004,Godello Valdeorras 2023,blanco,2,"56,80",N
+T316076,24/03/2026 15:18,SAR-63451,PABLO GÓMEZ LOZANO,662 823 670,28003,Manzanilla de Sanlúcar,generoso,1,"11,45",S
+T316461,18/04/2025 13:47,SAR-19663,Íñigo Muñoz,694025806,28020,Cava Brut Nature Reserva,espumoso,1,"22,51",N
+T313376,08/09/2025 15:47,SAR-11757,Raúl Santos Jiménez,628043773,28008,Champagne Brut (importación),espumoso,1,"12,41",S
+T314326,03/05/2025 14:33,SAR-25786,Miguel Peña Gómez,+34 639 64 41 03,28002,Champagne Brut (importación),espumoso,3,"84,96",N
+T314455,27/10/2025 14:18,SAR-56959,LUIS SANTOS,697-253-583,28004,Txakoli 2024,blanco,2,"47,65",N
+T309025,15/12/2025 16:47,SAR-20051,Inés León,621780473,28010,Albariño Rías Baixas 2024,blanco,2,"18,19",N
+T318955,13/10/2026 19:33,SAR-45540,Clara Gutiérrez Castillo,680.508.483,28005,Champagne Brut (importación),espumoso,1,"70,29",S
+T302840,28/07/2025 15:52,SAR-32168,Tomás Cortés Lozano,0034654576048,28015,Priorat 2020,tinto,6,"157,03",N
+T309373,11/06/2026 10:25,SAR-54765,Tomás Márquez,661-514-574,28003,Manzanilla de Sanlúcar,generoso,1,"10,96",S
+T319636,25/05/2026 18:52,SAR-80173,Alberto Muñoz,0034674232791,28003,Priorat 2020,tinto,1,"27,23",N
+T305245,26/01/2026 18:00,SAR-49911,Óscar Cruz Ruiz,653 100 024,28006,Toro Roble 2022,tinto,1,"12,64",N
+T301476,04/08/2026 19:47,SAR-11594,Carlos Gil Medina,663.829.132,28010,Godello Valdeorras 2023,blanco,1,"11,34",N
+T317586,09/11/2026 15:12,SAR-99120,Mario Hernández Blanco,661 813 763,28015,Bierzo Mencía 2022,tinto,1,"20,17",N
+T302920,24/12/2025 14:52,SAR-32168,Tomás Cortés Lozano,654-576-048,28015,Albariño Rías Baixas 2024,blanco,3,"48,78",N
+T303589,01/12/2025 15:18,SAR-32478,Mario Ramos Navarro,628-384-380,28010,Amontillado VORS,generoso,3,"24,21",N
+T311820,08/07/2026 20:47,SAR-26745,Jorge Blanco,602.992.610,28028,Moscatel de Alejandría,dulce,2,"18,99",S
+T304590,16/04/2026 10:18,SAR-68758,Lucía Márquez Cortés,654705985,28002,Rioja Reserva 2019,tinto,1,"26,42",N
+T309294,01/06/2026 17:05,SAR-54765,Tomás Márquez,661.514.574,28003,Manzanilla de Sanlúcar,generoso,1,"12,11",S
+T307095,17/04/2025 16:33,SAR-90230,Begoña Cruz Martín,+34 601 48 42 12,28010,Rioja Reserva 2019,tinto,1,"25,93",N
+T303718,21/01/2026 14:25,SAR-20055,Íñigo Álvarez Iglesias,617 057 489,28006,Garnacha de Madrid 2023,tinto,6,"70,62",N
+T309784,11/02/2026 10:25,SAR-79604,CARLOS DOMÍNGUEZ FERNÁNDEZ,+34 645 12 38 66,28010,Verdejo Rueda 2024,blanco,3,"24,77",N
+T312938,14/06/2024 12:18,SAR-53654,María Castro Iglesias,0034670828592,28002,Clarete Cigales 2024,rosado,2,"23,07",S
+T312701,31/03/2025 11:05,SAR-85280,Sergio Gil Prieto,694.748.851,28010,Godello Valdeorras 2023,blanco,1,"9,97",N
+T312008,11/10/2025 18:41,SAR-70921,Irene Santos,661-090-079,28020,Garnacha de Madrid 2023,tinto,3,"167,29",N
+T315099,02/11/2026 14:12,SAR-80740,Diego Díaz Gallego,690-618-313,28003,Garnacha de Madrid 2023,tinto,3,"205,49",S
+T310576,02/11/2023 18:47,SAR-40225,Pablo Gallego Vázquez,644 544 492,28008,Bierzo Mencía 2022,tinto,1,"13,96",N
+T309297,02/06/2026 18:52,SAR-54765,Tomás Márquez,,28003,Amontillado VORS,generoso,2,"25,06",S
+T310312,01/04/2026 17:47,SAR-79407,Marta Ortiz Santos,672-514-538,28008,Champagne Brut (importación),espumoso,1,"8,78",N
+T304186,12/04/2024 14:12,SAR-24080,  Jaime  Gutiérrez  Guerrero ,693960487,28020,Txakoli 2024,blanco,2,"89,15",S
+T314162,05/04/2025 12:18,SAR-54229,Inés Sánchez Herrera,0034692683467,28039,Albariño Rías Baixas 2024,blanco,6,"69,80",S
+T318553,15/05/2025 18:25,SAR-34731,Lucía Navarro Domínguez,670.849.197,28003,Clarete Cigales 2024,rosado,3,"69,36",S
+T319876,03/11/2025 15:41,SAR-86404,Lucía Sánchez,+34 685 21 75 94,28004,Clarete Cigales 2024,rosado,6,"65,36",N
+T312611,01/08/2025 17:41,SAR-56551,Alvaro Alonso,611.217.636,28004,Priorat 2020,tinto,6,"107,99",N
+T306224,13/12/2024 13:41,SAR-74472,Lucía Pérez,623-441-584,28002,Garnacha de Madrid 2023,tinto,1,"13,06",N
+T303996,14/04/2025 12:47,SAR-60883,Fernando Rubio Martínez,0034612712811,,Godello Valdeorras 2023,blanco,1,"26,85",N
+T317802,13/02/2024 13:00,SAR-40412,ALICIA VIDAL SUÁREZ,647-632-583,28015,Manzanilla de Sanlúcar,generoso,2,"33,05",N
+T306608,23/09/2024 12:00,SAR-16847,Carlos Blanco Leon,619233782,28010,Toro Roble 2022,tinto,2,"22,71",N
+T320487,13/07/2024 10:18,,,,,Corpinnat Gran Reserva,espumoso,1,"17,41",
+T308056,08/04/2023 10:33,SAR-18806,Víctor Guerrero,666-188-182,28015,Toro Roble 2022,tinto,1,"11,15",S
+T304989,13/10/2025 14:33,SAR-85857,  Ana  Iglesias ,644 914 662,28015,Corpinnat Gran Reserva,espumoso,2,"17,20",N
+T315693,29/01/2025 16:12,SAR-34761,Ainhoa Romero Rodríguez,607.495.159,28010,Garnacha de Madrid 2023,tinto,1,"9,52",S
+T308906,19/01/2026 12:05,SAR-40988,Lucía Gómez Romero,636 413 499,28005,Amontillado VORS,generoso,1,"21,06",N
+T304377,15/01/2025 11:05,SAR-88408,Alicia Cruz Ramirez,0034678242727,28015,Rosado de Navarra 2024,rosado,1,"27,92",S
+T308609,14/04/2025 13:18,SAR-81245,Álvaro Navarro Guerrero,661.965.707,28008,Txakoli 2024,blanco,1,"19,95",N
+T314478,14/12/2023 19:18,SAR-98845,  Manuel  Castillo  Vidal ,0034641401373,28015,Champagne Brut (importación),espumoso,3,"203,55",S
+T311260,04/07/2026 12:41,SAR-80075,Clara Torres Sanchez,605057727,28003,Cava Brut Nature Reserva,espumoso,6,"78,73",S
+T309748,24/01/2026 19:52,SAR-79604,Carlos Domínguez Fernández,645-123-866,28010,Txakoli 2024,blanco,2,"20,22",N
+T303317,16/04/2024 14:00,SAR-40904,Ana Cano González,+34 604 55 47 88,28008,Pedro Ximénez,dulce,6,"51,49",S
+T305207,26/01/2026 10:18,SAR-49911,Óscar Cruz Ruiz,653100024,28006,Clarete Cigales 2024,rosado,2,"23,11",N
+T311466,02/05/2026 18:00,SAR-98911,Diego Cruz Castro,665.643.559,28010,Clarete Cigales 2024,rosado,2,"31,25",N
+T314918,18/08/2025 15:47,SAR-68400,Adrián Iglesias Morales,683701044,28003,Txakoli 2024,blanco,2,"16,10",S
+T318594,13/08/2025 15:05,SAR-81884,662 931 784,,28002,Bierzo Mencía 2022,tinto,2,"130,45",N
+T316162,16/04/2026 16:33,SAR-63451,Pablo Gómez Lozano,+34 662 82 36 70,,Bierzo Mencía 2022,tinto,1,"11,50",S
+T313653,07/04/2026 14:00,SAR-15352,Manuel Delgado Serrano,0034603593872,28015,Verdejo Rueda 2024,blanco,1,"13,22",N
+T317851,04/07/2024 20:33,SAR-37481,Raúl Gil Peña,+34 697 72 12 45,28003,Txakoli 2024,blanco,2,"137,85",N
+T300869,16/07/2026 12:05,SAR-11221,Begoña Torres Pérez,668.840.151,28020,Godello Valdeorras 2023,blanco,2,"92,58",S
+T308014,14/10/2025 13:41,SAR-20370,Beatriz Hernandez Gil,+34 660 13 05 26,28015,Ribera del Duero Crianza 2021,tinto,1,"22,80",N
+T317615,07/05/2026 14:05,SAR-53385,Elena Vidal Sánchez,698 510 777,28003,Manzanilla de Sanlúcar,generoso,1,"12,56",N
+T310555,23/10/2023 15:12,SAR-40225,Pablo Gallego Vázquez,644 544 492,28008,Pedro Ximénez,dulce,1,"8,10",N
+T303448,06/01/2025 10:05,SAR-40904,  Ana  Cano  González ,604.554.788,28008,Pedro Ximénez,dulce,3,"38,93",S
+T318987,28/10/2025 18:47,SAR-22925,Ana Hernández Pérez,652054073,28004,Garnacha de Madrid 2023,tinto,1,"8,46",S
+T307304,19/04/2025 12:00,SAR-16917,Silvia Cruz Díaz,641.746.418,28045,Rioja Reserva 2019,tinto,2,"42,72",N
+T311322,04/07/2026 16:41,SAR-80075,CLARA TORRES SÁNCHEZ,605.057.727,28003,Champagne Brut (importación),espumoso,1,"12,82",S
+T311588,15/10/2026 13:12,SAR-63703,RODRIGO VÁZQUEZ MORALES,,28014,Garnacha de Madrid 2023,tinto,1,"10,22",N
+T301996,03/07/2025 17:12,SAR-10350,NURIA MUÑOZ NÚÑEZ,658887107,,Amontillado VORS,generoso,2,"21,67",N
+T318669,22/08/2025 15:47,SAR-75039,Silvia Gonzalez Moreno,655443606,28010,Fino de Jerez,generoso,1,"11,01",N
+T302749,04/08/2025 13:33,SAR-14967,David Jiménez,699 212 766,28012,Rosado de Navarra 2024,rosado,2,"23,86",S
+T320279,13/11/2025 15:11,,,,,Rioja Reserva 2019,tinto,2,"22,61",
+T312236,24/04/2026 17:52,SAR-49037,Silvia Núñez Gil,,28004,Moscatel de Alejandría,dulce,1,"18,29",S
+T302740,18/06/2025 15:41,SAR-14967,David Jiménez,699212766,28012,Clarete Cigales 2024,rosado,6,"58,67",S
+T310797,12/05/2025 11:00,SAR-12927,  Begoña  Cabrera  Martínez ,697 771 973,28036,Garnacha de Madrid 2023,tinto,2,"49,53",N
+T301203,25/08/2025 14:25,SAR-43769,MARIO DELGADO ORTEGA,654 920 539,28010,Txakoli 2024,blanco,1,"27,38",N
+T317945,07/11/2025 17:33,SAR-37481,RAÚL GIL PEÑA,+34 697 72 12 45,28003,Corpinnat Gran Reserva,espumoso,3,"149,75",N
+T313193,17/06/2026 19:41,SAR-33517,Elena Domínguez Cruz,654 334 987,28008,Toro Roble 2022,tinto,1,"13,67",S
+T313099,03/10/2024 15:52,SAR-42401,María Vidal Santos,678.337.695,28005,Priorat 2020,tinto,1,"30,53",S
+T316301,21/01/2026 12:47,SAR-56624,Hugo Gutiérrez González,668 861 950,,Pedro Ximénez,dulce,2,"73,72",S
+T320621,24/02/2025 14:18,,,,,Rioja Reserva 2019,tinto,2,"31,87",
+T307967,27/12/2024 11:41,SAR-13307,Laura Hernandez,+34 606 26 38 11,28010,Priorat 2020,tinto,2,"30,90",S
+T308957,14/02/2025 14:18,SAR-20051,Inés León,621780473,28010,Godello Valdeorras 2023,blanco,1,"11,10",N
+T315867,03/09/2026 11:33,SAR-13101,Óscar Cruz Castillo,678060744,28039,Verdejo Rueda 2024,blanco,1,"19,94",N
+T310021,12/11/2024 20:05,SAR-26155,Cristina Hernández Delgado,697.496.464,28008,Corpinnat Gran Reserva,espumoso,2,"57,76",S
+T309733,20/12/2025 19:00,SAR-79604,Carlos Dominguez Fernandez,,28010,Txakoli 2024,blanco,1,"9,53",N
+T313415,09/09/2025 18:33,SAR-11757,Raul Santos Jimenez,628 043 773,28008,Corpinnat Gran Reserva,espumoso,1,"8,98",S
+T315443,14/04/2025 14:00,SAR-94680,GONZALO CRUZ,652-812-887,28010,Priorat 2020,tinto,1,"28,42",N
+T308157,26/05/2026 19:47,SAR-79603,Noelia Vidal Martín,654-484-090,28003,Clarete Cigales 2024,rosado,1,"27,08",N
+T307545,23/05/2024 10:41,SAR-87746,Paula Méndez Rodríguez,621 957 523,28003,Toro Roble 2022,tinto,1,"20,51",S
+T301552,20/04/2026 15:47,SAR-41010,ELENA RUBIO MUÑOZ,+34 631 84 35 09,28015,Toro Roble 2022,tinto,1,"33,57",N
+T317025,13/11/2025 11:47,SAR-71418,Tomas Rubio,610.632.914,28003,Godello Valdeorras 2023,blanco,1,"13,46",S
+T317052,23/12/2025 13:05,SAR-71418,Tomás Rubio,610632914,28003,Txakoli 2024,blanco,3,"35,00",S
+T308480,06/09/2024 17:25,SAR-60403,Íñigo Delgado Ortega,613.014.518,28004,Toro Roble 2022,tinto,1,"24,29",S
+T314880,06/06/2025 20:12,SAR-68400,Adrian Iglesias Morales,683701044,28003,Godello Valdeorras 2023,blanco,6,"80,34",S
+T301351,07/09/2026 11:33,SAR-10923,Andrés Gallego Navarro,660-179-054,28008,Rioja Reserva 2019,tinto,2,"70,92",N
+T319024,28/10/2025 11:12,SAR-22925,ANA HERNÁNDEZ PÉREZ,652 054 073,28004,Garnacha de Madrid 2023,tinto,1,"9,98",S
+T305787,27/02/2026 18:52,SAR-20463,Ignacio Álvarez,686 416 794,28015,Godello Valdeorras 2023,blanco,2,"19,58",S
+T307720,22/03/2025 18:25,SAR-58813,Ignacio Morales,622.346.366,28012,Clarete Cigales 2024,rosado,2,"89,10",S
+T301633,09/07/2026 11:18,SAR-63656,Diego Prieto,+34 637 44 81 96,28015,Clarete Cigales 2024,rosado,1,"11,48",N
+T303620,15/01/2026 20:18,SAR-20055,  Íñigo  Álvarez  Iglesias ,617-057-489,28006,Fino de Jerez,generoso,6,"79,93",N
+T320407,02/11/2025 10:08,,,,,Albariño Rías Baixas 2024,blanco,1,"12,14",
+T312758,07/05/2025 19:05,SAR-85280,Sergio Gil Prieto,+34 694 74 88 51,,Albariño Rías Baixas 2024,blanco,2,"24,32",N
+T315293,14/03/2025 17:00,SAR-23527,Marta Sanz Molina,638.652.065,28015,Toro Roble 2022,tinto,2,"20,18",N
+T311746,12/08/2026 12:52,SAR-62645,Paula Delgado,,28010,Albariño Rías Baixas 2024,blanco,2,"40,23",N
+T301860,14/09/2023 11:52,SAR-30715,Iván Molina Cano,699 282 844,28008,Priorat 2020,tinto,2,"24,86",S
+T315109,01/07/2026 16:05,SAR-74684,Inés Vázquez,,28004,Albariño Rías Baixas 2024,blanco,3,"25,01",N
+T304059,19/08/2025 13:47,SAR-60883,Fernando Rubio Martínez,612 712 811,28015,Moscatel de Alejandría,dulce,2,"40,11",N
+T311642,28/01/2026 19:41,SAR-53963,Gonzalo Blanco,645 498 101,28010,Rioja Reserva 2019,tinto,2,"16,10",S
+T301789,09/07/2026 17:47,SAR-63656,  Diego  Prieto ,637 448 196,28015,Toro Roble 2022,tinto,1,"9,96",N
+T319142,19/10/2026 16:33,SAR-33022,Inés Ramos Gutiérrez,641.721.096,28003,Amontillado VORS,generoso,3,"26,50",S
+T302071,30/03/2026 11:05,SAR-10350,Nuria Muñoz Núñez,,28010,Amontillado VORS,generoso,6,"55,21",N
+T313794,11/03/2026 17:12,SAR-39166,Paula Martínez Ruiz,0034602522049,28015,Txakoli 2024,blanco,1,"65,72",S
+T302292,28/07/2025 18:41,SAR-39690,Raúl Castillo Cruz,686 548 236,28045,Clarete Cigales 2024,rosado,1,"25,40",S
+T314592,13/01/2025 11:12,SAR-34781,Diego Torres Rubio,630.292.203,28008,Garnacha de Madrid 2023,tinto,6,"77,35",S
+T305824,11/04/2026 13:47,SAR-20463,Ignacio Álvarez,686.416.794,28015,Txakoli 2024,blanco,6,"65,13",S
+T305974,19/06/2026 16:18,SAR-30614,Tomas Castro Marin,+34 654 89 13 91,28010,Pedro Ximénez,dulce,2,"27,62",S
+T301838,09/07/2026 15:52,SAR-63656,Diego Prieto,+34 637 44 81 96,,Ribera del Duero Crianza 2021,tinto,6,"80,92",N
+T305962,15/06/2026 14:12,SAR-30614,  Tomás  Castro  Marín ,654 891 391,28010,Corpinnat Gran Reserva,espumoso,3,"41,13",S
+T311120,12/01/2026 15:47,SAR-29854,Raúl Ramírez Gallego,600.328.996,28028,Godello Valdeorras 2023,blanco,1,"8,26",N
+T311539,02/05/2026 11:00,SAR-98911,Diego Cruz Castro,0034665643559,28010,Clarete Cigales 2024,rosado,6,"123,36",N
+T303648,17/01/2026 17:52,SAR-20055,Íñigo Álvarez Iglesias,6170574,28006,Amontillado VORS,generoso,1,"11,24",N
+T316543,02/09/2025 12:52,SAR-19663,Inigo Munoz,+34 694 02 58 06,28020,Rosado de Navarra 2024,rosado,1,"28,18",N
+T313921,22/03/2024 12:52,SAR-90056,Óscar Serrano Gutiérrez,0034637443511,28010,Txakoli 2024,blanco,1,"9,05",N
+T318762,22/09/2025 18:12,SAR-53534,Teresa Peña Garrido,658-047-639,28004,Toro Roble 2022,tinto,1,"48,73",N
+T310758,11/03/2024 18:47,SAR-89140,ÍÑIGO GARRIDO GUTIÉRREZ,645 914 004,28006,Bierzo Mencía 2022,tinto,2,"23,10",N
+T308752,01/12/2025 18:05,SAR-81245,Álvaro Navarro Guerrero,661965707,28008,Rosado de Navarra 2024,rosado,1,"24,48",N
+T310766,29/03/2025 15:33,SAR-12927,Begoña Cabrera Martínez,697 771 973,28036,Amontillado VORS,generoso,6,"96,58",N
+T307687,17/10/2026 13:41,SAR-87996,Mario Marín López,0034661141815,28015,Rioja Reserva 2019,tinto,1,"8,04",S
+T318081,02/12/2025 18:52,SAR-55506,Paula Ruiz,,28036,Ribera del Duero Crianza 2021,tinto,3,"72,11",N
+T317478,03/03/2023 10:52,SAR-46437,Tomás Moreno,645 380 989,28008,Godello Valdeorras 2023,blanco,2,"17,13",N
+T318162,18/10/2025 12:05,SAR-91078,Cristina Ortega Iglesias,669-759-763,28003,Albariño Rías Baixas 2024,blanco,2,"17,95",N
+T300495,29/01/2026 14:00,SAR-80091,Beatriz González,672.733.823,28008,Corpinnat Gran Reserva,espumoso,1,"9,70",N
+T303490,01/06/2024 19:00,SAR-65118,Diego Ruiz Molina,,28036,Pedro Ximénez,dulce,2,"17,40",N
+T317917,14/03/2025 10:12,SAR-37481,Raúl Gil Peña,697-721-245,28003,Priorat 2020,tinto,1,"58,67",N
+T302601,11/04/2025 14:18,SAR-66929,ÁLVARO MUÑOZ RUIZ,,28036,Rioja Reserva 2019,tinto,2,"53,44",N
+T312073,20/08/2026 19:18,SAR-13930,Julia González Calvo,+34 696 49 28 21,28010,Rioja Reserva 2019,tinto,3,"74,22",N
+T305977,24/06/2026 20:12,SAR-30614,Tomás Castro Marín,654891391,28010,Corpinnat Gran Reserva,espumoso,3,"27,94",S
+T306298,11/02/2023 18:47,SAR-96572,Sofía Ortiz Cortés,674455016,28015,Toro Roble 2022,tinto,2,"18,85",N
+T308691,20/10/2025 15:18,SAR-81245,Álvaro Navarro Guerrero,0034661965707,28008,Toro Roble 2022,tinto,1,"15,65",N
+T314027,05/06/2025 19:52,SAR-72900,JAVIER MORENO RAMÍREZ,+34 666 07 11 97,28003,Bierzo Mencía 2022,tinto,1,"12,57",N
+T313311,14/08/2025 20:47,SAR-11757,Raúl Santos Jiménez,,28008,Champagne Brut (importación),espumoso,2,"25,75",S
+T319774,31/05/2025 17:47,SAR-55442,Lucía Gallego,+34 681 11 47 80,28010,Cava Brut Nature Reserva,espumoso,2,"19,47",N
+T303497,09/11/2024 16:25,SAR-65118,DIEGO RUIZ MOLINA,647.229.960,28036,Moscatel de Alejandría,dulce,2,"16,73",N
+T320090,12/07/2025 10:41,SAR-75015,Raquel Núñez,+34 664 46 20 81,28003,Rosado de Navarra 2024,rosado,2,"23,70",N
+T316987,29/08/2025 20:33,SAR-71418,TOMÁS RUBIO,610.632.914,28003,Cava Brut Nature Reserva,espumoso,1,"11,84",S
+T307188,12/11/2026 15:05,SAR-52281,Rodrigo Molina Gil,+34 613 83 73 69,28008,Toro Roble 2022,tinto,6,"114,55",N
+T319704,04/06/2026 19:47,SAR-67425,Ainhoa Rubio Rodríguez,647.643.541,28008,Godello Valdeorras 2023,blanco,3,"77,05",S
+T305020,14/02/2026 13:47,SAR-85857,Ana Iglesias,644914662,28015,Corpinnat Gran Reserva,espumoso,1,"12,06",N
+T301977,28/01/2025 11:12,SAR-10350,Nuria Muñoz Núñez,658 887 107,28010,Fino de Jerez,generoso,1,"8,77",N
+T310881,17/03/2025 15:41,SAR-59042,ALBERTO NÚÑEZ HERNÁNDEZ,678.307.534,28010,Champagne Brut (importación),espumoso,1,"15,84",S
+T308005,26/08/2025 15:41,SAR-20370,Beatriz Hernández Gil,660.130.526,28015,Priorat 2020,tinto,3,"67,12",N
+T316287,16/09/2026 11:12,SAR-61335,Teresa López Muñoz,,28010,Moscatel de Alejandría,dulce,2,"18,59",N
+T316667,01/10/2025 20:52,SAR-51899,Begoña Gutiérrez León,620 562 883,28003,Bierzo Mencía 2022,tinto,3,"59,58",N
+T304330,27/08/2026 18:47,SAR-69974,Clara Vidal Ramos,622.256.850,28008,Rosado de Navarra 2024,rosado,3,"27,73",N
+T314336,08/09/2025 20:12,SAR-25786,Miguel Peña Gómez,,28002,Ribera del Duero Crianza 2021,tinto,2,"52,57",N
+T318134,23/05/2026 17:00,SAR-55506,Paula Ruiz,634-174-361,28036,Ribera del Duero Crianza 2021,tinto,1,"22,73",N
+T320143,30/05/2025 18:12,SAR-38853,Lucía Márquez Cortés,617-212-443,28002,Godello Valdeorras 2023,blanco,1,"16,91",N
+T319838,29/04/2024 10:52,SAR-86404,Lucía Sánchez,685 217 594,28004,Clarete Cigales 2024,rosado,1,"12,35",N
+T306693,02/07/2025 14:18,SAR-56573,Elena Ramos,0034608239609,28003,Garnacha de Madrid 2023,tinto,1,"27,36",S
+T319104,30/10/2025 13:47,SAR-22925,Ana Hernández Pérez,652-054-073,28004,Ribera del Duero Crianza 2021,tinto,2,"26,12",S
+T301658,09/07/2026 11:18,SAR-63656,Diego Prieto,637.448.196,,Rosado de Navarra 2024,rosado,1,"9,55",N
+T314737,06/12/2024 17:41,SAR-68400,Adrián Iglesias Morales,+34 683 70 10 44,28003,Godello Valdeorras 2023,blanco,1,"8,32",S
+T309189,19/04/2025 11:12,SAR-97833,Javier León,640-540-563,28003,Txakoli 2024,blanco,2,"19,43",N
+T310819,24/01/2025 11:33,SAR-59042,Alberto Núñez Hernández,0034678307534,28010,Manzanilla de Sanlúcar,generoso,3,"74,27",S
+T315455,11/10/2025 12:12,SAR-94680,Gonzalo Cruz,652 812 887,,Pedro Ximénez,dulce,1,"25,34",N
+T306377,05/04/2023 11:52,SAR-96572,Sofia Ortiz Cortes,674 455 016,28015,Txakoli 2024,blanco,3,"25,09",N
+T319522,05/01/2026 19:12,SAR-80173,Alberto Muñoz,674-232-791,,Toro Roble 2022,tinto,1,"22,05",N
+T311382,11/06/2025 11:00,SAR-19697,Ana Moreno Prieto,634-247-051,28028,Toro Roble 2022,tinto,1,"25,53",N
+T308366,09/07/2025 13:18,SAR-84252,Rodrigo Ortiz Alonso,688-830-504,28020,Godello Valdeorras 2023,blanco,1,"11,24",N
+T301012,02/12/2025 12:12,SAR-81128,DIEGO TORRES FERNÁNDEZ,688.364.771,28010,Ribera del Duero Crianza 2021,tinto,1,"23,74",N
+T312147,18/08/2025 20:25,SAR-12135,David Navarro Vázquez,635001327,28003,Toro Roble 2022,tinto,1,"37,09",S
+T307035,01/04/2026 18:47,SAR-82648,Jaime Fernández Cabrera,0034653850633,28039,Albariño Rías Baixas 2024,blanco,6,"447,31",S
+T303013,24/04/2026 20:33,SAR-32168,Tomás Cortés Lozano,+34 654 57 60 48,,Rioja Reserva 2019,tinto,1,"17,49",N
+T311826,30/10/2024 11:25,SAR-61239,Adrian Rodriguez Medina,640016935,28014,Toro Roble 2022,tinto,1,"22,69",S
+T319097,29/10/2025 16:12,SAR-22925,Ana Hernández Pérez,652.054.073,28004,Moscatel de Alejandría,dulce,2,"24,92",S
+T315889,11/02/2026 17:47,SAR-63451,Pablo Gómez Lozano,662-823-670,28003,Garnacha de Madrid 2023,tinto,2,"22,24",S
+T316701,20/10/2025 17:12,SAR-51899,Begoña Gutiérrez León,620-562-883,,Godello Valdeorras 2023,blanco,1,"21,47",N
+T303283,03/01/2024 10:41,SAR-40904,Ana Cano González,604.554.788,,Pedro Ximénez,dulce,2,"18,36",S
+T318443,07/08/2025 14:05,SAR-14962,Tomás Ruiz Santos,652.412.011,28010,Rioja Reserva 2019,tinto,1,"70,31",N
+T318468,08/09/2025 13:12,SAR-14962,Tomás Ruiz Santos,652-412-011,,Rioja Reserva 2019,tinto,3,"129,54",N
+T313521,26/08/2024 17:05,SAR-80783,Ignacio Vidal,655.531.622,28002,Bierzo Mencía 2022,tinto,1,"15,53",N
+T315518,30/03/2026 17:25,SAR-94680,Gonzalo Cruz,652-812-887,,Pedro Ximénez,dulce,1,"27,55",N
+T302099,08/04/2026 14:33,SAR-10350,Nuria Muñoz Núñez,658 887 107,28010,Manzanilla de Sanlúcar,generoso,1,"11,90",N
+T310136,08/08/2025 13:12,SAR-26155,Cristina Hernández Delgado,697.496.464,28008,Champagne Brut (importación),espumoso,1,"18,49",S
+T305500,03/02/2025 11:41,SAR-98074,Beatriz Sanchez,649 431 980,28020,Verdejo Rueda 2024,blanco,2,"52,01",N
+T313121,19/05/2025 18:41,SAR-42401,  María  Vidal  Santos ,678 337 695,28005,Priorat 2020,tinto,2,"125,25",S
+T314878,11/04/2025 16:18,SAR-68400,Adrián Iglesias Morales,+34 683 70 10 44,28003,Godello Valdeorras 2023,blanco,6,"52,80",S
+T310804,30/05/2025 11:52,SAR-12927,Begoña Cabrera Martínez,697 771 973,28036,Amontillado VORS,generoso,3,"56,96",N
+T301747,09/07/2026 16:25,SAR-63656,Diego Prieto,+34 637 44 81 96,28015,Rosado de Navarra 2024,rosado,1,"10,97",N
+T311530,02/05/2026 18:41,SAR-98911,Diego Cruz Castro,665-643-559,28010,Fino de Jerez,generoso,2,"50,99",N
+T306355,22/03/2023 11:41,SAR-96572,Sofia Ortiz Cortes,674455016,28015,Verdejo Rueda 2024,blanco,2,"23,62",N
+T320505,07/09/2023 19:16,,,,,Toro Roble 2022,tinto,1,"10,00",
+T310828,22/02/2025 11:47,SAR-59042,ALBERTO NÚÑEZ HERNÁNDEZ,678-307-534,28010,Priorat 2020,tinto,1,"18,82",S
+T309447,22/03/2024 12:18,SAR-50598,JULIA ÁLVAREZ MUÑOZ,657.861.146,28036,Rosado de Navarra 2024,rosado,2,"54,96",S
+T319667,11/03/2026 19:12,SAR-67425,Ainhoa Rubio Rodriguez,647 643 541,28008,Txakoli 2024,blanco,1,"28,34",S
+T316841,30/03/2024 11:18,SAR-38174,Victor Lozano,+34 615 74 02 35,,Cava Brut Nature Reserva,espumoso,6,"190,78",S
+T310665,08/08/2024 11:47,SAR-40225,Pablo Gallego Vázquez,644544492,28008,Cava Brut Nature Reserva,espumoso,1,"11,89",N
+T317875,04/12/2024 11:05,SAR-37481,Raúl Gil Peña,697-721-245,,Verdejo Rueda 2024,blanco,1,"65,03",N
+T301124,28/01/2025 12:12,SAR-43769,Mario Delgado Ortega,654-920-539,,Verdejo Rueda 2024,blanco,1,"25,17",N
+T310380,27/05/2024 16:12,SAR-56983,Inés Lozano Santos,619322738,28015,Champagne Brut (importación),espumoso,3,"68,22",S
+T300750,02/07/2025 20:25,SAR-19632,  Noelia  Medina ,+34 679 52 88 74,28002,Cava Brut Nature Reserva,espumoso,1,"11,53",S
+T313628,08/12/2025 11:25,SAR-15352,Manuel Delgado Serrano,603593872,,Godello Valdeorras 2023,blanco,1,"9,00",N
+T307516,26/07/2025 18:52,SAR-14606,Alberto López,693-833-655,28010,Corpinnat Gran Reserva,espumoso,6,"50,78",S
+T317319,03/03/2023 12:41,SAR-46437,Tomás Moreno,0034645380989,28008,Clarete Cigales 2024,rosado,1,"8,23",N
+T302859,27/10/2025 19:05,SAR-32168,  Tomás  Cortés  Lozano ,+34 654 57 60 48,28015,Priorat 2020,tinto,1,"16,13",N
+T303647,16/01/2026 19:05,SAR-20055,Íñigo Álvarez Iglesias,617-057-489,28006,Amontillado VORS,generoso,2,"21,05",N
+T301407,31/03/2026 19:05,SAR-11594,Carlos Gil Medina,663 829 132,28010,Amontillado VORS,generoso,2,"21,75",N
+T315831,25/05/2026 11:00,SAR-13101,  Óscar  Cruz  Castillo ,+34 678 06 07 44,28039,Verdejo Rueda 2024,blanco,1,"21,01",N
+T314396,15/07/2024 13:18,SAR-79878,Tomás Gallego,,28008,Ribera del Duero Crianza 2021,tinto,1,"19,37",N
+T308587,30/05/2025 10:00,SAR-60403,Íñigo Delgado Ortega,613014518,,Priorat 2020,tinto,2,"40,80",S
+T300314,21/09/2026 15:05,SAR-30869,RUBÉN DOMÍNGUEZ VIDAL,661 379 459,28003,Ribera del Duero Crianza 2021,tinto,2,"46,76",N
+T305861,23/10/2026 14:00,SAR-33900,Sofia Vidal Cortes,606 417 974,28004,Verdejo Rueda 2024,blanco,6,"94,65",S
+T304735,28/01/2025 10:25,SAR-97464,Marta Castillo,0034606297177,28003,Ribera del Duero Crianza 2021,tinto,1,"8,91",S
+T315144,25/04/2025 16:05,SAR-85864,Cristina Rodríguez Rubio,650-491-414,28004,Rioja Reserva 2019,tinto,6,"100,94",S
+T309566,08/12/2025 20:41,SAR-52855,Julia Domínguez Castillo,681 628 073,28006,Ribera del Duero Crianza 2021,tinto,1,"12,70",N
+T307154,05/01/2026 17:00,SAR-90230,BEGOÑA CRUZ MARTÍN,601 484 212,28010,Bierzo Mencía 2022,tinto,2,"33,77",N
+T313611,17/05/2025 20:25,SAR-84300,Íñigo González Iglesias,0034623093352,28005,Albariño Rías Baixas 2024,blanco,2,"45,99",N
+T306999,28/06/2025 19:33,SAR-82648,Jaime Fernandez Cabrera,653850633,,Txakoli 2024,blanco,1,"58,21",S
+T311963,28/06/2025 11:47,SAR-70921,Irene Santos,661 090 079,28020,Toro Roble 2022,tinto,1,"65,52",N
+T311860,10/01/2025 19:25,SAR-61239,Adrián Rodríguez Medina,640.016.935,28014,Ribera del Duero Crianza 2021,tinto,2,"45,18",S
+T308935,25/03/2026 16:47,SAR-40988,Lucía Gómez Romero,+34 636 41 34 99,28005,Verdejo Rueda 2024,blanco,2,"41,44",N
+T316024,11/03/2026 20:33,SAR-63451,Pablo Gómez Lozano,662 823 670,28003,Rosado de Navarra 2024,rosado,1,"13,88",S
+T310294,28/07/2025 12:12,SAR-79407,Marta Ortiz Santos,+34 672 51 45 38,28008,Corpinnat Gran Reserva,espumoso,1,"8,32",N
+T312178,09/09/2025 16:05,SAR-12135,David Navarro Vázquez,+34 635 00 13 27,28003,Corpinnat Gran Reserva,espumoso,1,"72,55",S
+T305894,09/05/2026 19:12,SAR-30614,Tomás Castro Marín,,28010,Cava Brut Nature Reserva,espumoso,6,"60,99",S
+T305300,26/01/2026 15:18,SAR-49911,Óscar Cruz Ruiz,+34 653 10 00 24,28006,Ribera del Duero Crianza 2021,tinto,1,"9,44",N
+T306960,01/05/2025 15:25,SAR-82648,Jaime Fernández Cabrera,+34 653 85 06 33,28039,Verdejo Rueda 2024,blanco,2,"115,99",S
+T306161,20/01/2025 13:33,SAR-14250,Raquel Díaz Gil,697.756.413,28004,Albariño Rías Baixas 2024,blanco,2,"31,13",N
+T315574,06/06/2026 16:52,SAR-28400,Pablo Sánchez Guerrero,632 975 665,28005,Garnacha de Madrid 2023,tinto,2,"18,18",N
+T311480,02/05/2026 12:41,SAR-98911,Diego Cruz Castro,+34 665 64 35 59,,Rioja Reserva 2019,tinto,1,"21,59",N
+T301962,10/10/2024 14:47,SAR-10350,Nuria Muñoz Núñez,658 887 107,28010,Amontillado VORS,generoso,1,"10,19",N
+T317062,05/01/2026 19:33,SAR-71418,Tomás Rubio,+34 610 63 29 14,28003,Bierzo Mencía 2022,tinto,1,"12,13",S
+T312450,22/03/2025 18:18,SAR-75948,Clara Morales,613622070,28015,Txakoli 2024,blanco,1,"10,08",S
+T312117,20/08/2026 13:47,SAR-13930,Julia González Calvo,696.492.821,28010,Ribera del Duero Crianza 2021,tinto,1,"25,76",N
+T303199,04/12/2023 16:00,SAR-40904,Ana Cano González,0034604554788,28008,Pedro Ximénez,dulce,3,"25,37",S
+T310391,29/07/2024 10:00,SAR-56983,Inés Lozano Santos,619322738,,Garnacha de Madrid 2023,tinto,6,"122,37",S
+T319810,30/01/2024 15:47,SAR-33728,Cristina Fernández,658-379-814,28003,Toro Roble 2022,tinto,6,"131,55",N
+T318540,27/10/2025 17:05,SAR-14962,Tomás Ruiz Santos,652.412.011,28010,Priorat 2020,tinto,3,"188,42",N
+T311419,02/05/2026 10:25,SAR-98911,Diego Cruz Castro,,28010,Rosado de Navarra 2024,rosado,6,"94,57",N
+T309397,29/06/2026 16:25,SAR-54765,Tomás Márquez,661.514.574,28003,Amontillado VORS,generoso,6,"51,39",S
+T313288,11/08/2025 15:33,SAR-11757,Raúl Santos Jiménez,+34 628 04 37 73,28008,Corpinnat Gran Reserva,espumoso,1,"10,80",S
+T313564,06/01/2025 19:47,SAR-84300,Íñigo González Iglesias,623093352,28005,Cava Brut Nature Reserva,espumoso,2,"53,29",N
+T317364,03/03/2023 15:00,SAR-46437,TOMÁS MORENO,,28008,Bierzo Mencía 2022,tinto,1,"10,16",N
+T309110,27/07/2026 12:05,SAR-41419,Íñigo Delgado Vidal,638-251-059,28003,Txakoli 2024,blanco,3,"38,42",N
+T301071,30/12/2025 10:47,SAR-81128,Diego Torres Fernández,688 364 771,28010,Albariño Rías Baixas 2024,blanco,1,"24,25",N
+T312128,24/07/2025 12:05,SAR-12135,  David  Navarro  Vázquez ,0034635001327,28003,Cava Brut Nature Reserva,espumoso,2,"131,87",S
+T312983,13/11/2025 10:25,SAR-77767,José Molina,613.943.181,28004,Rioja Reserva 2019,tinto,6,"79,29",N
+T308351,28/04/2025 20:12,SAR-84252,Rodrigo Ortiz Alonso,688 830 504,28020,Rioja Reserva 2019,tinto,1,"8,41",N
+T310076,01/04/2025 17:00,SAR-26155,Cristina Hernández Delgado,0034697496464,28008,Cava Brut Nature Reserva,espumoso,6,"127,10",S
+T316421,05/03/2025 17:00,SAR-19663,  Íñigo  Muñoz ,694025806,28020,Verdejo Rueda 2024,blanco,2,"42,86",N
+T304404,09/07/2025 20:52,SAR-95960,David Serrano Álvarez,682930442,28028,Rioja Reserva 2019,tinto,3,"64,49",N
+T318556,04/03/2026 20:33,SAR-34731,  Lucía  Navarro  Domínguez ,670 849 197,28003,Clarete Cigales 2024,rosado,3,"47,57",S
+T318006,15/04/2026 17:41,SAR-37481,Raúl Gil Peña,697-721-245,28003,Toro Roble 2022,tinto,1,"66,30",N
+T300599,11/06/2025 19:25,SAR-19632,Noelia Medina,679 528 874,28002,Cava Brut Nature Reserva,espumoso,1,"11,23",S
+T319968,18/08/2026 15:25,SAR-75765,Diego Pérez Blanco,609-469-989,28014,Amontillado VORS,generoso,1,"10,67",N
+T304568,01/01/2026 10:41,SAR-68758,Lucía Márquez Cortés,654705985,28002,Rioja Reserva 2019,tinto,2,"42,77",N
+T304372,05/12/2023 14:18,SAR-88408,Alicia Cruz Ramírez,678-242-727,28015,Bierzo Mencía 2022,tinto,2,"54,51",S
+T308824,24/10/2025 13:12,SAR-40988,Lucía Gómez Romero,636.413.499,28005,Fino de Jerez,generoso,3,"52,43",N
+T307602,03/08/2024 17:33,SAR-87746,Paula Méndez Rodríguez,621957523,,Garnacha de Madrid 2023,tinto,2,"46,05",S
+T319863,22/11/2024 18:25,SAR-86404,Lucía Sánchez,685217594,,Clarete Cigales 2024,rosado,3,"33,75",N
+T315932,17/02/2026 17:12,SAR-63451,Pablo Gómez Lozano,662.823.670,,Txakoli 2024,blanco,1,"11,49",S
+T320108,13/05/2026 12:12,SAR-87506,Diego Prieto,+34 601 50 57 84,28015,Rosado de Navarra 2024,rosado,3,"36,26",N
+T312017,21/07/2025 11:33,SAR-43970,Julia Cruz Méndez,0034675062466,28015,Ribera del Duero Crianza 2021,tinto,2,"17,08",S
+T309263,20/04/2026 19:47,SAR-54765,Tomás Márquez,661.514.574,28003,Manzanilla de Sanlúcar,generoso,3,"25,26",S
+T301332,10/03/2026 11:33,SAR-27539,  Pilar  Santos  Iglesias ,640.531.478,28039,Rioja Reserva 2019,tinto,2,"112,57",N
+T317741,20/08/2026 14:18,SAR-53385,Elena Vidal Sánchez,698510777,28003,Manzanilla de Sanlúcar,generoso,2,"18,22",N
+T306738,28/02/2025 11:00,SAR-15364,David Lopez,+34 610 00 34 95,28004,Verdejo Rueda 2024,blanco,1,"18,68",N
+T310408,15/11/2024 14:52,SAR-56983,  Inés  Lozano  Santos ,619-322-738,28015,Clarete Cigales 2024,rosado,3,"55,72",S
+T305927,13/05/2026 19:33,SAR-30614,Tomás Castro Marín,654 891 391,28010,Corpinnat Gran Reserva,espumoso,3,"39,52",S
+T314208,14/05/2025 13:00,SAR-68795,Pablo Fernández García,+34 667 27 05 35,28012,Toro Roble 2022,tinto,1,"10,93",N
+T308370,21/07/2025 12:52,SAR-84252,Rodrigo Ortiz Alonso,0034688830504,,Garnacha de Madrid 2023,tinto,1,"11,97",N
+T308548,17/01/2025 12:18,SAR-60403,Íñigo Delgado Ortega,613.014.518,28004,Toro Roble 2022,tinto,2,"38,92",S
+T306224,13/12/2024 13:41,SAR-74472,Lucía Pérez,623-441-584,28002,Garnacha de Madrid 2023,tinto,1,"13,06",N
+T313266,31/07/2025 12:25,SAR-11757,Raúl Santos Jiménez,+34 628 04 37 73,28008,Corpinnat Gran Reserva,espumoso,2,"16,51",S
+T317830,08/04/2024 10:52,SAR-37481,Raúl Gil Peña,697 721 245,28003,Godello Valdeorras 2023,blanco,2,"121,41",N
+T304976,10/08/2024 20:25,SAR-85857,Ana Iglesias,+34 644 91 46 62,28015,Cava Brut Nature Reserva,espumoso,1,"11,21",N
+T303236,19/12/2023 12:12,SAR-40904,Ana Cano González,604-554-788,28008,Moscatel de Alejandría,dulce,2,"24,10",S
+T317747,06/04/2023 18:41,SAR-35611,DANIEL CASTRO MARTÍNEZ,0034698927502,28004,Amontillado VORS,generoso,1,"24,15",N
+T314171,08/12/2025 19:05,SAR-54229,Inés Sánchez Herrera,692 683 467,28039,Godello Valdeorras 2023,blanco,6,"77,47",S
+T307441,12/02/2026 17:12,SAR-73892,Raquel Molina Delgado,,28036,Verdejo Rueda 2024,blanco,2,"16,81",S
+T302129,19/05/2025 17:00,SAR-39690,Raúl Castillo Cruz,0034686548236,28045,Moscatel de Alejandría,dulce,2,"45,71",S
+T306873,27/11/2023 14:47,SAR-20472,Álvaro Muñoz,+34 663 06 65 62,28015,Albariño Rías Baixas 2024,blanco,1,"10,95",N
+T319926,29/04/2025 15:47,SAR-75765,Diego Pérez Blanco,+34 609 46 99 89,28014,Manzanilla de Sanlúcar,generoso,2,"27,80",N
+T306402,11/05/2026 13:25,SAR-87146,Pilar Díaz Núñez,692.556.142,28008,Priorat 2020,tinto,2,"16,87",S
+T304406,23/11/2026 15:52,SAR-49526,Noelia Munoz Marin,607-191-156,28004,Godello Valdeorras 2023,blanco,2,"71,42",N
+T309464,22/04/2024 14:33,SAR-50598,Julia Álvarez Muñoz,,28036,Ribera del Duero Crianza 2021,tinto,2,"47,04",S
+T303847,05/05/2026 17:05,SAR-43040,Raquel Núñez,+34 661 75 99 01,28003,Ribera del Duero Crianza 2021,tinto,1,"10,54",N
+T316249,03/12/2024 13:41,SAR-53262,Paula Méndez Torres,696 308 867,28020,Pedro Ximénez,dulce,2,"22,21",S
+T318420,06/11/2025 18:18,SAR-70210,Pilar Prieto Morales,611.840.703,,Priorat 2020,tinto,1,"12,17",N
+T307661,18/07/2025 18:18,SAR-87746,Paula Méndez Rodríguez,621 957 523,28003,Garnacha de Madrid 2023,tinto,1,"28,84",S
+T314642,11/02/2025 15:33,SAR-34781,Diego Torres Rubio,0034630292203,28008,Verdejo Rueda 2024,blanco,2,"20,98",S
+T313750,21/09/2026 17:33,SAR-12781,Alicia Iglesias Gil,632113294,28004,Ribera del Duero Crianza 2021,tinto,1,"22,97",N
+T300931,03/01/2026 13:12,SAR-27257,Rodrigo Gutiérrez,+34 680 16 68 68,28004,Garnacha de Madrid 2023,tinto,2,"51,67",N
+T312663,20/06/2026 19:47,SAR-56551,Álvaro Alonso,611217636,28004,Ribera del Duero Crianza 2021,tinto,1,"19,39",N
+T312271,10/06/2026 14:25,SAR-49037,Silvia Núñez Gil,687.262.249,28004,Priorat 2020,tinto,1,"16,65",S
+T304810,01/04/2023 11:52,SAR-85857,Ana Iglesias,644 914 662,28015,Cava Brut Nature Reserva,espumoso,2,"16,28",N
+T317405,03/03/2023 16:41,SAR-46437,Tomás Moreno,645380989,28008,Albariño Rías Baixas 2024,blanco,2,"25,95",N
+T311607,16/11/2026 13:47,SAR-45908,  Pablo  Cruz  Rubio ,623 220 508,28010,Champagne Brut (importación),espumoso,2,"41,90",N
+T304165,25/01/2024 14:12,SAR-24080,Jaime Gutiérrez Guerrero,+34 693 96 04 87,28020,Txakoli 2024,blanco,3,"116,46",S
