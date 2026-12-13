@@ -18,7 +18,12 @@ function newClient() {
     );
   }
   const local = /@(localhost|127\.0\.0\.1)[:/]/.test(url);
-  const sql = postgres(url, {
+  // Supabase's transaction pooler (port 6543) hangs when several queries run
+  // at once on one connection; its session pooler (5432, same host, IPv4)
+  // behaves like a normal Postgres connection. Each request opens and closes
+  // its own client, so session mode does not run out of connections.
+  const target = url.replace(/(pooler\.supabase\.com):6543\//, "$1:5432/");
+  const sql = postgres(target, {
     prepare: false, // required by Supabase's transaction pooler
     max: 3,
     ssl: local ? false : "require",
