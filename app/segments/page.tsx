@@ -10,11 +10,27 @@ const JOURNEY_NAME = "Journey · second-bottle onboarding";
 export default async function SegmentsPage({ searchParams }: { searchParams: Promise<{ id?: string }> }) {
   const { id } = await searchParams;
   const sql = await db();
-  const segments = await sql`
-    select s.segment_id, s.name, s.description, s.criteria, s.created_at,
-           (select count(*) from segment_members(s.criteria))::int as live_count,
-           (select count(*) from segment_members(s.criteria) where journey_group = 'control')::int as control_count
-    from segment s order by s.segment_id`;
+  const saved = await sql`
+    select segment_id, name, description, criteria, created_at from segment order by segment_id`;
+  // One count per segment, each with its criteria passed as a parameter
+  // (much faster than evaluating the rule inside a correlated subquery).
+  const segments = await Promise.all(
+    saved.map(async (s) => {
+      const [c] = await sql`
+        select count(*)::int as live_count,
+               count(*) filter (where journey_group = 'control')::int as control_count
+        from segment_members(${sql.json(s.criteria)})`;
+      return {
+        segment_id: String(s.segment_id),
+        name: String(s.name),
+        description: s.description ? String(s.description) : null,
+        criteria: s.criteria as unknown,
+        created_at: s.created_at as Date,
+        live_count: Number(c.live_count),
+        control_count: Number(c.control_count),
+      };
+    })
+  );
   const selected = segments.find((s) => String(s.segment_id) === id);
   const initial = cleanCriteria(selected?.criteria ?? { channel: "email" });
   const journey = segments.find((s) => s.name === JOURNEY_NAME);
