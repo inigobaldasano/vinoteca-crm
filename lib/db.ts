@@ -32,7 +32,20 @@ function newClient() {
 /** For pages: runs at request time (never during the build). */
 export async function db() {
   await connection();
-  return newClient();
+  const sql = newClient();
+  // Health check: answer within 8 s or say why, instead of hanging silently.
+  const t0 = Date.now();
+  try {
+    await Promise.race([
+      sql`select 1`,
+      new Promise((_, reject) => setTimeout(() => reject(new Error("select 1 took longer than 8 s")), 8000)),
+    ]);
+    console.log(`[db] connected in ${Date.now() - t0} ms`);
+  } catch (e) {
+    console.error(`[db] connection check failed after ${Date.now() - t0} ms:`, e);
+    throw e;
+  }
+  return sql;
 }
 
 /** For server actions and route handlers, which always run per request. */
