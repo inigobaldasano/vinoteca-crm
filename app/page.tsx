@@ -28,14 +28,15 @@ export default async function Overview() {
 
       <Card title="Why this shop needs a single source of truth">
         <p className="max-w-3xl leading-relaxed text-stone-700">
-          Vinoteca El Sarmiento sells wine three ways: over the counter, through a small online shop, and at a monthly
-          tasting. Each runs on its own system. The online shop knows people by email, the till knows them by loyalty card
-          and phone, and the tasting sheet often has only a name and a mobile. Added up, the three systems believe the shop
-          has <b>{fmtInt(systemsThink)}</b> customers; once the same person is recognised across them, there are{" "}
-          <b>{fmtInt(total)}</b>. Today the shop cannot see that the customer who orders Albariño online every summer is the
-          one who buys Rioja at the counter on Fridays, cannot tell which tasting guests ever came back to buy, and cannot
-          prove who agreed to receive marketing. Without one record per person it cannot send the right message to the right
-          person, notice who has gone quiet, or keep anyone who said no out of every list.
+          Vinoteca El Sarmiento sells wine through three channels: over the counter, via a small online shop, and at a
+          monthly tasting. Each channel runs on its own disconnected system. The online store identifies customers by email,
+          the point-of-sale system tracks them by loyalty card and phone number, and the tasting sign-up sheet often captures
+          only a name and a mobile number. Combined, the three systems report <b>{fmtInt(systemsThink)}</b> customers; once
+          duplicate records are merged, the actual total is <b>{fmtInt(total)}</b> unique individuals. Currently, the shop
+          cannot see that the person ordering Albariño online every summer is the same customer buying Rioja at the counter
+          on Fridays, cannot track which tasting guests return to make a purchase, and cannot verify who opted in to
+          marketing communications. Without a unified record per customer, the shop cannot send targeted messages, spot
+          lapsed buyers, or reliably exclude unsubscribed contacts from all mailing lists.
         </p>
       </Card>
 
