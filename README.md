@@ -1,6 +1,6 @@
 # Vinoteca El Sarmiento · a small CRM
 
-**Live CRM:** `https://YOUR-PROJECT.vercel.app` ← replace with your Vercel URL
+**Live CRM:** https://vinoteca-crm-ten.vercel.app · **Code:** https://github.com/inigobaldasano/vinoteca-crm
 **Business:** an invented wine shop in Chamberí, Madrid. **All data is synthetic** (names are random combinations, emails use the reserved `example.com/.org/.net` domains, phone numbers are random digits).
 
 ## The problem
