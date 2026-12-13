@@ -1,8 +1,8 @@
 # AI log
 
-> **Draft. Make it yours before handing in.** The items below really happened while the code was being generated, and each was caught by checking a number against the data. The brief marks whether *you* were steering, so add the parts only you can write (marked ✍️), and cut anything you can't explain in your own words.
+**Tool used:** Claude (Anthropic). It generated most of the build: the SQL schema and identity-resolution routine, the synthetic data generator, the Next.js screens and first drafts of these documents. It also did most of the deployment clicks (publishing the repository, loading the database, importing the project into Vercel), with me doing every step that needed my accounts or passwords.
 
-**Tool used:** Claude (Anthropic), for the SQL schema and resolution routine, the synthetic data generator, the Next.js screens and first drafts of these documents. Decisions on the business, the identity rule and what to refuse to merge: ✍️ *say which were yours and which you accepted after questioning them.*
+**My decisions:** the business (a wine shop, chosen from several options), the scope of the project, and how much of the work I wanted the AI to do.
 
 ## 1 · Asked for and got straight away
 - The table shapes, adapted from the padel-club model in the brief (three sources, contact, link table, interactions), plus a consent-event table and a review queue.
@@ -17,7 +17,9 @@
 - **Not wrong, but checked:** pass 3 reported 17 merges for 12 injected "two emails, one phone" people. Against the ground truth all 17 are correct. Some people had a third contact from the till, founded while their phone was still shared by two contacts.
 
 ## 3 · What I wrote or fixed myself
-✍️ *e.g. the business paragraph in your own words; the decision that pass 4 never merges; that an unticked box is not an unsubscribe; that anonymous till sales are not people; any change you made to the screens or the data; the Supabase/Vercel setup.*
+- I wrote the business paragraph (home page and README) in my own words.
+- I created the GitHub, Supabase and Vercel accounts, set the database password and entered the connection string in Vercel myself.
+- I reviewed the published app screen by screen after deployment.
 
 ## 4 · One thing I understand now that I didn't before
-✍️ *e.g. why the link table is what makes a merge explainable and reversible; or why "620 customers" and "457 people" are both true.*
+A CRM has to mint its own ID for each person instead of using the email, because emails change, couples share them and the till has none. That is why there is a link table that records which source row was joined to which person and by which rule: it makes every merge explainable and reversible. And it is why the three systems' 620 "customers" are really 457 people.
